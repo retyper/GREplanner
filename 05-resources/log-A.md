@@ -49,6 +49,11 @@
 | 08-23 | Q | 순열 (2분 초과 ★) | Claude Q세트#3 Q3 | 시간 | 인접 배제는 무조건 전체−(묶음): 5!−4!×2!=72. 직접 세려 하면 시간 초과 |  |
 | 08-24 | Q | 퍼센트 연쇄 (QC) | Claude Q세트#4 Q1 | 개념 | 08-21과 동일 함정 반복. 20%↑ 후 15%↓는 곱: 1.2×0.85=1.02=102% vs 104% → B. 규칙이 아직 자동화 안 됨 |  |
 | 08-24 | Q | 순열 QC (여사건×배수, 찍음★) | Claude Q세트#4 Q9 | 시간 | 계산 없이 감으로 답함. 8!−(7!×2!)=30240 vs (7!×2!)×5=50400 → B. QC도 양쪽 직접 계산 필요 |  |
+| 08-25 | V | TC 3빈칸 | Claude TC#2 Q2,Q4,Q7,Q9 | 함정 | **3연속 패턴(08-21/08-22/08-25)**: 전환어(although/yet/though)가 두 빈칸을 반대 극으로 묶는데, 반의어 대신 동어반복이나 방향이 뒤집힌 선택지를 고름. "hardly be called balanced"처럼 부정어+반의어 조합의 실제 방향을 못 읽음 | |
+| 08-25 | V | TC 3빈칸 | Claude TC#2 Q1,Q3,Q5 | 개념 | 전환어와 무관한 단일 빈칸 오답 — conjecture(동사)/inchoate/fanciful 단어 뜻 불확실 | |
+| 08-25 | V | TC 3빈칸 | Claude TC#2 Q11 | 개념 | anemic 단어를 몰라서 오답 — 전환어 로직 문제 아님 | |
+| 08-25 | V | TC 3빈칸 | Claude TC#2 Q14 | 함정 | 지문이 exterior를 이미 drab/unadorned로 규정했는데 답으로 decorative(반대 뉘앙스)를 골라 자기모순 — unassuming(재진술)이 정답 | |
+| 08-25 | V | **기법 검증** | 단일빈칸 초스피드 3문항(3/3) → 3빈칸 5문항(Q11-15) | — | **대조 논리 자체는 문제없고, 3빈칸 동시 처리 부하에서만 무너짐을 확인.** 단일빈칸 워밍업 직후 전환어 3빈칸(Q12,13,15) 전부 3/3 — 08-21부터 반복되던 함정 패턴이 이 방법으로 해소됨. 다음에도 3빈칸 세트 전 단일빈칸 워밍업 유효 | |
 
 ## 어휘 진도
 
@@ -57,6 +62,7 @@
 | 08-21 | Group 1 (40) | 0 | Anki 세팅일 |
 | 08-22 | GregMat 본덱 40 (08-21 이월분) | — | 시간 부족으로 오늘치 신규 40은 미실시. SE#1 오답 단어 12개(abstruse, impenetrable, mutable, protean, evenhanded, impartiality, laudable, temerity, nebulous, inchoate, truculent, belligerent) 미투입 → 08-23 |
 | 08-23 | GregMat 신규 40 + SE#1 오답단어 12 투입 | — | 누적 약 120/160. 이월된 오답단어 12개 덱 투입 완료 (evenhanded 포함) |
+| 08-25 | TC#2 미지단어 25개 투입 예정 | — | disputed, specimen, lucrative, laudatory, inchoate, ornate, sparse, partisan, pundits, toss-up, agentive, infects, diplomats, truculent, affable, scathing, startling, riveting, anemic, drab, facade, opulent, dismantle, entrenched, menacing. 전환어 반대극 오답은 단일빈칸 워밍업으로 해소 확인 — 남은 오답은 대부분 순수 어휘 갭 |
 
 ## 일일 완료 체크
 
@@ -67,6 +73,7 @@
 | 08-21 | 진단 기록·AWA 채점(3.0)·스케줄 재조정 / Anki 세팅+동기화+오답단어 64장 / TC 10문항(4/10) / Quant 12문항(8/12) / QC 5문항(4/5) | GregMat 본덱 40장 미완 → 8/22 저녁에 80장(2일치) 소화 |
 | 08-22 | GregMat 40장(08-21 이월분) / SE 10문항 4-10 / QC 10문항 8-10 / 오답 전수 기록 | RC 지문 2개 → 08-23 오전 RC 블록에 흡수 / 오늘치 어휘 신규 40 + SE 오답단어 12 → 08-23 (본인 요청으로 어휘 강화일로 운영) |
 | 08-23 | (늦은 시작, 압축 운영) 여사건·조합 집중 10문항 6/10 + 오답 전수 기록 / GregMat 신규 40 + SE 오답단어 12 투입 | RC 2지문 정밀 리뷰 / AWA 채점 기준 정독 → 08-24로 이월 |
+| 08-25 | 오전 Verbal: TC 3빈칸 15문항 (전체 30/45≈67%, 완전정답 6/15) + 단일빈칸 워밍업 기법으로 전환어 함정 해소 확인 | 오후 Quant(문장제 일/속도/농도 + 퍼센트 함정) 미착수 → 08-26(수)로 이월. **주의**: 08-26 자체 Quant 계획(지수·근호+절댓값·부등식)과 겹침, 08-26 아침에 순서/우선순위 재확인 필요 |
 
 ## 주간 약점 분석
 
