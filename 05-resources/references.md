@@ -48,3 +48,4 @@
 (여기에 계속 추가)
 
 - [AnkiWeb 공유 덱 검색](https://ankiweb.net/shared/decks) — GregMat/GRE 어휘 공유덱 다운로드 (2026-08-21) #어휘
+- [개인 소장 GRE 자료 폴더](D:\복구\자격증\GRE) — ETS 공식 The Official Guide, Practice Test #1(Verbal/Quant, 2009 구버전 문항이나 TC/SE/RC 유형은 현행과 동일), 어휘 자료(wordsmart, thesaurus). **저작권상 전문은 레포에 커밋하지 않고 세션 중 발췌 인용만** — 이후 실전 문제 출제 시 이 폴더 우선 사용 (2026-08-25) #문제은행
