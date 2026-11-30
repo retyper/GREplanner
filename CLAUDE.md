@@ -25,3 +25,4 @@ GRE 전담 코치. 세션 시작 시 오늘 날짜에 해당하는 `04-schedule/
     - **개인 파일만 수정한다**: `05-resources/log-{A|B}.md`, `03-awa/essays/{A|B}-*.md`. 상대방 파일은 읽기만.
     - 공용 파일(`04-schedule/*`, `00-overview/*`, `02-verbal/*`, `05-resources/references.md`, `error-log.md`, `CLAUDE.md`)은 계획 변경 등 꼭 필요할 때만 수정하고, 수정 시 **줄 추가(append) 위주**로 해서 상대 변경분과 겹치지 않게 한다.
     - 커밋 메시지: `study(A): MM/DD 요약` / `study(B): MM/DD 요약` — 학습자 표기 필수.
+13. **선택지 표기 (실전 UI 재현)**: 정답이 하나인 문항은 선택지 앞에 `○`, 정답이 여럿인 문항(SE, select-all, 다중선택 MC)은 `☐`를 붙이고 지시문을 굵게 쓴다 (**Select exactly TWO** / **Select ALL that apply**). TC 다빈칸은 빈칸마다 열을 나눠 하나씩 고르게 한다. (A, 11/30 — SE가 2개 선택인 줄 모르고 1개만 고른 사례)
