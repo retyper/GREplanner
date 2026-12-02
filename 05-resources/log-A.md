@@ -62,6 +62,18 @@
 | 11-30 | Q | QC 지수 | 재진단 Q#2 | 개념 | (−1)ⁿ과 (−1)ⁿ⁺¹은 n이 홀수든 짝수든 항상 부호가 반대 → 합 0(C). 홀짝 두 경우를 실제로 대입하지 않고 D로 도피 | |
 | 11-30 | Q | QC 순열·조합 | 재진단 Q#3 | 개념 | ₅P₃=60 vs ₈C₃=56 → A. 순서 있음(P)/없음(C)을 구분한 뒤 직접 계산할 것. 08-23 조합 약점 재발 | |
 | 11-30 | Q | 자료해석 퍼센트 | 재진단 Q#10 | 함정 | 증가량이 +30으로 같으면 기준값이 작은 쪽(Z: 30/80=37.5%)이 퍼센트가 큼. X(25%)를 고름 — 08-25 퍼센트 함정 계열 | |
+| 12-01 | Q | 순열 (역할 구분) | 보강 P&C #1 | 개념 | president/VP/treasurer처럼 역할이 다르면 순열 ₉P₃=504. 동사 "chosen"을 단서로 잡아 ₉C₃=84를 고름. 공식도 잊어서 찾아보느라 3분 30초 걸림. **판단 기준은 동사가 아니라 뽑힌 사람들이 역할로 구분되는지** (#10 Mon/Tue는 스스로 고쳐서 맞힘) | |
+| 12-01 | Q | 같은 글자 반복 배열 | 보강 P&C #4 | 개념 | LEVEL은 L과 E가 2개씩 반복 → 5!/(2!·2!)=30. 중복을 의심했지만 나누는 법을 몰라 5!=120 선택 | |
+| 12-01 | Q | 확률 복수선택 | 보강 P&C #9 | 실수 | 계산(both blue=1/7)은 맞았는데, 선택지 C에 적힌 9/49(복원추출 값)와 대조하지 않고 "맞다"고 판정 → ABC. 계산 뒤 선택지 숫자 재대조 필수 | |
+| 12-01 | V | TC 3빈칸 | Verbal#4 | 개념 | (i) "dismissed as too simple"은 [일축하다 + as] 짝 표현인데 misunderstood를 고름. (iii) "could not have foreseen"(예상 못한 데이터에도 예측이 맞음)을 ignored로 고름. (ii) robust만 맞힘 | |
+| 12-01 | V | SE | Verbal#5 | 개념 | circumspect의 짝 guarded를 몰라서 짝 없는 lengthy를 고름. Though와 반대 방향인 함정 짝(incendiary/inflammatory)은 피함 | |
+| 12-02 | V | SE | 어휘복습#3 | 함정 | "without a hint of self-protection"(자기 방어 없이 다 털어놓음)인데 반대 방향의 짝 guarded/circumspect를 고름. **12-01에 정답이었던 짝을 뜻 대신 '익숙해서' 고른 정황**. 5번째 방향 뒤집힘 | |
+| 12-02 | V | TC 1빈칸 | 어휘복습#4 | 개념 | "Far from ___ing, adopted"(~하기는커녕 채택함) → rebuffing. qualifying을 고름. rebuff 뜻 미정착(12-01 단어) | |
+| 12-02 | V | TC 3빈칸 | 어휘복습#5 | 개념 | (iii) "could not have ___"에 refuted를 고름 → foreseen. **12-01 Verbal#4와 같은 빈칸에서 같은 오답 반복** | |
+| 12-02 | V | SE | 어휘복습#7 | 함정 | "누구나 쉽게 따라감" → lucid/perspicuous. lucid는 맞혔지만 짝으로 erudite(박식한)를 고름. **12-01에 표시한 함정에 그대로 걸림** | |
+| 12-02 | V | TC 2빈칸 | 어휘복습#8 | 개념 | (i) "borrowing plot wholesale"의 재진술이 derivative인데 impromptu를 고름(?). derivative 미정착 | |
+| 12-02 | V | TC 1빈칸 | 어휘복습#9 | 함정 | "does not reject outright; instead … holds only for" = 범위를 줄임 → qualifies. endorses(전면 지지)를 고름. only가 범위를 줄이는 신호 | |
+| 12-02 | V | TC 2빈칸 | 어휘복습#10 | 함정 | "no clear answer" → evasive, "detailed, numbered list" → cataloged. 두 빈칸 모두 정반대(lucid / glossed over)를 고름. 6번째 방향 뒤집힘 | |
 
 ## 어휘 진도
 
@@ -83,6 +95,9 @@
 | 08-23 | (늦은 시작, 압축 운영) 여사건·조합 집중 10문항 6/10 + 오답 전수 기록 / GregMat 신규 40 + SE 오답단어 12 투입 | RC 2지문 정밀 리뷰 / AWA 채점 기준 정독 → 08-24로 이월 |
 | 08-25 | 오전 Verbal: TC 3빈칸 15문항 (전체 30/45≈67%, 완전정답 6/15) + 단일빈칸 워밍업 기법으로 전환어 함정 해소 확인 | 오후 Quant(문장제 일/속도/농도 + 퍼센트 함정) 미착수 → 08-26(수)로 이월. **주의**: 08-26 자체 Quant 계획(지수·근호+절댓값·부등식)과 겹침, 08-26 아침에 순서/우선순위 재확인 필요 |
 | 11-30 | 재진단(AICA 대비 겸, life-os 계획): Verbal 10 → 3/10 (약 13분, 2분 남김) / Quant 10 → 7/10 (약 13분 30초, 4분 30초 남김). 오답 8건 기록 | V 기초 미정착(08-21 진단 30%와 같은 수준), SE 형식 미숙지 확인. 순열·조합 보강 10문항(P/C를 가르는 영어 단서 판별)은 출제만 하고 풀지 않음 → **다음 세션 첫 순서로 다시 출제** (답 옆에 판단 근거가 된 영어 단어 적기) |
+| 12-01 | 순열·조합 보강 10문항 → 7/10 (17분 54초, #1에서 3분 30초). 영어 해석에는 막힌 곳 없음, 약점은 P/C 판단 기준과 공식 암기 | 남은 블록 시간이 부족해 life-os 계획의 Quant 10 + Verbal 10을 못 함 → 다음 GRE 블록으로 이월 |
+| 12-01 | (추가) Verbal 10 → 8/10, 14분 40초 (11/30 3/10에서 상승). 다만 #1·#3·#7·#9는 확신 없이 맞힘(#3은 dwell on/gloss over를 모르고 찍음). 오답·미지 단어 31개를 아래 '오답 단어장'에 정리 | Quant 10 미착수 → 이월. **다음 세션 순서: ① 오답 단어장 12-01분 문맥 빈칸 복습 ② Quant 10 (같은 글자 반복 배열·계산 뒤 선택지 재대조 포함)** |
+| 12-02 | ① 12-01 단어 복습 문맥빈칸 10 → 3/10 (8분 20초). 어제 정답이었던 단어를 뜻이 아니라 익숙함으로 고르는 정황 + 방향 뒤집힘 2건, 오답 7건·단어장(갱신 16, 신규 7) 기록 ② 이월 Quant 10 → **10/10** (17분 01초). P/C 역할 구분, 반복 글자 나누기, 확률 선택지 재대조 모두 교정 확인 | 다음 세션: ① 12-02 단어장(재등장 16 + 신규 7) 문맥빈칸 재복습 — **선택지 보기 전에 빈칸 뜻을 한국어 한 단어로 먼저 적기** ② life-os 계획의 다음 블록 |
 
 ## 주간 약점 분석
 
@@ -97,3 +112,45 @@
 ### Week 2 (8/25~8/31)
 ### Week 3 (9/1~9/7)
 ### Week 4 (9/8~9/13)
+
+## 오답 단어장 (틀렸거나 몰랐던 단어 → Anki 투입용)
+
+| 날짜 | 단어 | 뜻 | 문맥 단서 / 함정 |
+|---|---|---|---|
+| 11-30, 12-02 | gloss over | 얼버무리다, 슬쩍 넘어가다 | 단점을 **숨기는** 쪽. 11/30 V#2, 12/01 V#3 두 번 나옴 |
+| 12-01, 12-02 | dwell on | 오래 붙들고 곱씹다, 계속 들먹이다 | gloss over의 반대 방향 |
+| 12-01, 12-02 | catalog (v.) | 하나하나 열거하다 | 명사 '목록'보다 동사로 자주 나옴 |
+| 12-01, 12-02 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
+| 12-01, 12-02 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
+| 12-01, 12-02 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
+| 12-01, 12-02 | endorse | 지지하다, 승인하다 | rebuff의 반대 |
+| 12-01 | dismiss A as B | A를 B라고 일축하다 | "dismissed as too simple" 짝 표현 |
+| 12-01 | robust | (여러 조건에서도) 잘 버티는, 견고한 | 통계·모델 문맥에서 자주 나옴 |
+| 12-01, 12-02 | foresee | 예견하다 | "data he could not have foreseen" |
+| 12-01, 12-02 | circumspect | 신중한, 말조심하는 | 짝: guarded |
+| 12-01, 12-02 | guarded | (말이) 조심스러운, 경계하는 | 짝: circumspect |
+| 12-01 | incendiary / inflammatory | 선동적인 | 짝이지만 Though 문장 논리와 반대라 함정 |
+| 12-01, 12-02 | impromptu | 즉흥적인 | |
+| 12-01, 12-02 | lucid / perspicuous | 명료한 | 짝 |
+| 12-01 | abstruse / arcane | 난해한 / 소수만 아는 | 짝이지만 "누구나 이해함"과 반대라 함정 |
+| 12-01, 12-02 | erudite | 박식한 | 쉽다는 뜻이 아님 |
+| 12-01, 12-02 | derivative (adj.) | 독창성 없는, 모방한 | **'도함수'로 읽지 말 것**. 짝: unoriginal |
+| 12-01, 12-02 | qualify (RC) | 단서를 달다, 주장의 범위를 줄이다 | RC에서는 '자격을 주다'가 아님 |
+| 12-01, 12-02 | refute | 논박하다, 반증하다 | qualify보다 강한 말 |
+| 12-01 | residual | 남아 있는, 잔여의 | |
+| 11-30 | hagiography | 미화 일색 전기 (원래는 성인전) | hatchet job의 반대 |
+| 11-30 | hatchet job | 악의적인 깎아내리기 | |
+| 11-30 | mannered | 꾸민 티가 나는 | 절제가 굳어 버릇이 된 상태 |
+| 11-30 | effusive | 감정을 과하게 드러내는 | restraint의 반대 |
+| 11-30 | emphatic / vehement | 단호한 / 격렬한 | 짝 |
+| 11-30 | assiduity / diligence | 근면함 | 짝 (ingenuity는 함정) |
+| 11-30 | symbolic / cosmetic | 상징적일 뿐인 / 겉치레의 | "merely ___" 뒤에 오는 짝 |
+| 11-30 | deleterious | 해로운 | |
+| 11-30 | mitigate ↔ exacerbate | 완화하다 ↔ 악화하다 | 서로 반대 |
+| 12-02 | unflinching | 움츠러들지 않는, 피하지 않는 | 짝: unsparing |
+| 12-02 | brush past | (문제를) 대충 넘기다 | gloss over와 같은 방향 (12-02 #2 ?) |
+| 12-02 | wholesale (adv.) | 통째로, 대량으로 | "borrowing … wholesale" = 통째로 베낌 → derivative |
+| 12-02 | detractor | 비방하는 사람, 깎아내리는 사람 | "even its detractors conceded" = 비판자조차 인정함 |
+| 12-02 | concede | (마지못해) 인정하다 | 양보 신호. 뒤에 장점이 나옴 |
+| 12-02 | outright | 전면적으로, 완전히 | "not reject outright; instead" → 전면 거부가 아니라 범위만 줄임(qualify) |
+| 12-02 | amendment | 수정 | "adopted without amendment" = 고치지 않고 채택함 |
