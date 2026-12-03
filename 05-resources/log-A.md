@@ -74,6 +74,12 @@
 | 12-02 | V | TC 2빈칸 | 어휘복습#8 | 개념 | (i) "borrowing plot wholesale"의 재진술이 derivative인데 impromptu를 고름(?). derivative 미정착 | |
 | 12-02 | V | TC 1빈칸 | 어휘복습#9 | 함정 | "does not reject outright; instead … holds only for" = 범위를 줄임 → qualifies. endorses(전면 지지)를 고름. only가 범위를 줄이는 신호 | |
 | 12-02 | V | TC 2빈칸 | 어휘복습#10 | 함정 | "no clear answer" → evasive, "detailed, numbered list" → cataloged. 두 빈칸 모두 정반대(lucid / glossed over)를 고름. 6번째 방향 뒤집힘 | |
+| 12-03 | V | TC 1빈칸 | 어휘복습2#1 | 함정 | "Far from X, mentioned it only once, briefly" → X는 '짧게 언급'의 반대 = dwelling on. 실제 상황(조용함)을 그대로 예측하고 glossing over를 고름. **Far from 뒤 빈칸은 실제 상황의 반대.** 7번째 방향 뒤집힘 | |
+| 12-03 | V | SE | 어휘복습2#2 | 실수 | evasive만 골라 1개 기입. 짝 noncommittal 누락. **SE는 2개 (11-30에 이어 재발)** | |
+| 12-03 | V | TC 1빈칸 | 어휘복습2#5 | 개념 | "bold and inventive"의 반대 + "recycling scenes shot for shot" = derivative. robust(?)를 고름. **derivative 3회 연속 미정착(12-01, 12-02, 12-03)** | |
+| 12-03 | V | SE | 어휘복습2#6 | 함정 | 예측("조심스러운")은 맞았는데 candid/unsparing(?)를 고름. 어제 guarded/circumspect가 오답이었다는 기억 때문에 피한 정황 → **예측과 맞는 선택지를 고를 것. 지난번 정답·오답 여부는 근거가 아님** | |
+| 12-03 | V | TC 1빈칸 | 어휘복습2#8 | 함정 | "surprised observers by adopting" → 그 전에는 반대로 거부했음 = rebuffed. cataloged를 고름. surprised가 대조 신호 | |
+| 12-03 | V | TC 1빈칸 | 어휘복습2#10 | 개념 | "Although sounded ___, as if thinking aloud ↔ rehearsed for weeks" = impromptu. thinking aloud·impromptu 뜻을 몰라 lucid(?)를 고름 | |
 
 ## 어휘 진도
 
@@ -98,6 +104,7 @@
 | 12-01 | 순열·조합 보강 10문항 → 7/10 (17분 54초, #1에서 3분 30초). 영어 해석에는 막힌 곳 없음, 약점은 P/C 판단 기준과 공식 암기 | 남은 블록 시간이 부족해 life-os 계획의 Quant 10 + Verbal 10을 못 함 → 다음 GRE 블록으로 이월 |
 | 12-01 | (추가) Verbal 10 → 8/10, 14분 40초 (11/30 3/10에서 상승). 다만 #1·#3·#7·#9는 확신 없이 맞힘(#3은 dwell on/gloss over를 모르고 찍음). 오답·미지 단어 31개를 아래 '오답 단어장'에 정리 | Quant 10 미착수 → 이월. **다음 세션 순서: ① 오답 단어장 12-01분 문맥 빈칸 복습 ② Quant 10 (같은 글자 반복 배열·계산 뒤 선택지 재대조 포함)** |
 | 12-02 | ① 12-01 단어 복습 문맥빈칸 10 → 3/10 (8분 20초). 어제 정답이었던 단어를 뜻이 아니라 익숙함으로 고르는 정황 + 방향 뒤집힘 2건, 오답 7건·단어장(갱신 16, 신규 7) 기록 ② 이월 Quant 10 → **10/10** (17분 01초). P/C 역할 구분, 반복 글자 나누기, 확률 선택지 재대조 모두 교정 확인 | 다음 세션: ① 12-02 단어장(재등장 16 + 신규 7) 문맥빈칸 재복습 — **선택지 보기 전에 빈칸 뜻을 한국어 한 단어로 먼저 적기** ② life-os 계획의 다음 블록 |
+| 12-03 | 12-02 단어장 문맥빈칸 10 (2단계: 선택지 없이 예측 12분 38초 → 선택 8분 30초) → 4/10. foreseen 교정 확인(7번). 6번은 예측('조심스러운')이 맞았는데 반대 짝을 고름(지난번 오답 기억으로 회피). 오답 6건·단어장(날짜 갱신 14, 신규 6) 기록 | life-os 다음 블록 미착수 → 다음 세션. 다음 세션 순서: ① 12-03 오답 6문항 재확인 세트(derivative·dwell on·rebuff·impromptu·SE 2개) — **예측은 +/− 기호부터** ② life-os 다음 블록. 속도 목표: TC·SE 문항당 약 1분 |
 
 ## 주간 약점 분석
 
@@ -117,31 +124,31 @@
 
 | 날짜 | 단어 | 뜻 | 문맥 단서 / 함정 |
 |---|---|---|---|
-| 11-30, 12-02 | gloss over | 얼버무리다, 슬쩍 넘어가다 | 단점을 **숨기는** 쪽. 11/30 V#2, 12/01 V#3 두 번 나옴 |
-| 12-01, 12-02 | dwell on | 오래 붙들고 곱씹다, 계속 들먹이다 | gloss over의 반대 방향 |
-| 12-01, 12-02 | catalog (v.) | 하나하나 열거하다 | 명사 '목록'보다 동사로 자주 나옴 |
-| 12-01, 12-02 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
-| 12-01, 12-02 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
-| 12-01, 12-02 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
+| 11-30, 12-02, 12-03 | gloss over | 얼버무리다, 슬쩍 넘어가다 | 단점을 **숨기는** 쪽. 11/30 V#2, 12/01 V#3 두 번 나옴 |
+| 12-01, 12-02, 12-03 | dwell on | 오래 붙들고 곱씹다, 계속 들먹이다 | gloss over의 반대 방향 |
+| 12-01, 12-02, 12-03 | catalog (v.) | 하나하나 열거하다 | 명사 '목록'보다 동사로 자주 나옴 |
+| 12-01, 12-02, 12-03 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
+| 12-01, 12-02, 12-03 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
+| 12-01, 12-02, 12-03 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
 | 12-01, 12-02 | endorse | 지지하다, 승인하다 | rebuff의 반대 |
 | 12-01 | dismiss A as B | A를 B라고 일축하다 | "dismissed as too simple" 짝 표현 |
-| 12-01 | robust | (여러 조건에서도) 잘 버티는, 견고한 | 통계·모델 문맥에서 자주 나옴 |
+| 12-01, 12-03 | robust | (여러 조건에서도) 잘 버티는, 견고한 | 통계·모델 문맥에서 자주 나옴 |
 | 12-01, 12-02 | foresee | 예견하다 | "data he could not have foreseen" |
-| 12-01, 12-02 | circumspect | 신중한, 말조심하는 | 짝: guarded |
-| 12-01, 12-02 | guarded | (말이) 조심스러운, 경계하는 | 짝: circumspect |
+| 12-01, 12-02, 12-03 | circumspect | 신중한, 말조심하는 | 짝: guarded |
+| 12-01, 12-02, 12-03 | guarded | (말이) 조심스러운, 경계하는 | 짝: circumspect |
 | 12-01 | incendiary / inflammatory | 선동적인 | 짝이지만 Though 문장 논리와 반대라 함정 |
-| 12-01, 12-02 | impromptu | 즉흥적인 | |
-| 12-01, 12-02 | lucid / perspicuous | 명료한 | 짝 |
+| 12-01, 12-02, 12-03 | impromptu | 즉흥적인 | |
+| 12-01, 12-02, 12-03 | lucid / perspicuous | 명료한 | 짝 |
 | 12-01 | abstruse / arcane | 난해한 / 소수만 아는 | 짝이지만 "누구나 이해함"과 반대라 함정 |
 | 12-01, 12-02 | erudite | 박식한 | 쉽다는 뜻이 아님 |
-| 12-01, 12-02 | derivative (adj.) | 독창성 없는, 모방한 | **'도함수'로 읽지 말 것**. 짝: unoriginal |
+| 12-01, 12-02, 12-03 | derivative (adj.) | 독창성 없는, 모방한 | **'도함수'로 읽지 말 것**. 짝: unoriginal |
 | 12-01, 12-02 | qualify (RC) | 단서를 달다, 주장의 범위를 줄이다 | RC에서는 '자격을 주다'가 아님 |
 | 12-01, 12-02 | refute | 논박하다, 반증하다 | qualify보다 강한 말 |
 | 12-01 | residual | 남아 있는, 잔여의 | |
 | 11-30 | hagiography | 미화 일색 전기 (원래는 성인전) | hatchet job의 반대 |
 | 11-30 | hatchet job | 악의적인 깎아내리기 | |
 | 11-30 | mannered | 꾸민 티가 나는 | 절제가 굳어 버릇이 된 상태 |
-| 11-30 | effusive | 감정을 과하게 드러내는 | restraint의 반대 |
+| 11-30, 12-03 | effusive | 감정을 과하게 드러내는 | restraint의 반대 |
 | 11-30 | emphatic / vehement | 단호한 / 격렬한 | 짝 |
 | 11-30 | assiduity / diligence | 근면함 | 짝 (ingenuity는 함정) |
 | 11-30 | symbolic / cosmetic | 상징적일 뿐인 / 겉치레의 | "merely ___" 뒤에 오는 짝 |
@@ -153,4 +160,10 @@
 | 12-02 | detractor | 비방하는 사람, 깎아내리는 사람 | "even its detractors conceded" = 비판자조차 인정함 |
 | 12-02 | concede | (마지못해) 인정하다 | 양보 신호. 뒤에 장점이 나옴 |
 | 12-02 | outright | 전면적으로, 완전히 | "not reject outright; instead" → 전면 거부가 아니라 범위만 줄임(qualify) |
-| 12-02 | amendment | 수정 | "adopted without amendment" = 고치지 않고 채택함 |
+| 12-02, 12-03 | amendment | 수정 | "adopted without amendment" = 고치지 않고 채택함 |
+| 12-03 | noncommittal | 확답을 피하는, 입장을 밝히지 않는 | 짝: evasive. "still could not say whether she supported" |
+| 12-03 | candid | 솔직한 | guarded의 반대. 짝: unsparing(가차 없이 솔직한) |
+| 12-03 | think aloud | 생각나는 대로 소리 내어 말하다 | 준비 없이 말하는 모습 → impromptu |
+| 12-03 | shot for shot | 장면 하나하나 그대로 | "recycling scenes shot for shot" = 통째로 베낌 → derivative |
+| 12-03 | setback | 차질, 패배 | |
+| 12-03 | ordinance | 조례 | |
