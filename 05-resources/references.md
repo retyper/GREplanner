@@ -49,3 +49,7 @@
 
 - [AnkiWeb 공유 덱 검색](https://ankiweb.net/shared/decks) — GregMat/GRE 어휘 공유덱 다운로드 (2026-08-21) #어휘
 - [개인 소장 GRE 자료 폴더](D:\복구\자격증\GRE) — ETS 공식 The Official Guide, Practice Test #1(Verbal/Quant, 2009 구버전 문항이나 TC/SE/RC 유형은 현행과 동일), 어휘 자료(wordsmart, thesaurus). **저작권상 전문은 레포에 커밋하지 않고 세션 중 발췌 인용만** — 이후 실전 문제 출제 시 이 폴더 우선 사용 (2026-08-25) #문제은행
+- [ETS 접근성 형식 자료 페이지](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html) — 공식 무료 PDF 모음. **Practice Test 3**(2023, 현행 형식) Verbal·Quant·정답·점수 환산, Practice Test 1 정답·환산, Math Review 4장, Math Conventions, 풀이 전략 PDF. 개인 폴더 `ETS-free/`에 18개 받아 둠 (2026-12-05) #문제은행 #모의고사
+- [ETS 지필 시험용 Practice Book (2023)](https://www.ets.org/content/dam/ets-india/pdfs/gre/paper-delivered-test-practice-book.pdf) — 현행 단축 형식 모의고사 1회분(64쪽) (2026-12-05) #모의고사
+- [ETS Prepare for the Test](https://www.ets.org/gre/test-takers/general-test/prepare.html) — PowerPrep 무료 2회·유료 모의고사, 공식 문제집 안내 (2026-12-05) #모의고사
+- [Magoosh 무료 모의고사](https://gre.magoosh.com/practice_tests/free) · [Kaplan 무료 연습](https://www.kaptest.com/gre/free/gre-practice) — 무료 계정 필요. 비공식이라 난이도·점수 예측은 참고만 (2026-12-05) #모의고사
