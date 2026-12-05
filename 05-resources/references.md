@@ -54,3 +54,5 @@
 - [ETS Prepare for the Test](https://www.ets.org/gre/test-takers/general-test/prepare.html) — PowerPrep 무료 2회·유료 모의고사, 공식 문제집 안내 (2026-12-05) #모의고사
 - [Magoosh 무료 모의고사](https://gre.magoosh.com/practice_tests/free) · [Kaplan 무료 연습](https://www.kaptest.com/gre/free/gre-practice) — 무료 계정 필요. 비공식이라 난이도·점수 예측은 참고만 (2026-12-05) #모의고사
 - [KMF 考满分 GRE](https://gre.kmf.com/) · [iOS 앱 KMF QuestionBank for GRE](https://apps.apple.com/us/app/-/id1287890884) · [KMF 3000 Words](https://apps.apple.com/us/app/-/id905189298) — 학이사(TAL) 운영 무료 온라인 문제은행. 앱 설명상 ETS 공식 허가 문제(TAL Prep for the GRE)와 업체 문제를 함께 제공. PDF 배포 없음, 앱·웹에서 풀기 (2026-12-05) #문제은행
+- [ETS Issue 토픽 전체 풀 PDF](https://www.ets.org/content/dam/ets-org/pdfs/gre/issue-pool.pdf) — 실제 출제되는 Issue 주제 전체. 개인 폴더 `ETS-free/issue-pool.pdf` (2026-12-05) #AWA
+- [Magoosh 무료 어휘 eBook](https://gre.magoosh.com/gre-vocabulary-ebook) · [무료 GRE 가이드 eBook](https://gre.magoosh.com/gre-ebook) · [수학 공식 정리 PDF](https://gre.magoosh.com/gre-math-formulas-cheat-sheet-pdf/) — 업체 공식 무료 배포, 받기 페이지에서 내려받음 (2026-12-05) #어휘 #Quant
