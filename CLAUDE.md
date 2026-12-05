@@ -27,3 +27,9 @@ GRE 전담 코치. 세션 시작 시 오늘 날짜에 해당하는 `04-schedule/
     - 커밋 메시지: `study(A): MM/DD 요약` / `study(B): MM/DD 요약` — 학습자 표기 필수.
 13. **선택지 표기 (실전 UI 재현)**: 정답이 하나인 문항은 선택지 앞에 `○`, 정답이 여럿인 문항(SE, select-all, 다중선택 MC)은 `☐`를 붙이고 지시문을 굵게 쓴다 (**Select exactly TWO** / **Select ALL that apply**). TC 다빈칸은 빈칸마다 열을 나눠 하나씩 고르게 한다. (A, 11/30 — SE가 2개 선택인 줄 모르고 1개만 고른 사례)
 14. **찍은 문항·오답의 단어 수집**: 학습자는 확신 없이 고른 답 뒤에 `?`를 붙인다. 채점할 때 오답과 `?` 문항의 지문·선택지에 나온 단어와 숙어 중 학습자가 모르거나 헷갈렸을 만한 것을 **전부** 개인 로그의 "오답 단어장" 표에 뜻·문맥 단서·함정과 함께 추가한다 (이미 있는 단어는 날짜만 덧붙여 반복 출현을 표시). 다음 세션은 직전 세션에서 추가된 단어를 문맥 빈칸(TC/SE)으로 복습하는 것부터 시작한다. (A, 12/01)
+15. **실전 문제는 ETS 공식 자료에서만 (학습자 A, 12/05 — 규칙 4보다 우선)**: Verbal·Quant 연습 문제를 Claude가 만들지 않는다. B는 본인이 정하기 전까지 기존 방식을 따른다.
+    - 매일 연습: The Official Guide to the GRE General Test 3판의 4장 Verbal Practice Questions(SET 1~6)와 6장 Quant Practice Questions(SET 1~4)를 앞에서부터 차례로 푼다. 약점 개념은 7장 Math Review를 참고한다.
+    - 모의고사용으로 아껴 둔다: OG 3판 8장 Practice Test 1, 9장 Practice Test 2, ETS Practice Test #1(2009), PowerPrep. 섹션 하나가 20문항인 옛 형식이므로 현행 문항 수와 시간(`00-overview/gre-2026-info.md`)에 맞춰 잘라서 푼다. Argument 과제는 풀지 않는다(규칙 4).
+    - Claude의 역할은 채점, 해설, 오답 기록, 약점 분석이다. Claude가 만드는 문제는 오답 단어장 복습(규칙 5·14)만 허용한다.
+    - 오답 기록의 출처 칸: 공식 문제는 `OG3 4장 SET2 #5`처럼 위치만, Claude 복습 문제는 `Claude 복습`. 공개 레포이므로 공식 문제의 원문·선택지·해설은 옮기지 않는다.
+    - 자료 위치는 `05-resources/references.md`의 "개인 소장 GRE 자료 폴더" 항목에 있다.
