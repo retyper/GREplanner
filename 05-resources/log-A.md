@@ -8,6 +8,7 @@
 | 날짜 | 시험 | V | Q | AWA | 메모 |
 |---|---|---|---|---|---|
 | 08-21 | 무료 모의 (진단) | 8/27 (30%) — 2/12, 6/15 | 19/27 (70%) — 9/12, 10/15 | 3.0 | 기준선. 추정 V 141–145 / Q 158–161 |
+| 12-06 | ETS PT3 (2023) Verbal 첫 섹션 (PDF Section 2)만 | 3/15 (20%) | — | — | 32분 (제한 21분 + 11분 초과). 맞힌 3개 중 1개는 찍음. 둘째 섹션(PDF Section 3, 20문항) 미실시 → 풀고 나서 환산표로 V 점수 기록 |
 
 **진단 해석 (08-21)**: Verbal 30%는 5지선다 무작위(20%) 대비 +10%p → 전략 이전에 **어휘가 병목**. Quant 70%는 개념은 서 있고 정확도·함정에서 새는 형태이며, 168은 hard 문항 정답률이 결정한다.
 → Week 1–2 배분을 트랙 A 원안(Q50/V35)에서 **Verbal 45 / Quant 35 / 어휘·AWA 20** 으로 반전, 어휘 신규 40/일.
@@ -88,6 +89,18 @@
 | 12-04 | V | RC 논증 약화 | Verbal#10 | 개념 | 다른 원인(새 고속도로가 차량을 빼감)이 결론을 약화 → E. divert를 몰라 B를 고름. B는 오히려 결론을 돕는 쪽 | |
 | 12-04 | Q | 나머지 QC | Quant#3 | 개념 | n=14이면 3n=42=9×4+6 → 나머지는 항상 6 (C). 14에서 나머지를 2로 잘못 구해 D. **08-21 나머지 QC와 같은 유형 재발** | |
 | 12-04 | Q | 일률 | Quant#10 | 실수 | 식과 h=2는 맞음. h는 B가 합류한 뒤의 시간인데 문제는 "after Pump A starts" → 1+2=3 (C). 2(A)를 고름. **식을 세울 때 h가 언제부터인지 적고, 답하기 전에 질문과 대조** | |
+| 12-06 | V | TC 1빈칸 | PT3 S2 #1 | 개념 | 반대 방향은 맞게 잡았지만 반대말을 문장 안(앞 절의 정치 관련 단서)에서 찾지 않고 지어냄. **예측할 단어는 문장 안에 있다** | |
+| 12-06 | V | TC 1빈칸 | PT3 S2 #2 | 함정 | yet을 '평가가 뒤집힘'으로 읽음. yet 뒤에서는 앞의 '최초' 주장이 다른 사람에게로 감 → precedence | |
+| 12-06 | V | TC 2빈칸 | PT3 S2 #3 | 개념 | 두 빈칸을 모두 '등한시하다'로 예측. **빈칸마다 주어 확인** (기관 → susceptible to / 전문가의 비판 → panned). pan 뜻 모름 | |
+| 12-06 | V | TC 2빈칸 | PT3 S2 #4 | 개념 | (ii) beguile은 맞힘. (i) quirkiness를 고름. **쉬운 빈칸의 답으로 거꾸로 추론**: 속았다 ← 뛰어나다고 믿었으니까 → preeminence | |
+| 12-06 | V | TC 3빈칸 | PT3 S2 #5 | 함정 | (i) '처음엔 ~하게 들렸다 ↔ 나중엔 심오해 보였다'라서 banal인데, profound와 같은 뜻인 deep을 고름. **바로 옆의 대비가 콜론보다 우선**. consequence(중요성)·elusive 뜻 모름 | |
+| 12-06 | V | CR 전제 | PT3 S2 #6 | 개념 | 질문 "assumption on which … depends"를 해석 못 함 + 첫 문장 주어(주택 공사)를 사슴으로 오독. D를 '새 주장'으로 보고 제거. **전제 = 결론이 성립하는 데 필요한 숨은 조건 → 선택지를 부정해서 확인** | |
+| 12-06 | V | SE | PT3 S2 #7 | 함정 | C는 맞혔고, 인과관계를 넣어 accelerated를 고름. 단서는 '같은 시기'뿐. **선택지를 뜻의 묶음(동시 / 원인 / 막음)으로 나누기** | |
+| 12-06 | V | SE | PT3 S2 #9 | 개념 | check on을 몰라 impediment를 고름 (너무 센 −이고 짝도 없음). 견제 = check ≈ brake. **SE는 짝이 있는 단어부터** | |
+| 12-06 | V | RC 목적 | PT3 S2 #10 | 함정 | 지문에 나오기는 하는 내용(D)을 고름. 목적 문제 = 이 문장이 어느 주장을 받쳐 주나. Spaniards 뜻 모름 | |
+| 12-06 | V | RC 복수선택 | PT3 S2 #12 | 함정 | C(새 가설)를 고르고 A를 놓침. 원인 ① 종합 부족 ② 비전문가가 요약을 **번호 매겨 적고** 선택지와 대조. misled를 missile로 읽음 | |
+| 12-06 | V | RC 역할 | PT3 S2 #14 | 개념 | It is true … Still = 양보 신호 → 정답 동사 concede. B를 고름 | |
+| 12-06 | V | RC 복수선택 | PT3 S2 #15 | 함정 | B(비율 목록)를 고르고 C를 놓침. **however 문장 = 저자 입장** (저자는 '이유'를 원함). '얼마나' ≠ '왜' | |
 
 ## 어휘 진도
 
@@ -114,6 +127,7 @@
 | 12-02 | ① 12-01 단어 복습 문맥빈칸 10 → 3/10 (8분 20초). 어제 정답이었던 단어를 뜻이 아니라 익숙함으로 고르는 정황 + 방향 뒤집힘 2건, 오답 7건·단어장(갱신 16, 신규 7) 기록 ② 이월 Quant 10 → **10/10** (17분 01초). P/C 역할 구분, 반복 글자 나누기, 확률 선택지 재대조 모두 교정 확인 | 다음 세션: ① 12-02 단어장(재등장 16 + 신규 7) 문맥빈칸 재복습 — **선택지 보기 전에 빈칸 뜻을 한국어 한 단어로 먼저 적기** ② life-os 계획의 다음 블록 |
 | 12-03 | 12-02 단어장 문맥빈칸 10 (2단계: 선택지 없이 예측 12분 38초 → 선택 8분 30초) → 4/10. foreseen 교정 확인(7번). 6번은 예측('조심스러운')이 맞았는데 반대 짝을 고름(지난번 오답 기억으로 회피). 오답 6건·단어장(날짜 갱신 14, 신규 6) 기록 | life-os 다음 블록 미착수 → 다음 세션. 다음 세션 순서: ① 12-03 오답 6문항 재확인 세트(derivative·dwell on·rebuff·impromptu·SE 2개) — **예측은 +/− 기호부터** ② life-os 다음 블록. 속도 목표: TC·SE 문항당 약 1분 |
 | 12-04 | ① 12-03 오답 재확인 6/6 (6분 33초) ② Verbal 10 → 4/10 (17분 30초, 2분 30초 초과) ③ Quant 10 → 8/10 (19분 10초, 1분 10초 초과) ④ Verbal 풀이법 수업(단서 → 방향 → 한국어 한 단어): 선택지 없는 쉬운 문장 방향 3/3, 방금 외운 단어로 3/3 | 본인 요청 "제대로 배우고 싶다" → **문제부터 내지 말고 가르친 뒤 풀게 할 것.** 다음 세션 순서: ① 12-04 짝 단어 6개(garrulous↔reticent, ostentatious↔austere, robust↔tenuous)를 안 보고 문맥 빈칸 ② 새 단어 6개를 반대말 짝으로 외우기(qualify·vindicate·invariably·divert 포함) → 쉬운 문장 → 실전 난이도 순 |
+| 12-06 | ① 12-04 짝 단어 문맥빈칸 6/6 (4분 10초) ② **공식 트랙 1회차**: PT3 Verbal 첫 섹션(PDF Section 2) 15문항 → 3/15, 32분 (11분 초과) ③ 모범 메모 해설(규칙 17) + 막힌 지점 7가지 정리: misled 오독(mis+led), 전치사+which 구문(on which → depends on), 콤마 뒤 동격, CR 질문 유형 5가지(전제·약화·강화·추론·역설), SE 선택지를 뜻의 묶음으로 나누기, 대명사·those who 추적, however 문장 = 저자 입장 | PT3 Verbal 둘째 섹션(PDF Section 3, 20문항 28분) 미실시 → 다음 회차 맨 앞. **다음 세션 순서: ① 위 7가지를 짧은 문장으로 확인 (가르친 다음 풀기) ② 12-06 단어장 문맥빈칸 ③ PT3 Section 3.** 병목 진단: 어휘 + 구문 읽기 + 문제 유형 파악 |
 
 ## 주간 약점 분석
 
@@ -167,7 +181,7 @@
 | 12-02 | brush past | (문제를) 대충 넘기다 | gloss over와 같은 방향 (12-02 #2 ?) |
 | 12-02 | wholesale (adv.) | 통째로, 대량으로 | "borrowing … wholesale" = 통째로 베낌 → derivative |
 | 12-02 | detractor | 비방하는 사람, 깎아내리는 사람 | "even its detractors conceded" = 비판자조차 인정함 |
-| 12-02, 12-04 | concede | (마지못해) 인정하다 | 양보 신호. 뒤에 장점이 나옴 |
+| 12-02, 12-04, 12-06 | concede | (마지못해) 인정하다 | 양보 신호. 뒤에 장점이 나옴 |
 | 12-02 | outright | 전면적으로, 완전히 | "not reject outright; instead" → 전면 거부가 아니라 범위만 줄임(qualify) |
 | 12-02, 12-03 | amendment | 수정 | "adopted without amendment" = 고치지 않고 채택함 |
 | 12-03 | noncommittal | 확답을 피하는, 입장을 밝히지 않는 | 짝: evasive. "still could not say whether she supported" |
@@ -189,10 +203,69 @@
 | 12-04 | tenuous | 근거가 약한, 빈약한 | robust의 반대 |
 | 12-04 | anecdote | 일화 | systematic evidence의 반대로 자주 나옴 |
 | 12-04 | curtail | 줄이다, 단축하다 | |
-| 12-04 | obviate (the need) | (필요를) 없애다 | need와 함께 자주 쓰임 |
+| 12-04, 12-06 | obviate (the need) | (필요를) 없애다 | need와 함께 자주 쓰임 |
 | 12-04 | underscore | 강조하다 | |
 | 12-04 | reticent | 말수가 적은 | garrulous의 반대 |
 | 12-04 | garrulous | 수다스러운 | |
 | 12-04 | gregarious / terse | 사교적인 / (말이) 짧고 무뚝뚝한 | |
 | 12-04 | contingent on | ~에 달려 있는 | |
 | 12-04 | by-product | 부산물 | 간접 원인을 묻는 RC 단서 |
+| 12-06 | dozen | 12, (a dozen) 여러 개 | "a dozen labs" = 열두 곳, 여러 곳 |
+| 12-06 | replicate | 재현하다, 복제하다 | 여러 실험실에서 재현됨 → 근거가 튼튼함(robust) |
+| 12-06 | polemical | 논쟁적인 | 정치적 발언과 같은 방향. aesthetic(미적인)과 대비 |
+| 12-06 | outspoken | 거침없이 말하는 | not outspoken = 말을 아낌 |
+| 12-06 | precedence | 먼저임, 우선(권) | the claim of precedence = '내가 최초'라는 주장 |
+| 12-06 | partisanship / omniscience / perseverance | 편파성 / 전지(全知) / 끈기 | |
+| 12-06 | untenable | 유지할 수 없는, 용납할 수 없는 | |
+| 12-06 | susceptible to | ~에 휘둘리기 쉬운, 취약한 | unaware of(모름)와 다름 |
+| 12-06 | pan | 혹평하다 | '냄비'가 아님. complimented의 반대 |
+| 12-06 | compelling | 강력한, 설득력 있는 | |
+| 12-06 | preeminence | 탁월함, 우월함 | 따라 할 만큼 좋게 봄 |
+| 12-06 | quirkiness / maladroitness | 별남 / 서투름 | mal- = 나쁜 |
+| 12-06 | galvanize | 자극하다, 활기를 불어넣다 | |
+| 12-06 | beguile | 속이다, 현혹하다 | 짝: mislead |
+| 12-06 | avian | 새의 | |
+| 12-06 | in every particular | 모든 점에서 | particular = 세부 사항 |
+| 12-06 | antithetical | 정반대의, 서로 모순되는 | |
+| 12-06 | profound | 심오한 | |
+| 12-06 | portentous | 거창한, 불길한 | |
+| 12-06 | banal | 진부한, 뻔한 | sounded banal → seem profound. deep(=profound)이 함정 |
+| 12-06 | consequence | **중요성** | '결과'만 있는 게 아님. of great consequence = 매우 중요한 |
+| 12-06 | antiquity / simultaneity | 고대 / 동시성 | |
+| 12-06 | elusive | 잡히지 않는, 파악하기 어려운 | 많이 알수록 오히려 흐릿해짐 |
+| 12-06 | circumstantial | 정황적인, 부수적인 | |
+| 12-06 | underway | 진행 중인 | |
+| 12-06 | habitat | 서식지 | 콤마 뒤 동격: 숲 = 서식지 |
+| 12-06 | an assumption on which X depends | X가 기대고 있는 전제 | 전치사+which → X depends ON an assumption |
+| 12-06 | prominence / ascent | 두각, 명성 / 상승, 부상 | |
+| 12-06 | match / parallel | 나란히 가다 (동시) | accelerate(인과)와 다른 묶음 |
+| 12-06 | politicize / forestall | 정치화하다 / 미리 막다 | |
+| 12-06 | bungling | 실수 연발, 서투른 처리 | |
+| 12-06 | thwart | 좌절시키다, 막다 | '전복'이 아님. those who wished to thwart her = 추격자 |
+| 12-06 | snare / boon | 덫 / 이득, 혜택 | boon은 obstacle의 반대 |
+| 12-06 | obstacle / hindrance | 방해(물) | SE 짝 |
+| 12-06 | a check on / a brake on | 견제(장치) | impediment(방해물)는 더 센 −이고 짝이 없음 |
+| 12-06 | impediment | 방해물 | |
+| 12-06 | advocate / apologist / intermediary | 옹호자 / 옹호자, 변명하는 사람 / 중개자 | |
+| 12-06 | refrain from | ~을 삼가다 | |
+| 12-06 | esteemed | 존경받는, 높이 평가되는 | |
+| 12-06 | Mesoamerica / Spaniard | 중앙아메리카 고대 문명권 / 스페인 사람 | |
+| 12-06 | appetizing / additive | 식욕을 돋우는 / 첨가물 | |
+| 12-06 | innovative | 혁신적인, 새로운 | not completely innovative = 완전히 새롭진 않음 |
+| 12-06 | misapprehension / misconception | 오해 | common belief + However = 반박당하는 오해 |
+| 12-06 | displace | 대체하다, 밀어내다 | |
+| 12-06 | mislead (misled) | 잘못 이끌다, 오해하게 하다 | **mis + led. missile이 아님** |
+| 12-06 | exacerbate | 악화시키다 | |
+| 12-06 | paucity | 부족, 결핍 | |
+| 12-06 | synthesize | 종합하다 | |
+| 12-06 | lay (author) | 비전문가의 | |
+| 12-06 | naive | 순진한 | |
+| 12-06 | dissemination | 유포, 확산 | |
+| 12-06 | sensational | 선정적인, 자극적인 | = dramatic |
+| 12-06 | weakly founded | 근거가 약한 | = tenuous |
+| 12-06 | relentless | 끊임없는, 가차 없는 | relentless frequency = 끊임없이 자주 |
+| 12-06 | waistcoat / statuary | 조끼 / 조각상(들) | |
+| 12-06 | convention | 관습, 관례 | '회의'만 있는 게 아님 |
+| 12-06 | comport (the body) | 몸가짐을 하다, 처신하다 | |
+| 12-06 | illuminate | 밝히다, 설명하다 | illuminate neither A nor B = 둘 다 설명 못 함 |
+| 12-06 | etiquette | 예절 | |
