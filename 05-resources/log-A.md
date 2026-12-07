@@ -9,6 +9,7 @@
 |---|---|---|---|---|---|
 | 08-21 | 무료 모의 (진단) | 8/27 (30%) — 2/12, 6/15 | 19/27 (70%) — 9/12, 10/15 | 3.0 | 기준선. 추정 V 141–145 / Q 158–161 |
 | 12-06 | ETS PT3 (2023) Verbal 첫 섹션 (PDF Section 2)만 | 3/15 (20%) | — | — | 32분 (제한 21분 + 11분 초과). 맞힌 3개 중 1개는 찍음. 둘째 섹션(PDF Section 3, 20문항) 미실시 → 풀고 나서 환산표로 V 점수 기록 |
+| 12-07 | ETS PT3 (2023) Verbal 전체 (S2 + S3) | **raw 10/35 → V 144** (S3 7/20) | — | — | S3 37분 30초 (제한 28분 + 9분 30초 초과). 맞힌 10개 중 4개 찍음. S3 유형별: TC 4/6, SE 1/4, RC·CR 2/10 → **병목은 RC**. V155 = raw 21 |
 
 **진단 해석 (08-21)**: Verbal 30%는 5지선다 무작위(20%) 대비 +10%p → 전략 이전에 **어휘가 병목**. Quant 70%는 개념은 서 있고 정확도·함정에서 새는 형태이며, 168은 hard 문항 정답률이 결정한다.
 → Week 1–2 배분을 트랙 A 원안(Q50/V35)에서 **Verbal 45 / Quant 35 / 어휘·AWA 20** 으로 반전, 어휘 신규 40/일.
@@ -101,6 +102,24 @@
 | 12-06 | V | RC 복수선택 | PT3 S2 #12 | 함정 | C(새 가설)를 고르고 A를 놓침. 원인 ① 종합 부족 ② 비전문가가 요약을 **번호 매겨 적고** 선택지와 대조. misled를 missile로 읽음 | |
 | 12-06 | V | RC 역할 | PT3 S2 #14 | 개념 | It is true … Still = 양보 신호 → 정답 동사 concede. B를 고름 | |
 | 12-06 | V | RC 복수선택 | PT3 S2 #15 | 함정 | B(비율 목록)를 고르고 C를 놓침. **however 문장 = 저자 입장** (저자는 '이유'를 원함). '얼마나' ≠ '왜' | |
+| 12-07 | V | 대명사 추적 | Claude 복습 #3 | 개념 | they 후보가 둘(those who / results). Unlike(무시한 사람들과 달리) + merely(깎아 말하기) → Hall은 결과를 '이를 뿐'이라 평가 → results. 사람을 고름 | |
+| 12-07 | V | 저자 입장 | Claude 복습 #5 | 개념 | account(설명)·attribute A to B를 몰라 앞 문장을 놓침. 지문에 없는 인과(무역로 → 가뭄)를 고름. **12-06 #7과 같은 '인과 지어내기' 함정** | |
+| 12-07 | V | TC 1빈칸 | Claude 복습 #1 | 개념 | Although critics ___ ↔ audiences embraced → 혹평(pan). 예측을 '옛날 걸 따라 함'으로 지어내 replicated를 고름. **Although = 앞뒤가 반대** | |
+| 12-07 | V | TC 2빈칸 | Claude 복습 #7 | 함정 | (ii) rather than clarifying → 혼란을 키우다 = exacerbate. illuminate(= clarify)는 rather than이 지운 바로 그 뜻. 예측('불러일으키다')은 맞았는데 선택지에서 뒤집힘 | |
+| 12-07 | V | TC 2빈칸 | PT3 S3 #3 | 개념 | (i) 콜론 뒤 '고급 예술가가 일상 묘사를 광고쟁이에게 넘겨줬다(ceded)' → 진지한 예술엔 없음. 반대 방향을 고름. cede 모름 | |
+| 12-07 | V | TC 3빈칸 | PT3 S3 #5 | 개념 | (iii) 경멸은 맞힘. (i)은 (iii)에서 거꾸로 추론 → 짜증(nettle). (ii) this ___ = 바로 앞 문장 = 소견(observation). nettle·objurgation·exposition 모름 | |
+| 12-07 | V | RC 비교 | PT3 S3 #7 | 개념 | 형사법 사학자는 같은 어려움을 '이미 극복함(surmounted)' → 더 많이 연구됨. 지문에 없는 '사회사 관련성'을 고름. 지문 독해 자체가 안 됨 | |
+| 12-07 | V | RC 목적 | PT3 S3 #8 | 함정 | 직업 나열 = 'not merely elite' → 폭넓은 참여의 예시. **12-06 #10과 같은 목적 문제 함정** | |
+| 12-07 | V | RC 추론 | PT3 S3 #9 | 개념 | If that were so … But recent research → 저자는 그 가정을 반박 → 틀렸으니 민사법사가 일반사에 기여. 지문에 없는 '형사법과의 유비'를 고름 | |
+| 12-07 | V | SE | PT3 S3 #12 | 함정 | 예측('유연한')과 plastic은 맞음. 짝 malleable 대신 unformed를 고름 → fully developed와 모순. plastic(형) = 가소성 있는 | |
+| 12-07 | V | SE | PT3 S3 #13 | 함정 | 단서 = 지적 위상을 높여 줬으니 → 빚졌다(beholden/indebted). '내용을 따왔다'(derivative/based on) 묶음을 고름 | |
+| 12-07 | V | SE | PT3 S3 #14 | 개념 | few inept crimes → 범인이 영리함 → acumen/shrewdness. '속임' 묶음(duplicity·equivocation)을 고름. inept·impute 모름 | |
+| 12-07 | V | RC 세부 | PT3 S3 #16 | 개념 | because 짧은 노출로도 적응이 생김 → 그 길이로 충분 → A. D는 지문과 반대(짧은 자극도 receptor fatigue를 만듦) | |
+| 12-07 | V | RC 역할 | PT3 S3 #17 | 함정 | receptor fatigue = For example로 든 '단기' 과정 → 단기 연구로 장기 노출을 설명 못 함을 보여 줌(C). A는 장기 과정으로 착각 | |
+| 12-07 | V | RC 복수선택 | PT3 S3 #18 | 개념 | 정설 = passive + reliably record → A, C. B는 반대편(Scribner) 주장. C를 '근거 부족'으로 지움. **누구의 주장인지 표시하며 읽기** | |
+| 12-07 | V | RC 어휘 | PT3 S3 #19 | 개념 | passive = 그저 기록만 함(관여 없음) → disinterested(공정한, 이해관계 없는). submissive(굴복하는)를 고름. disinterested ≠ uninterested | |
+| 12-07 | V | CR 강화 | PT3 S3 #20 | 개념 | 숨은 전제: 금지 후 노출이 실제로 끊긴다. C(화합물이 몇 달 안에 분해) → 전제를 받쳐 줌. A는 무관 | |
+| 12-07 | V | RC 추론 (한국어 진단) | OG3 4장 SET2 #4 | 함정 | As X put it = 여럿 중 한 사례 → 꺼리는 주체는 비평가 전반. '오직(exclusively)' 선택지를 고름. **누구의 주장인가: S3 #18에 이어 두 번째** | |
 
 ## 어휘 진도
 
@@ -128,6 +147,7 @@
 | 12-03 | 12-02 단어장 문맥빈칸 10 (2단계: 선택지 없이 예측 12분 38초 → 선택 8분 30초) → 4/10. foreseen 교정 확인(7번). 6번은 예측('조심스러운')이 맞았는데 반대 짝을 고름(지난번 오답 기억으로 회피). 오답 6건·단어장(날짜 갱신 14, 신규 6) 기록 | life-os 다음 블록 미착수 → 다음 세션. 다음 세션 순서: ① 12-03 오답 6문항 재확인 세트(derivative·dwell on·rebuff·impromptu·SE 2개) — **예측은 +/− 기호부터** ② life-os 다음 블록. 속도 목표: TC·SE 문항당 약 1분 |
 | 12-04 | ① 12-03 오답 재확인 6/6 (6분 33초) ② Verbal 10 → 4/10 (17분 30초, 2분 30초 초과) ③ Quant 10 → 8/10 (19분 10초, 1분 10초 초과) ④ Verbal 풀이법 수업(단서 → 방향 → 한국어 한 단어): 선택지 없는 쉬운 문장 방향 3/3, 방금 외운 단어로 3/3 | 본인 요청 "제대로 배우고 싶다" → **문제부터 내지 말고 가르친 뒤 풀게 할 것.** 다음 세션 순서: ① 12-04 짝 단어 6개(garrulous↔reticent, ostentatious↔austere, robust↔tenuous)를 안 보고 문맥 빈칸 ② 새 단어 6개를 반대말 짝으로 외우기(qualify·vindicate·invariably·divert 포함) → 쉬운 문장 → 실전 난이도 순 |
 | 12-06 | ① 12-04 짝 단어 문맥빈칸 6/6 (4분 10초) ② **공식 트랙 1회차**: PT3 Verbal 첫 섹션(PDF Section 2) 15문항 → 3/15, 32분 (11분 초과) ③ 모범 메모 해설(규칙 17) + 막힌 지점 7가지 정리: misled 오독(mis+led), 전치사+which 구문(on which → depends on), 콤마 뒤 동격, CR 질문 유형 5가지(전제·약화·강화·추론·역설), SE 선택지를 뜻의 묶음으로 나누기, 대명사·those who 추적, however 문장 = 저자 입장 | PT3 Verbal 둘째 섹션(PDF Section 3, 20문항 28분) 미실시 → 다음 회차 맨 앞. **다음 세션 순서: ① 위 7가지를 짧은 문장으로 확인 (가르친 다음 풀기) ② 12-06 단어장 문맥빈칸 ③ PT3 Section 3.** 병목 진단: 어휘 + 구문 읽기 + 문제 유형 파악 |
+| 12-07 | Anki 내보내기: 오답 단어장 전체·최우선 15 / ① 12-06 막힌 7가지 확인 5/7 (7분 10초) ② 12-06 단어장 문맥빈칸 8/10 (10분) ③ **공식 트랙 1회차 완료**: PT3 Verbal S3 7/20 (37분 30초) → PT3 Verbal 합계 raw 10/35 = **V 144** ④ **한국어 진단**: OG3 4장 SET2 #2~7을 한국어로 번역해 풀기(규칙 8 일회성 예외) → **5/6, 5분**. 영어 RC는 2/10 → **병목은 논리가 아니라 영어 독해(어휘·구문)**. 언어와 상관없는 약점은 '누구의 주장인가' 하나 | S3 RC 지문을 거의 해석 못 함. SET2 #2~7은 진단에 썼으므로 5회차에서는 영어 원문 다시 읽기로 대체. 다음 세션: ① 12-07 단어장 문맥빈칸 ② **공식 트랙 2회차: PT3 Quant 두 섹션** ③ **구문 해석 10분**: 이미 푼 PT3 S3 지문(7~9)을 한 문장씩 한국어 한 줄로 옮기기, Claude가 확인 |
 
 ## 주간 약점 분석
 
@@ -164,7 +184,7 @@
 | 12-01, 12-02, 12-03 | lucid / perspicuous | 명료한 | 짝 |
 | 12-01 | abstruse / arcane | 난해한 / 소수만 아는 | 짝이지만 "누구나 이해함"과 반대라 함정 |
 | 12-01, 12-02 | erudite | 박식한 | 쉽다는 뜻이 아님 |
-| 12-01, 12-02, 12-03 | derivative (adj.) | 독창성 없는, 모방한 | **'도함수'로 읽지 말 것**. 짝: unoriginal |
+| 12-01, 12-02, 12-03, 12-07 | derivative (adj.) | 독창성 없는, 모방한 | **'도함수'로 읽지 말 것**. 짝: unoriginal |
 | 12-01, 12-02, 12-04 | qualify (RC) | 단서를 달다, 주장의 범위를 줄이다 | RC에서는 '자격을 주다'가 아님 |
 | 12-01, 12-02 | refute | 논박하다, 반증하다 | qualify보다 강한 말 |
 | 12-01 | residual | 남아 있는, 잔여의 | |
@@ -211,18 +231,18 @@
 | 12-04 | contingent on | ~에 달려 있는 | |
 | 12-04 | by-product | 부산물 | 간접 원인을 묻는 RC 단서 |
 | 12-06 | dozen | 12, (a dozen) 여러 개 | "a dozen labs" = 열두 곳, 여러 곳 |
-| 12-06 | replicate | 재현하다, 복제하다 | 여러 실험실에서 재현됨 → 근거가 튼튼함(robust) |
+| 12-06, 12-07 | replicate | 재현하다, 복제하다 | 여러 실험실에서 재현됨 → 근거가 튼튼함(robust) |
 | 12-06 | polemical | 논쟁적인 | 정치적 발언과 같은 방향. aesthetic(미적인)과 대비 |
 | 12-06 | outspoken | 거침없이 말하는 | not outspoken = 말을 아낌 |
 | 12-06 | precedence | 먼저임, 우선(권) | the claim of precedence = '내가 최초'라는 주장 |
 | 12-06 | partisanship / omniscience / perseverance | 편파성 / 전지(全知) / 끈기 | |
-| 12-06 | untenable | 유지할 수 없는, 용납할 수 없는 | |
+| 12-06, 12-07 | untenable | 유지할 수 없는, 용납할 수 없는 | |
 | 12-06 | susceptible to | ~에 휘둘리기 쉬운, 취약한 | unaware of(모름)와 다름 |
-| 12-06 | pan | 혹평하다 | '냄비'가 아님. complimented의 반대 |
+| 12-06, 12-07 | pan | 혹평하다 | '냄비'가 아님. complimented의 반대 |
 | 12-06 | compelling | 강력한, 설득력 있는 | |
 | 12-06 | preeminence | 탁월함, 우월함 | 따라 할 만큼 좋게 봄 |
 | 12-06 | quirkiness / maladroitness | 별남 / 서투름 | mal- = 나쁜 |
-| 12-06 | galvanize | 자극하다, 활기를 불어넣다 | |
+| 12-06, 12-07 | galvanize | 자극하다, 활기를 불어넣다 | |
 | 12-06 | beguile | 속이다, 현혹하다 | 짝: mislead |
 | 12-06 | avian | 새의 | |
 | 12-06 | in every particular | 모든 점에서 | particular = 세부 사항 |
@@ -244,7 +264,7 @@
 | 12-06 | thwart | 좌절시키다, 막다 | '전복'이 아님. those who wished to thwart her = 추격자 |
 | 12-06 | snare / boon | 덫 / 이득, 혜택 | boon은 obstacle의 반대 |
 | 12-06 | obstacle / hindrance | 방해(물) | SE 짝 |
-| 12-06 | a check on / a brake on | 견제(장치) | impediment(방해물)는 더 센 −이고 짝이 없음 |
+| 12-06, 12-07 | a check on / a brake on | 견제(장치) | impediment(방해물)는 더 센 −이고 짝이 없음 |
 | 12-06 | impediment | 방해물 | |
 | 12-06 | advocate / apologist / intermediary | 옹호자 / 옹호자, 변명하는 사람 / 중개자 | |
 | 12-06 | refrain from | ~을 삼가다 | |
@@ -255,7 +275,7 @@
 | 12-06 | misapprehension / misconception | 오해 | common belief + However = 반박당하는 오해 |
 | 12-06 | displace | 대체하다, 밀어내다 | |
 | 12-06 | mislead (misled) | 잘못 이끌다, 오해하게 하다 | **mis + led. missile이 아님** |
-| 12-06 | exacerbate | 악화시키다 | |
+| 12-06, 12-07 | exacerbate | 악화시키다 | |
 | 12-06 | paucity | 부족, 결핍 | |
 | 12-06 | synthesize | 종합하다 | |
 | 12-06 | lay (author) | 비전문가의 | |
@@ -267,5 +287,50 @@
 | 12-06 | waistcoat / statuary | 조끼 / 조각상(들) | |
 | 12-06 | convention | 관습, 관례 | '회의'만 있는 게 아님 |
 | 12-06 | comport (the body) | 몸가짐을 하다, 처신하다 | |
-| 12-06 | illuminate | 밝히다, 설명하다 | illuminate neither A nor B = 둘 다 설명 못 함 |
+| 12-06, 12-07 | illuminate | 밝히다, 설명하다 | illuminate neither A nor B = 둘 다 설명 못 함 |
 | 12-06 | etiquette | 예절 | |
+| 12-07 | account (n.) | 설명, 해석 | This account = 앞 문장의 '설명'을 가리킴. '계좌'가 아님 |
+| 12-07 | attribute A to B | A의 원인을 B로 돌리다 | attribute the decline to drought = 쇠퇴의 원인을 가뭄으로 봄 |
+| 12-07 | overlook | 간과하다, 놓치다 | however와 같이 나오면 = 앞의 설명이 빠뜨린 것 → 저자 입장 |
+| 12-07 | premature | 시기상조의, 너무 이른 | merely premature = 틀린 게 아니라 '아직 이를 뿐' |
+| 12-07 | simultaneously / concurrently | 동시에 | SE 짝. though neither influenced the other = 같은 시기, 인과 없음 |
+| 12-07 | consequently / hence | 그 결과, 그러므로 | 인과 묶음. 영향이 없다는 문장과 충돌 |
+| 12-07 | belatedly | 뒤늦게 | be + late |
+| 12-07 | forgery | 위조품, 위조 | forgery exposed → 진품 주장은 untenable |
+| 12-07 | judiciary | 사법부 | executive(행정부)·legislature(입법부)와 함께 3권 |
+| 12-07 | unchecked | 견제받지 않는, 억제되지 않은 | a check on ~(견제 장치)와 같은 뿌리 |
+| 12-07 | laud (lauded) | 칭찬하다, 찬양하다 | pan(혹평)의 반대. laudatory = 칭찬하는 |
+| 12-07 | dispel | (의심·혼란을) 없애다 | dispel the confusion = 혼란 해소 → exacerbate의 반대 |
+| 12-07 | catalyst | 촉매, 계기 | 견제(check)와 반대 방향: 촉진 |
+| 12-07 | authentic | 진짜의, 진품인 | forgery의 반대 |
+| 12-07 | tortuous | 꼬불꼬불한, 난해하게 꼬인 | ↔ clear. torture(고문)가 아니라 twist(비틀다) 뿌리 |
+| 12-07 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
+| 12-07 | laudatory | 칭찬하는, 찬양 일색의 | laud의 형용사 |
+| 12-07 | disparage | 깎아내리다, 폄하하다 | laudatory의 반대 |
+| 12-07 | coalesce | 합쳐지다, 하나로 뭉치다 | disappear의 반대 방향 |
+| 12-07 | cede | 넘겨주다, 양도하다 | ceded A to B = A를 B에게 내줌 → 자기 쪽엔 없음 |
+| 12-07 | unironic / depiction | 반어 없는, 진지한 / 묘사 | |
+| 12-07 | nettle | 짜증나게 하다, 신경을 건드리다 | 쐐기풀(nettle)에 찔린 느낌. amazes·pleases와 반대 |
+| 12-07 | objurgation / exposition | 심한 꾸짖음 / 상세한 설명 | this ___ = 앞 문장(소견) → observation |
+| 12-07 | contemptuous | 경멸하는 | contempt = 경멸 |
+| 12-07 | prescient / don | 선견지명 있는 / (옷·안경을) 걸치다 | even the most casual(대충 보는) observer → 누구라도 |
+| 12-07 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
+| 12-07 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
+| 12-07 | surmount | 극복하다 | recently surmounted by X = X는 이미 넘어섬 → 연구가 진척됨 |
+| 12-07 | avowed / eradicate | 공언한 / 근절하다 | avowed mission = 내세운 목적 |
+| 12-07 | predecessor / foe / affiliation | 전임자 / 적 / 소속 | political affiliations = 정치적 소속 |
+| 12-07 | phonetic | 음성의, 발음의 | phone = 소리 |
+| 12-07 | plastic (adj.) / malleable | 유연한, 가소성 있는 | SE 짝. '플라스틱'이 아님 |
+| 12-07 | vestigial / nascent / unformed | 흔적만 남은 / 막 생겨난 / 형성되지 않은 | fully developed와 충돌하는 함정 |
+| 12-07 | beholden to / indebted to | ~에 빚진, 신세 진 | SE 짝. derivative of / based on(내용을 따옴)과 다른 묶음 |
+| 12-07 | inept | 서투른, 무능한 | few inept crimes = 범인들이 영리함 |
+| 12-07 | impute A to B | A(성질·책임)를 B에게 돌리다, 있다고 보다 | attribute A to B와 비슷 |
+| 12-07 | acumen / shrewdness | 예리함, 명민함 | SE 짝. inept의 반대 |
+| 12-07 | duplicity / equivocation / deceit | 이중성 / 얼버무림 / 속임 | '속임' 묶음 함정 |
+| 12-07 | olfactory / ambient | 후각의 / 주변의 | ambient odors = 주변 냄새 |
+| 12-07 | transient | 일시적인 | ↔ durable, long-lasting |
+| 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
+| 12-07 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
+| 12-07 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
+| 12-07 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
+| 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
