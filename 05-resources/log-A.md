@@ -10,6 +10,7 @@
 | 08-21 | 무료 모의 (진단) | 8/27 (30%) — 2/12, 6/15 | 19/27 (70%) — 9/12, 10/15 | 3.0 | 기준선. 추정 V 141–145 / Q 158–161 |
 | 12-06 | ETS PT3 (2023) Verbal 첫 섹션 (PDF Section 2)만 | 3/15 (20%) | — | — | 32분 (제한 21분 + 11분 초과). 맞힌 3개 중 1개는 찍음. 둘째 섹션(PDF Section 3, 20문항) 미실시 → 풀고 나서 환산표로 V 점수 기록 |
 | 12-07 | ETS PT3 (2023) Verbal 전체 (S2 + S3) | **raw 10/35 → V 144** (S3 7/20) | — | — | S3 37분 30초 (제한 28분 + 9분 30초 초과). 맞힌 10개 중 4개 찍음. S3 유형별: TC 4/6, SE 1/4, RC·CR 2/10 → **병목은 RC**. V155 = raw 21 |
+| 12-08 | ETS PT3 (2023) Quant 첫 섹션 (PDF Section 4)만 | — | 12/15 | — | 38분 (제한 24분 + 14분 초과). 맞힌 12개 중 #9·#11 확신 없음. 오답 3개 = 묻는 양 혼동 1·인수 판단 1·계산 실수 1. Section 5(20문항 32분) 남음 → 풀고 나서 환산 |
 
 **진단 해석 (08-21)**: Verbal 30%는 5지선다 무작위(20%) 대비 +10%p → 전략 이전에 **어휘가 병목**. Quant 70%는 개념은 서 있고 정확도·함정에서 새는 형태이며, 168은 hard 문항 정답률이 결정한다.
 → Week 1–2 배분을 트랙 A 원안(Q50/V35)에서 **Verbal 45 / Quant 35 / 어휘·AWA 20** 으로 반전, 어휘 신규 40/일.
@@ -120,6 +121,12 @@
 | 12-07 | V | RC 어휘 | PT3 S3 #19 | 개념 | passive = 그저 기록만 함(관여 없음) → disinterested(공정한, 이해관계 없는). submissive(굴복하는)를 고름. disinterested ≠ uninterested | |
 | 12-07 | V | CR 강화 | PT3 S3 #20 | 개념 | 숨은 전제: 금지 후 노출이 실제로 끊긴다. C(화합물이 몇 달 안에 분해) → 전제를 받쳐 줌. A는 무관 | |
 | 12-07 | V | RC 추론 (한국어 진단) | OG3 4장 SET2 #4 | 함정 | As X put it = 여럿 중 한 사례 → 꺼리는 주체는 비평가 전반. '오직(exclusively)' 선택지를 고름. **누구의 주장인가: S3 #18에 이어 두 번째** | |
+| 12-08 | V | SE | Claude 복습 #2 | 함정 | Although ↔ masterpiece → 출간 당시 혹평(−) = panned, disparaged. lauded·extolled(칭찬) 짝이 함정. **SE에 짝이 두 쌍이면 방향으로 고른다** | |
+| 12-08 | V | TC | Claude 복습 #8 | 개념 | 예측(모호·꼬인)은 맞음. 12/07 단어 tortuous(꼬인)를 못 알아보고 plastic을 고름 | |
+| 12-08 | V | SE | Claude 복습 #9 | 실수 | **Select exactly TWO인데 A 하나만 고름 — 11/30에 이어 두 번째.** 짝은 impartial | |
+| 12-08 | Q | 배수·약수 | PT3 S4 #12 | 개념 | 8 = 2³, 15 = 3·5 → 반드시 2³·3·5의 약수. 24 = 2³·3 ✓, 45 = 3²·5는 3이 두 번 필요해서 ✗. 소인수분해까지 하고 선택지 대조에서 멈춤 | |
+| 12-08 | Q | 확률 | PT3 S4 #13 | 함정 | p + p/2 + p/4 = 1 → 4:2:1로 7조각까지는 맞음. **p는 4조각 = 4/7**인데 1조각(1/7)을 답함 → 묻는 양 재확인 | |
+| 12-08 | Q | 일차식 문장제 | PT3 S4 #15 | 실수 | 705,000 − 570,000 = 135,000(125,000으로 계산) → v = 27, f = 30,000. **계산값이 선택지에 없으면 계산 실수 신호 → 다른 식에 넣어 검산** | |
 
 ## 어휘 진도
 
@@ -148,6 +155,7 @@
 | 12-04 | ① 12-03 오답 재확인 6/6 (6분 33초) ② Verbal 10 → 4/10 (17분 30초, 2분 30초 초과) ③ Quant 10 → 8/10 (19분 10초, 1분 10초 초과) ④ Verbal 풀이법 수업(단서 → 방향 → 한국어 한 단어): 선택지 없는 쉬운 문장 방향 3/3, 방금 외운 단어로 3/3 | 본인 요청 "제대로 배우고 싶다" → **문제부터 내지 말고 가르친 뒤 풀게 할 것.** 다음 세션 순서: ① 12-04 짝 단어 6개(garrulous↔reticent, ostentatious↔austere, robust↔tenuous)를 안 보고 문맥 빈칸 ② 새 단어 6개를 반대말 짝으로 외우기(qualify·vindicate·invariably·divert 포함) → 쉬운 문장 → 실전 난이도 순 |
 | 12-06 | ① 12-04 짝 단어 문맥빈칸 6/6 (4분 10초) ② **공식 트랙 1회차**: PT3 Verbal 첫 섹션(PDF Section 2) 15문항 → 3/15, 32분 (11분 초과) ③ 모범 메모 해설(규칙 17) + 막힌 지점 7가지 정리: misled 오독(mis+led), 전치사+which 구문(on which → depends on), 콤마 뒤 동격, CR 질문 유형 5가지(전제·약화·강화·추론·역설), SE 선택지를 뜻의 묶음으로 나누기, 대명사·those who 추적, however 문장 = 저자 입장 | PT3 Verbal 둘째 섹션(PDF Section 3, 20문항 28분) 미실시 → 다음 회차 맨 앞. **다음 세션 순서: ① 위 7가지를 짧은 문장으로 확인 (가르친 다음 풀기) ② 12-06 단어장 문맥빈칸 ③ PT3 Section 3.** 병목 진단: 어휘 + 구문 읽기 + 문제 유형 파악 |
 | 12-07 | Anki 내보내기: 오답 단어장 전체·최우선 15 / ① 12-06 막힌 7가지 확인 5/7 (7분 10초) ② 12-06 단어장 문맥빈칸 8/10 (10분) ③ **공식 트랙 1회차 완료**: PT3 Verbal S3 7/20 (37분 30초) → PT3 Verbal 합계 raw 10/35 = **V 144** ④ **한국어 진단**: OG3 4장 SET2 #2~7을 한국어로 번역해 풀기(규칙 8 일회성 예외) → **5/6, 5분**. 영어 RC는 2/10 → **병목은 논리가 아니라 영어 독해(어휘·구문)**. 언어와 상관없는 약점은 '누구의 주장인가' 하나 | S3 RC 지문을 거의 해석 못 함. SET2 #2~7은 진단에 썼으므로 5회차에서는 영어 원문 다시 읽기로 대체. 다음 세션: ① 12-07 단어장 문맥빈칸 ② **공식 트랙 2회차: PT3 Quant 두 섹션** ③ **구문 해석 10분**: 이미 푼 PT3 S3 지문(7~9)을 한 문장씩 한국어 한 줄로 옮기기, Claude가 확인 |
+| 12-08 | ① 12-07 단어장 문맥빈칸 7/10 (약 9분). 오답: SE 방향(Although) 1, tortuous 인식 1, SE에서 하나만 고름 1(11/30 이후 두 번째) ② **공식 트랙 2회차 절반**: PT3 Quant S4 12/15 (38분, 14분 초과). QC 5/5. 오답 = 묻는 양 혼동(#13), 선택지 소인수 대조 누락(#12), 뺄셈 실수(#15). **Quant는 영어가 병목이 아님** | PT3 Quant S5(20문항 32분) 미실시 → 다음 회차 맨 앞, 풀고 나서 환산표로 Q 점수 기록. 구문 해석 10분(PT3 S3 지문 7~9)도 이월. 다음 세션: ① 12-08 단어 문맥빈칸 ② PT3 Q S5 ③ 겹침 공식(neither = 전체 − (A + B − 둘 다))과 대입 숫자(−2, −1/2, 1/2, 2) 확인. **Quant 습관: 답 고르기 전에 '묻는 것 = ?' 적기, 계산값이 선택지에 없으면 검산, 큰 수 계산은 화면 계산기** |
 
 ## 주간 약점 분석
 
@@ -238,11 +246,11 @@
 | 12-06 | partisanship / omniscience / perseverance | 편파성 / 전지(全知) / 끈기 | |
 | 12-06, 12-07 | untenable | 유지할 수 없는, 용납할 수 없는 | |
 | 12-06 | susceptible to | ~에 휘둘리기 쉬운, 취약한 | unaware of(모름)와 다름 |
-| 12-06, 12-07 | pan | 혹평하다 | '냄비'가 아님. complimented의 반대 |
+| 12-06, 12-07, 12-08 | pan | 혹평하다 | '냄비'가 아님. complimented의 반대 |
 | 12-06 | compelling | 강력한, 설득력 있는 | |
 | 12-06 | preeminence | 탁월함, 우월함 | 따라 할 만큼 좋게 봄 |
 | 12-06 | quirkiness / maladroitness | 별남 / 서투름 | mal- = 나쁜 |
-| 12-06, 12-07 | galvanize | 자극하다, 활기를 불어넣다 | |
+| 12-06, 12-07, 12-08 | galvanize | 자극하다, 활기를 불어넣다 | |
 | 12-06 | beguile | 속이다, 현혹하다 | 짝: mislead |
 | 12-06 | avian | 새의 | |
 | 12-06 | in every particular | 모든 점에서 | particular = 세부 사항 |
@@ -299,38 +307,48 @@
 | 12-07 | forgery | 위조품, 위조 | forgery exposed → 진품 주장은 untenable |
 | 12-07 | judiciary | 사법부 | executive(행정부)·legislature(입법부)와 함께 3권 |
 | 12-07 | unchecked | 견제받지 않는, 억제되지 않은 | a check on ~(견제 장치)와 같은 뿌리 |
-| 12-07 | laud (lauded) | 칭찬하다, 찬양하다 | pan(혹평)의 반대. laudatory = 칭찬하는 |
+| 12-07, 12-08 | laud (lauded) | 칭찬하다, 찬양하다 | pan(혹평)의 반대. laudatory = 칭찬하는 |
 | 12-07 | dispel | (의심·혼란을) 없애다 | dispel the confusion = 혼란 해소 → exacerbate의 반대 |
 | 12-07 | catalyst | 촉매, 계기 | 견제(check)와 반대 방향: 촉진 |
 | 12-07 | authentic | 진짜의, 진품인 | forgery의 반대 |
-| 12-07 | tortuous | 꼬불꼬불한, 난해하게 꼬인 | ↔ clear. torture(고문)가 아니라 twist(비틀다) 뿌리 |
-| 12-07 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
-| 12-07 | laudatory | 칭찬하는, 찬양 일색의 | laud의 형용사 |
-| 12-07 | disparage | 깎아내리다, 폄하하다 | laudatory의 반대 |
+| 12-07, 12-08 | tortuous | 꼬불꼬불한, 난해하게 꼬인 | ↔ clear. torture(고문)가 아니라 twist(비틀다) 뿌리 |
+| 12-07, 12-08 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
+| 12-07, 12-08 | laudatory | 칭찬하는, 찬양 일색의 | laud의 형용사 |
+| 12-07, 12-08 | disparage | 깎아내리다, 폄하하다 | laudatory의 반대 |
 | 12-07 | coalesce | 합쳐지다, 하나로 뭉치다 | disappear의 반대 방향 |
-| 12-07 | cede | 넘겨주다, 양도하다 | ceded A to B = A를 B에게 내줌 → 자기 쪽엔 없음 |
+| 12-07, 12-08 | cede | 넘겨주다, 양도하다 | ceded A to B = A를 B에게 내줌 → 자기 쪽엔 없음 |
 | 12-07 | unironic / depiction | 반어 없는, 진지한 / 묘사 | |
-| 12-07 | nettle | 짜증나게 하다, 신경을 건드리다 | 쐐기풀(nettle)에 찔린 느낌. amazes·pleases와 반대 |
+| 12-07, 12-08 | nettle | 짜증나게 하다, 신경을 건드리다 | 쐐기풀(nettle)에 찔린 느낌. amazes·pleases와 반대 |
 | 12-07 | objurgation / exposition | 심한 꾸짖음 / 상세한 설명 | this ___ = 앞 문장(소견) → observation |
 | 12-07 | contemptuous | 경멸하는 | contempt = 경멸 |
 | 12-07 | prescient / don | 선견지명 있는 / (옷·안경을) 걸치다 | even the most casual(대충 보는) observer → 누구라도 |
-| 12-07 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
-| 12-07 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
+| 12-07, 12-08 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
+| 12-07, 12-08 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
 | 12-07 | surmount | 극복하다 | recently surmounted by X = X는 이미 넘어섬 → 연구가 진척됨 |
 | 12-07 | avowed / eradicate | 공언한 / 근절하다 | avowed mission = 내세운 목적 |
 | 12-07 | predecessor / foe / affiliation | 전임자 / 적 / 소속 | political affiliations = 정치적 소속 |
 | 12-07 | phonetic | 음성의, 발음의 | phone = 소리 |
-| 12-07 | plastic (adj.) / malleable | 유연한, 가소성 있는 | SE 짝. '플라스틱'이 아님 |
-| 12-07 | vestigial / nascent / unformed | 흔적만 남은 / 막 생겨난 / 형성되지 않은 | fully developed와 충돌하는 함정 |
+| 12-07, 12-08 | plastic (adj.) / malleable | 유연한, 가소성 있는 | SE 짝. '플라스틱'이 아님 |
+| 12-07, 12-08 | vestigial / nascent / unformed | 흔적만 남은 / 막 생겨난 / 형성되지 않은 | fully developed와 충돌하는 함정 |
 | 12-07 | beholden to / indebted to | ~에 빚진, 신세 진 | SE 짝. derivative of / based on(내용을 따옴)과 다른 묶음 |
 | 12-07 | inept | 서투른, 무능한 | few inept crimes = 범인들이 영리함 |
 | 12-07 | impute A to B | A(성질·책임)를 B에게 돌리다, 있다고 보다 | attribute A to B와 비슷 |
 | 12-07 | acumen / shrewdness | 예리함, 명민함 | SE 짝. inept의 반대 |
 | 12-07 | duplicity / equivocation / deceit | 이중성 / 얼버무림 / 속임 | '속임' 묶음 함정 |
 | 12-07 | olfactory / ambient | 후각의 / 주변의 | ambient odors = 주변 냄새 |
-| 12-07 | transient | 일시적인 | ↔ durable, long-lasting |
+| 12-07, 12-08 | transient | 일시적인 | ↔ durable, long-lasting |
 | 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
-| 12-07 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
-| 12-07 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
-| 12-07 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
+| 12-07, 12-08 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
+| 12-07, 12-08 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
+| 12-07, 12-08 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
 | 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
+| 12-08 | extol (extolled) | 극찬하다 | laud와 같은 +. Although … masterpiece(역접)면 출간 당시는 − → panned·disparaged |
+| 12-08 | impartial | 공정한, 편파적이지 않은 | partial(편파적인)의 반대. disinterested와 SE 짝 |
+| 12-08 | arbiter | 중재자, 심판 | arbitrate = 중재하다 |
+| 12-08 | have a stake in | ~에 이해관계가 있다 | no financial stake = 금전적 이해관계 없음 → disinterested |
+| 12-08 | transparent | 투명한, 명백한 | tortuous(꼬인)의 반대 |
+| 12-08 | nested clauses | 겹겹이 끼워 넣은 절 | 꼬인 문장 → tortuous |
+| 12-08 | mutually exclusive | 서로 배타적인 (동시에 안 일어남) | 결과가 전부 나열되면 확률의 합 = 1 (PT3 S4 #13) |
+| 12-08 | respectively | 각각 (나열 순서대로) | probabilities p, p/2, p/4, respectively = 1번 결과가 p, 2번이 p/2 … |
+| 12-08 | directly proportional to | ~에 정비례하는 | variable expense = v × units. fixed expense = 고정비 |
+| 12-08 | divisible by / must be | ~로 나누어떨어지는 / 반드시 ~이다 | must be divisible = 모든 경우에 성립해야 함 → 최소공배수 기준 |
