@@ -127,6 +127,9 @@
 | 12-08 | Q | 배수·약수 | PT3 S4 #12 | 개념 | 8 = 2³, 15 = 3·5 → 반드시 2³·3·5의 약수. 24 = 2³·3 ✓, 45 = 3²·5는 3이 두 번 필요해서 ✗. 소인수분해까지 하고 선택지 대조에서 멈춤 | |
 | 12-08 | Q | 확률 | PT3 S4 #13 | 함정 | p + p/2 + p/4 = 1 → 4:2:1로 7조각까지는 맞음. **p는 4조각 = 4/7**인데 1조각(1/7)을 답함 → 묻는 양 재확인 | |
 | 12-08 | Q | 일차식 문장제 | PT3 S4 #15 | 실수 | 705,000 − 570,000 = 135,000(125,000으로 계산) → v = 27, f = 30,000. **계산값이 선택지에 없으면 계산 실수 신호 → 다른 식에 넣어 검산** | |
+| 12-10 | Q | 확률 | Claude 복습 #7 | 함정 | 3q + 2q + q = 1 → q = 1/6까지는 맞음. **B는 2q = 1/3**인데 q(1/6)를 답함. 12-08 PT3 S4 #13과 같은 함정 두 번째. '묻는 것 = ?'를 안 적음 | |
+| 12-10 | Q | 배수·약수 | Claude 복습 #9 | 개념 | n은 lcm(6, 10) = 30의 배수 → n의 약수로 확실한 것 = 30의 약수 → 15, 30. D만 고르고 15를 놓침(Select ALL). 12-08 PT3 S4 #12와 같은 개념 두 번째. **소인수 개수를 세서 선택지마다 대조** | |
+| 12-10 | V | TC 1빈칸 | OG3 4장 SET1 #1 | 개념 | 예측(정부가 손 떼기)은 맞음. improvisation(즉흥)을 '자유 방임'으로 이어 붙여 고름. **빈칸 + of 뒤 명사를 붙여 읽기**: ___ of interference = 간섭을 없앰 → elimination | |
 
 ## 어휘 진도
 
@@ -156,6 +159,7 @@
 | 12-06 | ① 12-04 짝 단어 문맥빈칸 6/6 (4분 10초) ② **공식 트랙 1회차**: PT3 Verbal 첫 섹션(PDF Section 2) 15문항 → 3/15, 32분 (11분 초과) ③ 모범 메모 해설(규칙 17) + 막힌 지점 7가지 정리: misled 오독(mis+led), 전치사+which 구문(on which → depends on), 콤마 뒤 동격, CR 질문 유형 5가지(전제·약화·강화·추론·역설), SE 선택지를 뜻의 묶음으로 나누기, 대명사·those who 추적, however 문장 = 저자 입장 | PT3 Verbal 둘째 섹션(PDF Section 3, 20문항 28분) 미실시 → 다음 회차 맨 앞. **다음 세션 순서: ① 위 7가지를 짧은 문장으로 확인 (가르친 다음 풀기) ② 12-06 단어장 문맥빈칸 ③ PT3 Section 3.** 병목 진단: 어휘 + 구문 읽기 + 문제 유형 파악 |
 | 12-07 | Anki 내보내기: 오답 단어장 전체·최우선 15 / ① 12-06 막힌 7가지 확인 5/7 (7분 10초) ② 12-06 단어장 문맥빈칸 8/10 (10분) ③ **공식 트랙 1회차 완료**: PT3 Verbal S3 7/20 (37분 30초) → PT3 Verbal 합계 raw 10/35 = **V 144** ④ **한국어 진단**: OG3 4장 SET2 #2~7을 한국어로 번역해 풀기(규칙 8 일회성 예외) → **5/6, 5분**. 영어 RC는 2/10 → **병목은 논리가 아니라 영어 독해(어휘·구문)**. 언어와 상관없는 약점은 '누구의 주장인가' 하나 | S3 RC 지문을 거의 해석 못 함. SET2 #2~7은 진단에 썼으므로 5회차에서는 영어 원문 다시 읽기로 대체. 다음 세션: ① 12-07 단어장 문맥빈칸 ② **공식 트랙 2회차: PT3 Quant 두 섹션** ③ **구문 해석 10분**: 이미 푼 PT3 S3 지문(7~9)을 한 문장씩 한국어 한 줄로 옮기기, Claude가 확인 |
 | 12-08 | ① 12-07 단어장 문맥빈칸 7/10 (약 9분). 오답: SE 방향(Although) 1, tortuous 인식 1, SE에서 하나만 고름 1(11/30 이후 두 번째) ② **공식 트랙 2회차 절반**: PT3 Quant S4 12/15 (38분, 14분 초과). QC 5/5. 오답 = 묻는 양 혼동(#13), 선택지 소인수 대조 누락(#12), 뺄셈 실수(#15). **Quant는 영어가 병목이 아님** | PT3 Quant S5(20문항 32분) 미실시 → 다음 회차 맨 앞, 풀고 나서 환산표로 Q 점수 기록. 구문 해석 10분(PT3 S3 지문 7~9)도 이월. 다음 세션: ① 12-08 단어 문맥빈칸 ② PT3 Q S5 ③ 겹침 공식(neither = 전체 − (A + B − 둘 다))과 대입 숫자(−2, −1/2, 1/2, 2) 확인. **Quant 습관: 답 고르기 전에 '묻는 것 = ?' 적기, 계산값이 선택지에 없으면 검산, 큰 수 계산은 화면 계산기** |
+| 12-10 | ① 12-08 단어 문맥빈칸 8/10 (11분 10초). 오답 = Quant 단어 문항 2개: 묻는 양 혼동(q를 답함, 12-08 #13에 이어 두 번째), 약수 선택지 대조 누락(12-08 #12에 이어 두 번째). 9번 후속 설명: '30의 약수인가'로 판정 ② PT3 Quant S5 옮겨 출제했으나 본인 요청으로 Verbal 전환 → **공식 트랙 3회차 완료: OG3 4장 SET1 7/8** (약 10분 10초, 시간 안에 끝냄). 오답 #1 improvisation(예측은 맞고 선택지에서 엇갈림) | **2회차 후반 PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞** (13~15번 표는 PDF 64~67쪽, 나머지는 Claude가 옮김), 풀고 나서 Q 환산. 구문 해석(PT3 S3 지문 7~9) 이월. 다음 세션: ① 12-10 단어 문맥빈칸 ② 4회차 OG3 6장 SET1 또는 PT3 Q S5 ③ Quant는 답 전에 '묻는 것 = ?' 적기 |
 
 ## 주간 약점 분석
 
@@ -322,8 +326,8 @@
 | 12-07 | objurgation / exposition | 심한 꾸짖음 / 상세한 설명 | this ___ = 앞 문장(소견) → observation |
 | 12-07 | contemptuous | 경멸하는 | contempt = 경멸 |
 | 12-07 | prescient / don | 선견지명 있는 / (옷·안경을) 걸치다 | even the most casual(대충 보는) observer → 누구라도 |
-| 12-07, 12-08 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
-| 12-07, 12-08 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
+| 12-07, 12-08, 12-10 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
+| 12-07, 12-08, 12-10 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
 | 12-07 | surmount | 극복하다 | recently surmounted by X = X는 이미 넘어섬 → 연구가 진척됨 |
 | 12-07 | avowed / eradicate | 공언한 / 근절하다 | avowed mission = 내세운 목적 |
 | 12-07 | predecessor / foe / affiliation | 전임자 / 적 / 소속 | political affiliations = 정치적 소속 |
@@ -338,17 +342,30 @@
 | 12-07 | olfactory / ambient | 후각의 / 주변의 | ambient odors = 주변 냄새 |
 | 12-07, 12-08 | transient | 일시적인 | ↔ durable, long-lasting |
 | 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
-| 12-07, 12-08 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
+| 12-07, 12-08, 12-10 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
 | 12-07, 12-08 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
 | 12-07, 12-08 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
 | 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
 | 12-08 | extol (extolled) | 극찬하다 | laud와 같은 +. Although … masterpiece(역접)면 출간 당시는 − → panned·disparaged |
 | 12-08 | impartial | 공정한, 편파적이지 않은 | partial(편파적인)의 반대. disinterested와 SE 짝 |
-| 12-08 | arbiter | 중재자, 심판 | arbitrate = 중재하다 |
+| 12-08, 12-10 | arbiter | 중재자, 심판 | arbitrate = 중재하다 |
 | 12-08 | have a stake in | ~에 이해관계가 있다 | no financial stake = 금전적 이해관계 없음 → disinterested |
 | 12-08 | transparent | 투명한, 명백한 | tortuous(꼬인)의 반대 |
 | 12-08 | nested clauses | 겹겹이 끼워 넣은 절 | 꼬인 문장 → tortuous |
-| 12-08 | mutually exclusive | 서로 배타적인 (동시에 안 일어남) | 결과가 전부 나열되면 확률의 합 = 1 (PT3 S4 #13) |
-| 12-08 | respectively | 각각 (나열 순서대로) | probabilities p, p/2, p/4, respectively = 1번 결과가 p, 2번이 p/2 … |
+| 12-08, 12-10 | mutually exclusive | 서로 배타적인 (동시에 안 일어남) | 결과가 전부 나열되면 확률의 합 = 1 (PT3 S4 #13) |
+| 12-08, 12-10 | respectively | 각각 (나열 순서대로) | probabilities p, p/2, p/4, respectively = 1번 결과가 p, 2번이 p/2 … |
 | 12-08 | directly proportional to | ~에 정비례하는 | variable expense = v × units. fixed expense = 고정비 |
-| 12-08 | divisible by / must be | ~로 나누어떨어지는 / 반드시 ~이다 | must be divisible = 모든 경우에 성립해야 함 → 최소공배수 기준 |
+| 12-08, 12-10 | divisible by / must be | ~로 나누어떨어지는 / 반드시 ~이다 | must be divisible = 모든 경우에 성립해야 함 → 최소공배수 기준 |
+| 12-10 | litigant | 소송 당사자 | litigation(소송)을 하는 사람. 심판(arbiter)이 아니라 다투는 쪽 |
+| 12-10 | novice | 초보자, 신참 | ↔ veteran, expert. 'final ___ of taste' 자리에는 안 맞음 |
+| 12-10 | skeptic | 회의론자, 의심하는 사람 | 판정을 내리는 쪽이 아니라 의심하는 쪽 |
+| 12-10 | dismissive | 무시하는, 일축하는 | dismiss(물리치다)의 형용사. favorable의 반대 |
+| 12-10 | make / end a career | 출세시키다 / 경력을 끝장내다 | 리뷰 하나로 경력이 갈림 → 최종 판정자(arbiter) |
+| 12-10 | divisor / least common multiple | 약수 / 최소공배수 | must be a divisor of n = n이 어떤 값이든 나누어야 함. 6·10의 배수 → lcm 30의 배수 |
+| 12-10 | improvisation / intensification | 즉흥 / 강화 | improvise = 즉석에서 하다. '자유로움'이 아님. ___ of interference 자리에선 elimination(제거) |
+| 12-10 | dominant interests / interference | 지배적 이익집단 / 간섭 | interests(복수) = 이해관계자 집단. left alone = 간섭받지 않으면 |
+| 12-10 | harbinger / prophetic | 전조 / 예언적인, 앞일을 알리는 | 짝: harbingers of ~ or prophetic signs of ~ (같은 방향 나열) |
+| 12-10 | virtual | 사실상의, 거의 ~인 | '가상의' 뜻만 알면 함정. a virtual certainty = 사실상 확실 |
+| 12-10 | activism / apathy / affability | 적극적 (정치·사회) 활동 / 무관심 / 상냥함, 붙임성 | In stark contrast to later ___ ↔ indifferent → activism. affable = 상냥한 |
+| 12-10 | rife with / in stark contrast to | ~이 가득한(주로 나쁜 것) / ~과 극명하게 대조적으로 | despite … rife with political activity = 정치 활동이 넘쳤는데도 (무관심) |
+| 12-10 | standing / phony / undiminished | (사회적) 위상, 평판 / 가짜의 / 줄어들지 않은 | though shaken by phony allegations, emerged ___ → 흔들렸지만 결국 '멀쩡' (승리가 아님) |
