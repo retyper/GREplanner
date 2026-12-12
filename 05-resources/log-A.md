@@ -110,7 +110,7 @@
 | 12-07 | V | TC 2빈칸 | PT3 S3 #3 | 개념 | (i) 콜론 뒤 '고급 예술가가 일상 묘사를 광고쟁이에게 넘겨줬다(ceded)' → 진지한 예술엔 없음. 반대 방향을 고름. cede 모름 | |
 | 12-07 | V | TC 3빈칸 | PT3 S3 #5 | 개념 | (iii) 경멸은 맞힘. (i)은 (iii)에서 거꾸로 추론 → 짜증(nettle). (ii) this ___ = 바로 앞 문장 = 소견(observation). nettle·objurgation·exposition 모름 | |
 | 12-07 | V | RC 비교 | PT3 S3 #7 | 개념 | 형사법 사학자는 같은 어려움을 '이미 극복함(surmounted)' → 더 많이 연구됨. 지문에 없는 '사회사 관련성'을 고름. 지문 독해 자체가 안 됨 | |
-| 12-07 | V | RC 목적 | PT3 S3 #8 | 함정 | 직업 나열 = 'not merely elite' → 폭넓은 참여의 예시. **12-06 #10과 같은 목적 문제 함정** | |
+| 12-07 | V | RC 목적 | PT3 S3 #8 | 함정 | 직업 나열 = 'not merely elite' → 폭넓은 참여의 예시. **12-06 #10과 같은 목적 문제 함정** | ✓ 12-12 |
 | 12-07 | V | RC 추론 | PT3 S3 #9 | 개념 | If that were so … But recent research → 저자는 그 가정을 반박 → 틀렸으니 민사법사가 일반사에 기여. 지문에 없는 '형사법과의 유비'를 고름 | |
 | 12-07 | V | SE | PT3 S3 #12 | 함정 | 예측('유연한')과 plastic은 맞음. 짝 malleable 대신 unformed를 고름 → fully developed와 모순. plastic(형) = 가소성 있는 | |
 | 12-07 | V | SE | PT3 S3 #13 | 함정 | 단서 = 지적 위상을 높여 줬으니 → 빚졌다(beholden/indebted). '내용을 따왔다'(derivative/based on) 묶음을 고름 | |
@@ -130,6 +130,18 @@
 | 12-10 | Q | 확률 | Claude 복습 #7 | 함정 | 3q + 2q + q = 1 → q = 1/6까지는 맞음. **B는 2q = 1/3**인데 q(1/6)를 답함. 12-08 PT3 S4 #13과 같은 함정 두 번째. '묻는 것 = ?'를 안 적음 | |
 | 12-10 | Q | 배수·약수 | Claude 복습 #9 | 개념 | n은 lcm(6, 10) = 30의 배수 → n의 약수로 확실한 것 = 30의 약수 → 15, 30. D만 고르고 15를 놓침(Select ALL). 12-08 PT3 S4 #12와 같은 개념 두 번째. **소인수 개수를 세서 선택지마다 대조** | |
 | 12-10 | V | TC 1빈칸 | OG3 4장 SET1 #1 | 개념 | 예측(정부가 손 떼기)은 맞음. improvisation(즉흥)을 '자유 방임'으로 이어 붙여 고름. **빈칸 + of 뒤 명사를 붙여 읽기**: ___ of interference = 간섭을 없앰 → elimination | |
+| 12-12 | V | TC 1빈칸 | Claude 복습 #1 | 개념 | indifferent(무관심)의 반대라는 방향은 맞음. 괄호 안 예시(행진·청원·파업) = 활동 → activism. affability(상냥함)를 고름. **괄호 안이 빈칸의 정의** | |
+| 12-12 | V | SE | Claude 복습 #3 | 개념 | 진지한 검토를 기대했는데 포기할 정도 → 무시·경멸(−) = dismissive, scornful. E는 맞고 dismissive를 못 알아봄(12-10 단어). 짝이 안 보이면 남은 선택지의 +/−부터 표시 | |
+| 12-12 | V | TC 1빈칸 | Claude 복습 #4 | 함정 | 98% 개표 + 크게 뒤짐 = 패배는 사실상 확실 → virtual. although는 '아직 공식 발표는 없음'에만 걸림. 앞부분까지 뒤집어 negligible을 고름 | |
+| 12-12 | V | SE | Claude 복습 #9 | 함정 | 위조 문서가 많다 → so 확인해야 함. 짝은 rife with = replete with. **devoid of(없는) + replete with(가득한)는 서로 반대말 → SE 두 답은 뜻이 같아야 함** | |
+| 12-12 | V | SE | Claude 복습 #10 | 개념 | 공정함 예측은 맞음. disinterested(공정한) 대신 uninterested(관심 없는)를 고름. 12-07 S3 #19에 이어 두 번째 | |
+| 12-12 | V | TC 2빈칸 | OG3 4장 SET3 #3 | 함정 | hide important differences → 차이를 숨김 = 속이는 광고(deceptive), 실제 후보들은 서로 다름(dissimilar). **빈칸 뒤 yet 절이 두 빈칸을 다 설명** | |
+| 12-12 | V | TC 3빈칸 | OG3 4장 SET3 #4 | 개념 | (i)·(iii)는 맞음. (ii) 정부 역할은 연구 지원 + 특허청 → aside from supporting(~을 지원하는 것 말고도). 구 전체를 넣고 이어 읽기 | |
+| 12-12 | V | TC 3빈칸 | OG3 4장 SET3 #5 | 개념 | (i)·(ii)는 맞음. 아무도 엉터리 특허를 파헤치지 않음 → For this reason 가짜(bogus) 장치도 특허를 받음. obsolete(구식)를 고름 | |
+| 12-12 | V | SE | OG3 4장 SET3 #7 | 함정 | 구두쇠(miserliness)와 '혼동하면 안 되는' 것 = 닮았지만 나쁘지 않은 것 → frugality, thrift(절약). intolerance(편협)를 고름. SE 두 답 뜻 대조 안 함 | |
+| 12-12 | V | SE | OG3 4장 SET3 #8 | 개념 | convoluted(꼬인) → complicated, involved. **involved = 복잡한**(형용사)을 몰라 fanciful(공상적인)을 고름 | |
+| 12-12 | V | RC 비교 | PT3 S3 #7 (재풀이) | 개념 | 두 대상을 비교하는 문장은 S4 하나 → 형법사 쪽은 어려움을 이미 극복 = 더 많이 연구됨. 민법의 어려움만 말하는 S3을 근거로 고름. **비교 문제는 두 대상이 함께 나오는 문장부터 찾기** | |
+| 12-12 | V | RC 추론 | PT3 S3 #9 (재풀이) | 함정 | 저자는 But으로 가정을 반박 → '가정이 맞다'는 선택지는 바로 탈락. 가정이 나온 까닭을 지문 밖에서 지어냄(이유 1 어려움과 이유 2 가정을 섞음). **저자가 동의하는가(+/−)부터 표시** | |
 
 ## 어휘 진도
 
@@ -160,6 +172,7 @@
 | 12-07 | Anki 내보내기: 오답 단어장 전체·최우선 15 / ① 12-06 막힌 7가지 확인 5/7 (7분 10초) ② 12-06 단어장 문맥빈칸 8/10 (10분) ③ **공식 트랙 1회차 완료**: PT3 Verbal S3 7/20 (37분 30초) → PT3 Verbal 합계 raw 10/35 = **V 144** ④ **한국어 진단**: OG3 4장 SET2 #2~7을 한국어로 번역해 풀기(규칙 8 일회성 예외) → **5/6, 5분**. 영어 RC는 2/10 → **병목은 논리가 아니라 영어 독해(어휘·구문)**. 언어와 상관없는 약점은 '누구의 주장인가' 하나 | S3 RC 지문을 거의 해석 못 함. SET2 #2~7은 진단에 썼으므로 5회차에서는 영어 원문 다시 읽기로 대체. 다음 세션: ① 12-07 단어장 문맥빈칸 ② **공식 트랙 2회차: PT3 Quant 두 섹션** ③ **구문 해석 10분**: 이미 푼 PT3 S3 지문(7~9)을 한 문장씩 한국어 한 줄로 옮기기, Claude가 확인 |
 | 12-08 | ① 12-07 단어장 문맥빈칸 7/10 (약 9분). 오답: SE 방향(Although) 1, tortuous 인식 1, SE에서 하나만 고름 1(11/30 이후 두 번째) ② **공식 트랙 2회차 절반**: PT3 Quant S4 12/15 (38분, 14분 초과). QC 5/5. 오답 = 묻는 양 혼동(#13), 선택지 소인수 대조 누락(#12), 뺄셈 실수(#15). **Quant는 영어가 병목이 아님** | PT3 Quant S5(20문항 32분) 미실시 → 다음 회차 맨 앞, 풀고 나서 환산표로 Q 점수 기록. 구문 해석 10분(PT3 S3 지문 7~9)도 이월. 다음 세션: ① 12-08 단어 문맥빈칸 ② PT3 Q S5 ③ 겹침 공식(neither = 전체 − (A + B − 둘 다))과 대입 숫자(−2, −1/2, 1/2, 2) 확인. **Quant 습관: 답 고르기 전에 '묻는 것 = ?' 적기, 계산값이 선택지에 없으면 검산, 큰 수 계산은 화면 계산기** |
 | 12-10 | ① 12-08 단어 문맥빈칸 8/10 (11분 10초). 오답 = Quant 단어 문항 2개: 묻는 양 혼동(q를 답함, 12-08 #13에 이어 두 번째), 약수 선택지 대조 누락(12-08 #12에 이어 두 번째). 9번 후속 설명: '30의 약수인가'로 판정 ② PT3 Quant S5 옮겨 출제했으나 본인 요청으로 Verbal 전환 → **공식 트랙 3회차 완료: OG3 4장 SET1 7/8** (약 10분 10초, 시간 안에 끝냄). 오답 #1 improvisation(예측은 맞고 선택지에서 엇갈림) | **2회차 후반 PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞** (13~15번 표는 PDF 64~67쪽, 나머지는 Claude가 옮김), 풀고 나서 Q 환산. 구문 해석(PT3 S3 지문 7~9) 이월. 다음 세션: ① 12-10 단어 문맥빈칸 ② 4회차 OG3 6장 SET1 또는 PT3 Q S5 ③ Quant는 답 전에 '묻는 것 = ?' 적기 |
+| 12-12 | (Verbal 위주) ① 12-10 단어 문맥빈칸 5/10 (14분 45초) ② **공식 트랙 7회차(앞당김): OG3 4장 SET3 3/8** (16분 30초, 4분 30초 초과. #4·#5는 세 칸 중 두 칸 정답) ③ **구문 해석**: PT3 S3 지문 7~9, 8문장 (11분 10초) → 주어·동사는 거의 다 찾음. 뜻은 S1·S2·S7·S8 통함, S4·S5·S6 일부 누락, S3 틀림. 같은 지문 #7~9 재풀이 1/3 (7분, 12-07에는 0/3): 해석은 나아졌으나 근거 문장 찾기와 저자 입장 판단에서 막힘. **발견: SE 6문항 중 5개 오답이 모두 '하나는 맞고 짝만 틀림'** → 하나 고른 뒤 '같은 뜻이 뭐지?'로 짝 찾기 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-12 단어 문맥빈칸(SE 비중 높게, 짝 찾기) ② PT3 S3 #7·#9 근거 문장 다시 짚기(저자 입장 +/−) ③ 구문 해석 계속(those who/those + 과거분사, 부정어, If that were so) ④ 9회차 OG3 4장 SET4 RC Medium |
 
 ## 주간 약점 분석
 
@@ -328,7 +341,7 @@
 | 12-07 | prescient / don | 선견지명 있는 / (옷·안경을) 걸치다 | even the most casual(대충 보는) observer → 누구라도 |
 | 12-07, 12-08, 12-10 | discern | 알아차리다, 분간하다 | hard to discern = 구별하기 어려움 |
 | 12-07, 12-08, 12-10 | litigation / litigious | 소송 / 소송을 좋아하는 | civil litigation = 민사 소송 |
-| 12-07 | surmount | 극복하다 | recently surmounted by X = X는 이미 넘어섬 → 연구가 진척됨 |
+| 12-07, 12-12 | surmount | 극복하다 | recently surmounted by X = X는 이미 넘어섬 → 연구가 진척됨 |
 | 12-07 | avowed / eradicate | 공언한 / 근절하다 | avowed mission = 내세운 목적 |
 | 12-07 | predecessor / foe / affiliation | 전임자 / 적 / 소속 | political affiliations = 정치적 소속 |
 | 12-07 | phonetic | 음성의, 발음의 | phone = 소리 |
@@ -343,11 +356,11 @@
 | 12-07, 12-08 | transient | 일시적인 | ↔ durable, long-lasting |
 | 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
 | 12-07, 12-08, 12-10 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
-| 12-07, 12-08 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
+| 12-07, 12-08, 12-12 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
 | 12-07, 12-08 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
 | 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
 | 12-08 | extol (extolled) | 극찬하다 | laud와 같은 +. Although … masterpiece(역접)면 출간 당시는 − → panned·disparaged |
-| 12-08 | impartial | 공정한, 편파적이지 않은 | partial(편파적인)의 반대. disinterested와 SE 짝 |
+| 12-08, 12-12 | impartial | 공정한, 편파적이지 않은 | partial(편파적인)의 반대. disinterested와 SE 짝 |
 | 12-08, 12-10 | arbiter | 중재자, 심판 | arbitrate = 중재하다 |
 | 12-08 | have a stake in | ~에 이해관계가 있다 | no financial stake = 금전적 이해관계 없음 → disinterested |
 | 12-08 | transparent | 투명한, 명백한 | tortuous(꼬인)의 반대 |
@@ -359,13 +372,49 @@
 | 12-10 | litigant | 소송 당사자 | litigation(소송)을 하는 사람. 심판(arbiter)이 아니라 다투는 쪽 |
 | 12-10 | novice | 초보자, 신참 | ↔ veteran, expert. 'final ___ of taste' 자리에는 안 맞음 |
 | 12-10 | skeptic | 회의론자, 의심하는 사람 | 판정을 내리는 쪽이 아니라 의심하는 쪽 |
-| 12-10 | dismissive | 무시하는, 일축하는 | dismiss(물리치다)의 형용사. favorable의 반대 |
+| 12-10, 12-12 | dismissive | 무시하는, 일축하는 | dismiss(물리치다)의 형용사. favorable의 반대 |
 | 12-10 | make / end a career | 출세시키다 / 경력을 끝장내다 | 리뷰 하나로 경력이 갈림 → 최종 판정자(arbiter) |
 | 12-10 | divisor / least common multiple | 약수 / 최소공배수 | must be a divisor of n = n이 어떤 값이든 나누어야 함. 6·10의 배수 → lcm 30의 배수 |
 | 12-10 | improvisation / intensification | 즉흥 / 강화 | improvise = 즉석에서 하다. '자유로움'이 아님. ___ of interference 자리에선 elimination(제거) |
 | 12-10 | dominant interests / interference | 지배적 이익집단 / 간섭 | interests(복수) = 이해관계자 집단. left alone = 간섭받지 않으면 |
-| 12-10 | harbinger / prophetic | 전조 / 예언적인, 앞일을 알리는 | 짝: harbingers of ~ or prophetic signs of ~ (같은 방향 나열) |
-| 12-10 | virtual | 사실상의, 거의 ~인 | '가상의' 뜻만 알면 함정. a virtual certainty = 사실상 확실 |
-| 12-10 | activism / apathy / affability | 적극적 (정치·사회) 활동 / 무관심 / 상냥함, 붙임성 | In stark contrast to later ___ ↔ indifferent → activism. affable = 상냥한 |
-| 12-10 | rife with / in stark contrast to | ~이 가득한(주로 나쁜 것) / ~과 극명하게 대조적으로 | despite … rife with political activity = 정치 활동이 넘쳤는데도 (무관심) |
-| 12-10 | standing / phony / undiminished | (사회적) 위상, 평판 / 가짜의 / 줄어들지 않은 | though shaken by phony allegations, emerged ___ → 흔들렸지만 결국 '멀쩡' (승리가 아님) |
+| 12-10, 12-12 | harbinger / prophetic | 전조 / 예언적인, 앞일을 알리는 | 짝: harbingers of ~ or prophetic signs of ~ (같은 방향 나열) |
+| 12-10, 12-12 | virtual | 사실상의, 거의 ~인 | '가상의' 뜻만 알면 함정. a virtual certainty = 사실상 확실 |
+| 12-10, 12-12 | activism / apathy / affability | 적극적 (정치·사회) 활동 / 무관심 / 상냥함, 붙임성 | In stark contrast to later ___ ↔ indifferent → activism. affable = 상냥한 |
+| 12-10, 12-12 | rife with / in stark contrast to | ~이 가득한(주로 나쁜 것) / ~과 극명하게 대조적으로 | despite … rife with political activity = 정치 활동이 넘쳤는데도 (무관심) |
+| 12-10, 12-12 | standing / phony / undiminished | (사회적) 위상, 평판 / 가짜의 / 줄어들지 않은 | though shaken by phony allegations, emerged ___ → 흔들렸지만 결국 '멀쩡' (승리가 아님) |
+| 12-12 | scornful / scorn | 경멸하는, 업신여기는 / 경멸 | SE 짝: dismissive. 12-07 contemptuous와 같은 묶음(−) |
+| 12-12 | negligible | 무시할 만큼 작은 | neglect(무시하다)에서. negligible certainty는 말이 안 됨 |
+| 12-12 | devoid of / replete with | ~이 전혀 없는 / ~로 가득한 | 서로 반대말. devoid of = free of, replete with = rife with |
+| 12-12 | uninterested | 관심 없는 | un = 관심이 없음. disinterested(이해관계가 없어 공정한)와 다름 |
+| 12-12 | recession | 불경기, 경기 침체 | Despite a recession that shook confidence = 불경기로 신뢰가 흔들렸는데도 |
+| 12-12 | shook (shake) | 흔들었다 (shake의 과거형) | shake – shook – shaken |
+| 12-12 | amount to | 결국 ~이나 다름없다 | 동사. the proposal amounts to the elimination of oversight = 사실상 감독을 없애는 것 |
+| 12-12 | oversight | 감독, 감시 | '실수, 빠뜨림' 뜻도 있음. 여기서는 감독 |
+| 12-12 | scrutiny | 면밀한 조사, 정밀 검토 | months of scrutiny = 몇 달 동안 샅샅이 조사받음 |
+| 12-12 | plagiarism / accusation | 표절 / 혐의, 비난 | accusations were shown to be phony = 혐의가 거짓으로 밝혀짐 |
+| 12-12 | demanding / exacting | 요구 수준이 높은, 까다로운 / 엄격하고 철저한 | a demanding reader = 깐깐한 독자. damaging(해로운)으로 잘못 읽음 |
+| 12-12 | meticulous / fastidious(ness) | 꼼꼼한 / 까다로울 만큼 꼼꼼한(함) | agonizing over minute details → fastidiousness. exacting과 같은 묶음 |
+| 12-12 | ever / likewise | 늘, 언제나 / 마찬가지로 | 문장 맨 앞 Ever a ~ = 늘 ~였던. likewise = 앞과 같은 방향 |
+| 12-12 | acerbic / scathing | 신랄한 / 혹독하게 비판하는 | SE 짝이지만 demanding(깐깐한)과는 다른 묶음 |
+| 12-12 | acumen / reverence | 예리한 감각, 안목 / 깊은 존중 | a composer's acumen = 작곡가의 안목 |
+| 12-12 | miserliness / stinginess / illiberality | 인색함 (셋 다 −) | miser = 구두쇠 |
+| 12-12 | frugality / thrift | 검소, 절약 (나쁜 뜻 아님) | SE 짝. 인색함과 닮았지만 남을 돕는 것과 모순되지 않음 |
+| 12-12 | diffidence / intolerance | 자신감 없음, 수줍음 / 편협함 | #7의 함정 |
+| 12-12 | convoluted / involved | 꼬인, 복잡한 / 복잡하게 얽힌 | **involved는 '관련된' 말고 '복잡한'** 뜻도 있음. SE 짝: complicated |
+| 12-12 | fanciful | 공상적인, 기발한 | 8월에도 불확실했던 단어. '복잡한'이 아님 |
+| 12-12 | deceptive / dissimilar / polemical | 속이는 / 서로 다른 / 논쟁적인 | hide important differences → deceptive + dissimilar |
+| 12-12 | smoke screen / slogan | 연막 / 구호 | 진짜를 가리는 것. empty slogans = 알맹이 없는 구호 |
+| 12-12 | aside from | ~ 말고도, ~을 제외하고 | aside from supporting research = 연구 지원 말고도 |
+| 12-12 | exaggerate / disseminate | 과장하다 / 퍼뜨리다 | far from exaggerating = 과장하기는커녕 |
+| 12-12 | debunk / bogus | 틀렸음을 밝히다 / 가짜의 | bogus = phony. debunk ↔ corroborate(뒷받침하다) |
+| 12-12 | obsolete / erroneous / capricious | 구식의 / 잘못된 / 변덕스러운 | erroneous patent = 엉터리 특허 (error의 형용사) |
+| 12-12 | deem / yield / incentive | ~로 여기다 / 낳다, 산출하다 / 동기, 유인 | no incentive exists for anyone to ~ = 아무도 ~할 이유가 없다 |
+| 12-12 | scholarship | 학문, 학술 연구 | '장학금' 뜻만 알면 함정. historical scholarship = 역사 연구 |
+| 12-12 | observe (that) | (~라고) 말하다, 지적하다 | 사람 + observed that = 관찰이 아니라 발언 |
+| 12-12 | neglect (n.) | 소홀히 함 | historians' neglect of the subject = 역사학자들이 그 주제를 안 다룬 것 |
+| 12-12 | of little relevance to | ~와 거의 관련이 없는 | little = 거의 없는(부정). little contact = 접촉이 거의 없음 |
+| 12-12 | those who / those + 과거분사 | ~하는 사람들 / ~된 것들 | those recently surmounted by X = X가 최근 극복한 어려움들 (앞 명사 complexities를 받음) |
+| 12-12 | enrich | 풍부하게 하다 | enrich historical scholarship = 역사 연구에 보탬이 되다 |
+| 12-12 | plausible | 그럴듯한, 타당해 보이는 | a plausible explanation = 그럴듯한 설명. '맞는'이 아님 |
+| 12-12 | thoroughly | 철저히, 속속들이 | studied more thoroughly = 더 깊이 연구된 |
+| 12-12 | as much … to A as to B | B에게만큼 A에게도 | of as much interest to A as to B = A에게도 B에게만큼 흥미로운 |
