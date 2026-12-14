@@ -147,6 +147,17 @@
 | 12-13 | V | RC EXCEPT | OG3 4장 SET4 #4 | 개념 | not self-made but had inherited → 스스로 모았다는 D가 지문과 정반대. E는 survived the financial panics와 같은 말이라 탈락. **EXCEPT는 선택지마다 근거 문장을 붙이고 안 붙는 것을 고름** | |
 | 12-13 | V | RC 역할 | OG3 4장 SET4 #6 | 함정 | closer to human consciousness than a lizard's → than = 대비. 의식 수준의 높고 낮음(C). 예시를 '논지 확장'(B)으로 읽음. 예시 앞의 비교 표현부터 확인 | |
 | 12-13 | V | RC 추론 | OG3 4장 SET4 #7 | 함정 | 지능 = 정보를 과거 경험에 비추어 쓰는 것 → 지능이 낮으면 과거 경험이 덜 도움(A). 집중은 지능이 높을 때 강해지므로 B는 방향이 거꾸로. **less 문제는 지문 내용을 뒤집은 것이 답** | |
+| 12-14 | V | TC 1빈칸 | Claude 복습 #1 | 함정 | 예측(투자가 한결같았다)은 맞음. in no sense = 이미 부정 → 빈칸은 반대말 mercurial. 문장 전체의 뜻을 빈칸에 그대로 넣어 conservative를 고름. **부정어가 보이면 − 표시 후 예측 뒤집기** | |
+| 12-14 | V | TC 1빈칸 | Claude 복습 #3 | 개념 | 방향(서민의 대표가 아님)은 맞음. egalitarian(평등주의)과 plutocratic(부자 지배)의 뜻을 몰라 반대로 고름 | |
+| 12-14 | V | SE | Claude 복습 #10 | 함정 | Far from being ___ ↔ forethought → 빈칸은 '충동적인' = impulsive, impetuous. 사려 깊음 쪽 짝(prudent, judicious)을 고름. **#1과 같은 부정어 함정, 같은 세션에서 두 번** | |
+| 12-14 | V | TC 1빈칸 | OG3 4장 SET5 #1 | 개념 | 콜론 뒤 '누구나 속셈(angle)이 있다' → 없다고 여겨지는 것 = 사심 없음(disinterestedness). rationality를 고름. disinterested 계열 세 번째(12-07, 12-12) | |
+| 12-14 | V | TC 2빈칸 | OG3 4장 SET5 #3 | 개념 | reckless(무모한 실제) ↔ wary managers(신중한 이미지) → belies + cautious. belie를 몰라 실제와 이미지의 대비를 놓침. 빈칸 뒤 수식어(full of wary ~)가 빈칸을 설명 | |
+| 12-14 | V | TC 3빈칸 | OG3 4장 SET5 #4 | 개념 | (iii) volubility는 맞음. (i) as thorny as ever → 난해함, (ii) let alone + newfound → 과거에는 말수 적음(austerity). unsparing(12-01~03 단어)을 잊음 | |
+| 12-14 | V | TC 3빈칸 | OG3 4장 SET5 #5 | 개념 | (i)·(ii)는 맞음. By contrast + extraneous(불필요한) → 환경 성과는 주변적(peripheral). complementary(보완적)는 첫 번째 관리자 쪽 | |
+| 12-14 | V | TC 3빈칸 | OG3 4장 SET5 #6 | 함정 | finding + 목적보어 + 긴 목적어(도치). 친숙한 것을 낯설게 봄 → (ii)·(iii)는 서로 반대. 같은 뜻 둘(F·H)을 넣음. '반대'라는 직감은 있었으나 버림 | |
+| 12-14 | V | SE | OG3 4장 SET5 #7 | 함정 | 빈칸은 electorate(유권자)를 꾸밈 → 의혹 때문에 불안·불만. 정당의 성격(계산적)으로 예측. skittish는 맞고 짝 restive를 놓침. **빈칸이 누구를 꾸미는지 먼저** | |
+| 12-14 | V | SE | OG3 4장 SET5 #8 | 함정 | real but ___ + disappointing → 한정된 재능 = limited, circumscribed. 하나는 맞고 짝으로 hidden을 고름(forgotten에 끌림) | |
+| 12-14 | V | SE | OG3 4장 SET5 #9 | 개념 | 눈에 안 띄게 지냄 → 볼썽사나운 퇴장 = indecorous, unseemly. mysterious를 짝으로 고름. low profile을 모름 | |
 
 ## 어휘 진도
 
@@ -179,6 +190,7 @@
 | 12-10 | ① 12-08 단어 문맥빈칸 8/10 (11분 10초). 오답 = Quant 단어 문항 2개: 묻는 양 혼동(q를 답함, 12-08 #13에 이어 두 번째), 약수 선택지 대조 누락(12-08 #12에 이어 두 번째). 9번 후속 설명: '30의 약수인가'로 판정 ② PT3 Quant S5 옮겨 출제했으나 본인 요청으로 Verbal 전환 → **공식 트랙 3회차 완료: OG3 4장 SET1 7/8** (약 10분 10초, 시간 안에 끝냄). 오답 #1 improvisation(예측은 맞고 선택지에서 엇갈림) | **2회차 후반 PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞** (13~15번 표는 PDF 64~67쪽, 나머지는 Claude가 옮김), 풀고 나서 Q 환산. 구문 해석(PT3 S3 지문 7~9) 이월. 다음 세션: ① 12-10 단어 문맥빈칸 ② 4회차 OG3 6장 SET1 또는 PT3 Q S5 ③ Quant는 답 전에 '묻는 것 = ?' 적기 |
 | 12-12 | (Verbal 위주) ① 12-10 단어 문맥빈칸 5/10 (14분 45초) ② **공식 트랙 7회차(앞당김): OG3 4장 SET3 3/8** (16분 30초, 4분 30초 초과. #4·#5는 세 칸 중 두 칸 정답) ③ **구문 해석**: PT3 S3 지문 7~9, 8문장 (11분 10초) → 주어·동사는 거의 다 찾음. 뜻은 S1·S2·S7·S8 통함, S4·S5·S6 일부 누락, S3 틀림. 같은 지문 #7~9 재풀이 1/3 (7분, 12-07에는 0/3): 해석은 나아졌으나 근거 문장 찾기와 저자 입장 판단에서 막힘. **발견: SE 6문항 중 5개 오답이 모두 '하나는 맞고 짝만 틀림'** → 하나 고른 뒤 '같은 뜻이 뭐지?'로 짝 찾기 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-12 단어 문맥빈칸(SE 비중 높게, 짝 찾기) ② PT3 S3 #7·#9 근거 문장 다시 짚기(저자 입장 +/−) ③ 구문 해석 계속(those who/those + 과거분사, 부정어, If that were so) ④ 9회차 OG3 4장 SET4 RC Medium |
 | 12-13 | (Verbal 위주) ① 12-12 단어 문맥빈칸 9/10 (11분 20초, SE 5/6: 짝 찾기 개선) ② **공식 트랙 9회차(앞당김): OG3 4장 SET4 RC Medium 5/9** (21분 30초, 6분 30초 초과. #3·#9는 확신 없이 맞힘). 저자 입장 문제(#5)는 맞힘, 오답은 역할 2·EXCEPT 1·추론 1 = 선택지와 근거 문장을 안 맞춰 봄 ③ 구문 해석 4문장: 뼈대는 4개 다 잡음, 막힌 곳은 in no sense·lesser ones(앞 명사 fortunes)·free-floating | PT3 Quant S5(20문항 32분) 본인 요청으로 또 미룸 → 다음 Quant 세션 맨 앞. 다음 세션: ① 12-13 단어 문맥빈칸 ② PT3 Q S5 또는 11회차 OG3 4장 SET5 Discrete Hard ③ 대명사·ones가 가리키는 말 찾기. **메모는 문항당 기호 하나 + 근거 단어 하나까지만** (긴 메모는 비현실적이라는 본인 의견) |
+| 12-14 | (Verbal 위주) ① 12-13 단어 문맥빈칸 7/10 (10분 30초). 오답 3개 중 2개가 부정어(in no sense, far from) 뒤 빈칸에 문장 전체의 뜻을 넣은 것 ② **공식 트랙 11회차(앞당김): OG3 4장 SET5 Discrete Hard 1/9** (약 14분 30초, 30초쯤 초과. #4는 한 칸, #5는 두 칸 정답). SE 3문항 모두 하나는 맞고 짝이 틀림. **발견: 모르는 단어보다 '아는 줄 알고 잘못 읽은 단어'가 큰 원인** (angle, forbidding, wary, electorate, complementary, prosaic) ③ 구문 해석 3문장(SET5): S1 통함, S2 뼈대는 맞고 세부 누락(in six years, let alone), S3 강조 구문 it is … that을 못 잡음 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-14 단어 문맥빈칸(부정어 + SE 짝) ② 구문 해석 계속(it is A that V 강조 구문, let alone) ③ 12회차 OG3 4장 SET6 RC Hard |
 
 ## 주간 약점 분석
 
@@ -201,7 +213,7 @@
 | 11-30, 12-02, 12-03 | gloss over | 얼버무리다, 슬쩍 넘어가다 | 단점을 **숨기는** 쪽. 11/30 V#2, 12/01 V#3 두 번 나옴 |
 | 12-01, 12-02, 12-03 | dwell on | 오래 붙들고 곱씹다, 계속 들먹이다 | gloss over의 반대 방향 |
 | 12-01, 12-02, 12-03 | catalog (v.) | 하나하나 열거하다 | 명사 '목록'보다 동사로 자주 나옴 |
-| 12-01, 12-02, 12-03 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
+| 12-01, 12-02, 12-03, 12-14 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
 | 12-01, 12-02, 12-03 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
 | 12-01, 12-02, 12-03 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
 | 12-01, 12-02 | endorse | 지지하다, 승인하다 | rebuff의 반대 |
@@ -362,7 +374,7 @@
 | 12-07, 12-08 | transient | 일시적인 | ↔ durable, long-lasting |
 | 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
 | 12-07, 12-08, 12-10 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
-| 12-07, 12-08, 12-12 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
+| 12-07, 12-08, 12-12, 12-14 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
 | 12-07, 12-08 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
 | 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
 | 12-08 | extol (extolled) | 극찬하다 | laud와 같은 +. Although … masterpiece(역접)면 출간 당시는 − → panned·disparaged |
@@ -403,7 +415,7 @@
 | 12-12 | ever / likewise | 늘, 언제나 / 마찬가지로 | 문장 맨 앞 Ever a ~ = 늘 ~였던. likewise = 앞과 같은 방향 |
 | 12-12 | acerbic / scathing | 신랄한 / 혹독하게 비판하는 | SE 짝이지만 demanding(깐깐한)과는 다른 묶음 |
 | 12-12 | acumen / reverence | 예리한 감각, 안목 / 깊은 존중 | a composer's acumen = 작곡가의 안목 |
-| 12-12, 12-13 | miserliness / stinginess / illiberality | 인색함 (셋 다 −) | miser = 구두쇠 |
+| 12-12, 12-13, 12-14 | miserliness / stinginess / illiberality | 인색함 (셋 다 −) | miser = 구두쇠 |
 | 12-12, 12-13 | frugality / thrift | 검소, 절약 (나쁜 뜻 아님) | SE 짝. 인색함과 닮았지만 남을 돕는 것과 모순되지 않음 |
 | 12-12 | diffidence / intolerance | 자신감 없음, 수줍음 / 편협함 | #7의 함정 |
 | 12-12 | convoluted / involved | 꼬인, 복잡한 / 복잡하게 얽힌 | **involved는 '관련된' 말고 '복잡한'** 뜻도 있음. SE 짝: complicated |
@@ -429,23 +441,23 @@
 | 12-13 | accuse A of B / praise A for B | A를 B로 비난하다 / A를 B로 칭찬하다 | praised for ___, not accused of greed → 빈칸은 + |
 | 12-13 | bidder / withdraw (withdrew) | 입찰자 / 물러나다, 철회하다 | the only other bidder withdrew = 경쟁자가 사라짐 → 사실상 확실 |
 | 12-13 | assign | (과제·읽을거리로) 내주다, 배정하다 | assigned detective novels in every course = 수업마다 추리소설을 읽게 함 |
-| 12-13 | far from -ing | ~하기는커녕 | 뒤에 나오는 사실과 반대. Far from being ___ … admiration → 빈칸은 − |
-| 12-13 | forethought | 미리 내다보고 생각함, 사전 숙고 | fore(앞) + thought(생각). foresee와 같은 fore |
+| 12-13, 12-14 | far from -ing | ~하기는커녕 | 뒤에 나오는 사실과 반대. Far from being ___ … admiration → 빈칸은 − |
+| 12-13, 12-14 | forethought | 미리 내다보고 생각함, 사전 숙고 | fore(앞) + thought(생각). foresee와 같은 fore |
 | 12-13 | avidly | 열렬히, 탐욕스럽게 | avidly consumed = 열심히 읽어 치움 |
 | 12-13 | fall short (in) / inadequate | 기준에 못 미치다 / 부족한 | 둘 다 −. 저자의 비판 신호 |
 | 12-13 | demand A of B | B에게 A를 요구하다 | 목적어 A가 길면 of B가 먼저 나옴: demand of any book a ~ |
-| 12-13 | florid / contextualization | 지나치게 화려한 / 맥락 속에 놓고 보기 | florid detail = 화려하고 많은 세부 묘사 |
-| 12-13 | at the expense of | ~을 희생시키면서 | A at the expense of B = B를 잃고 A를 얻음 |
+| 12-13, 12-14 | florid / contextualization | 지나치게 화려한 / 맥락 속에 놓고 보기 | florid detail = 화려하고 많은 세부 묘사 |
+| 12-13, 12-14 | at the expense of | ~을 희생시키면서 | A at the expense of B = B를 잃고 A를 얻음 |
 | 12-13 | depart for / the depths | ~로 떠나다 / 깊은 곳 | departs for the depths = 깊은 물로 내려감 |
 | 12-13 | outnumber | ~보다 수가 많다 | 수동태 주의: A is outnumbered by B = B가 더 많음 |
 | 12-13 | resolve the paradox | 역설을 풀다 | 모순돼 보이는 두 사실을 함께 설명해 주는 선택지를 고름 |
 | 12-13 | predator / prey | 포식자 / 먹이 | prey는 잡아먹히는 쪽 |
-| 12-13 | egalitarian / plutocratic | 평등주의의 / 부자가 지배하는 | 서로 반대 방향. class-ridden = 계급이 만연한 |
+| 12-13, 12-14 | egalitarian / plutocratic | 평등주의의 / 부자가 지배하는 | 서로 반대 방향. class-ridden = 계급이 만연한 |
 | 12-13 | ephemeral | 일시적인, 덧없는 | transient와 같은 묶음 |
 | 12-13 | iconoclastic | 통념을 깨는 | iconoclastic study = 기존 견해를 뒤집으려는 연구 |
 | 12-13 | inordinately | 지나치게, 엄청나게 | inordinately wealthy = 엄청나게 부유한 |
 | 12-13 | self-made / inherit | 자수성가한 / 물려받다 | not self-made but had inherited = 스스로 번 것이 아니라 물려받음 |
-| 12-13 | mercurial | 변덕스러운, 쉽게 변하는 | In no sense mercurial = 전혀 불안정하지 않은. capricious와 같은 묶음 |
+| 12-13, 12-14 | mercurial | 변덕스러운, 쉽게 변하는 | In no sense mercurial = 전혀 불안정하지 않은. capricious와 같은 묶음 |
 | 12-13 | financial panic / upheaval | 금융 공황 / 격변 | panic → upheaval로 바꿔 말함 |
 | 12-13 | holdings / retain | 보유 재산 / 유지하다 | increase their holdings = 재산을 늘리다 |
 | 12-13 | in great measure | 상당 부분, 대체로 | due in great measure to = 주로 ~ 때문에 (= resulted primarily from) |
@@ -458,7 +470,50 @@
 | 12-13 | selectivity / stimuli | 선택성, 골라냄 / 자극들 | stimulus의 복수형 |
 | 12-13 | attune A to B | A를 B에 맞추다, 민감하게 하다 | attunes the animal to what is ahead = 앞에 올 일에 민감하게 함 |
 | 12-13 | broaden the application | 적용 범위를 넓히다 | 역할 문제의 함정 선택지 표현 |
-| 12-13 | in no sense | 어떤 의미로도 ~이 아니다 | sense = '감각'이 아니라 '의미'. in no sense mercurial = 전혀 불안정하지 않은 |
+| 12-13, 12-14 | in no sense | 어떤 의미로도 ~이 아니다 | sense = '감각'이 아니라 '의미'. in no sense mercurial = 전혀 불안정하지 않은 |
 | 12-13 | lesser ones | 더 작은 것들 | ones는 앞 명사를 받음: lesser fortunes = 더 작은 재산. '덜 가진 사람들'이 아님 |
 | 12-13 | range from A to B | A부터 B까지 걸쳐 있다 | 양 끝이 서로 반대: passive ↔ active, free-floating ↔ focused |
 | 12-13 | free-floating / fixation | 특정 대상 없이 떠도는 / 하나에 고정됨 | free-floating awareness = 멍하니 주변을 느끼는 상태 |
+| 12-14 | conservative | 신중한, 보수적인 | 투자에서는 '안전 위주'. in no sense conservative = 전혀 신중하지 않은 |
+| 12-14 | prudent / judicious | 신중한, 현명한 | SE 짝(+). far from being 뒤에서는 반대쪽이 답 |
+| 12-14 | impulsive / impetuous | 충동적인, 성급한 | SE 짝(−). ↔ forethought |
+| 12-14 | pose as / champion (n.) | ~인 척하다 / 옹호자, 대변자 | posed as a champion of the common people = 서민의 대변자인 척함 |
+| 12-14 | reserve A for B | A를 B에게만 주다 | reserving every office for ~ = 모든 관직을 ~에게만. office = 관직 |
+| 12-14 | draft (v.) / constitution | 초안을 쓰다 / 헌법 | the constitution he drafted |
+| 12-14 | magnate / boom | 거물, 재벌 / 호황 | panic(공황) ↔ boom(호황) |
+| 12-14 | evacuate / evacuation | 대피시키다 / 대피 | the decision to evacuate |
+| 12-14 | have an angle | 속셈이 있다 | '각도'가 아님. everybody has an angle = 누구나 꿍꿍이가 있다 |
+| 12-14 | cynical / conviction | 냉소적인 / 확신, 신념 | conviction은 '유죄 판결' 뜻도 있음 |
+| 12-14 | belie | ~와 어긋나다, ~이 거짓임을 보여 주다 | 실제 belies 이미지: 둘이 서로 반대. lie(거짓말)에서 |
+| 12-14 | reckless / injudicious / wary | 무모한 / 분별없는 / 조심하는 | reckless = injudicious ↔ wary = cautious |
+| 12-14 | impenetrable / impenetrability | 뚫을 수 없는, 이해할 수 없는 / 난해함 | 시·글에 쓰면 '난해한'. thorny, forbidding과 같은 쪽 |
+| 12-14 | imperious(ly) / belligerent | 고압적인 / 호전적인 | |
+| 12-14 | let alone | ~은 말할 것도 없고 | A도 그런데 하물며 B는. A와 B는 정도나 성격이 대비됨 |
+| 12-14 | penitential austerity | 고행하는 듯한 엄격함 | austere = 엄격한, 금욕적인. ↔ sunny, ample |
+| 12-14 | voluble / volubility | 말이 많은 / 다변 | ↔ taciturn(과묵한), taciturnity |
+| 12-14 | prolixity / prodigality / pellucidity | 장황함 / 낭비, 헤픔 / 명료함 | SET5 #4의 함정 선택지 |
+| 12-14 | bolster / shore up | 강화하다 / 떠받치다 | 같은 묶음(+) |
+| 12-14 | peripheral / extraneous | 주변적인, 덜 중요한 / 관련 없는, 불필요한 | 같은 묶음. ↔ intrinsic(본질적인) |
+| 12-14 | complementary | 서로 보완하는 | 도움이 되는 관계(+) |
+| 12-14 | rumination on | ~을 곰곰이 생각함 | ruminate = 되새김질하다 → 곱씹다 |
+| 12-14 | prosaic / commonplace / hackneyed | 평범한 / 흔한 / 진부한 | 셋 다 '평범' 묶음. ↔ novel(새로운) |
+| 12-14 | restive | 들썩이는, 불안·불만에 찬 | **rest(휴식)와 반대 느낌**. SE 짝: skittish |
+| 12-14 | skittish | 잘 놀라는, 불안해하는 | 놀란 말처럼 예민한 |
+| 12-14 | vociferous / placid / aloof | 시끄럽게 주장하는 / 차분한 / 냉담한 | placid = tranquil |
+| 12-14 | electorate | 유권자 전체 | elect(뽑다)에서. 정당이 아니라 뽑는 사람들 |
+| 12-14 | besieged by charges / trade favors for | 혐의에 시달리는 / ~을 받고 특혜를 주다 | charge = 혐의, favor = 특혜 |
+| 12-14 | circumscribed | 제한된, 한정된 | circum(둘레) + scribe(긋다) = 둘레에 선을 그은. SE 짝: limited |
+| 12-14 | special pleading | 한쪽에 유리한 억지 변호 | 저자의 비판 신호(−) |
+| 12-14 | keep a low profile | 눈에 띄지 않게 지내다 | 부끄럽거나 곤란한 일이 있었다는 단서 |
+| 12-14 | indecorous / unseemly | 점잖지 못한 / 볼썽사나운 | SE 짝. decorum = 예의 |
+| 12-14 | fortuitous | 우연한 | fortunate(운 좋은)와 다름 |
+| 12-14 | forbidding | 험악한, 다가가기 어려운 | forbidden(금지된)과 다름. forbidding poetry = 읽기 어려운 시 |
+| 12-14 | wary | 조심하는, 경계하는 | '우왕좌왕하는'으로 잘못 읽음. weary(지친)와도 다름. beware와 같은 뿌리 |
+| 12-14 | electorate / representative | 유권자 전체 / 대표자 | electorate를 '대표자'로 잘못 읽음 |
+| 12-14 | ample output / sunny disposition | 많은 작품량 / 밝은 성격 | disposition = 성격, 기질 |
+| 12-14 | complementary / subsidiary | 서로 보완하는 / 보조적인, 부차적인 | complementary를 '보조적인'으로 잘못 읽음 |
+| 12-14 | attainment / retrospective exhibition | 달성, 획득 / 회고전 | retro(뒤로) + spect(보다) |
+| 12-14 | it is A rather than B that V | V하는 것은 B가 아니라 A다 | 강조 구문. it is와 that을 지우면 A + V가 남음. that을 바로 앞 명사(system)에 붙여 읽음 |
+| 12-14 | commitment to -ing | ~하려는 의지, 헌신 | '공약'으로 읽음. commitment to achieving improvement = 개선을 이루려는 의지 |
+| 12-14 | mere presence | 단지 있다는 것 | mere = 단지 ~에 불과한 |
+| 12-14 | Nth book in six years | 6년 동안 N번째 책 | '6년 만에'가 아님 |
