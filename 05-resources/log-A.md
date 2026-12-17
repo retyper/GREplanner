@@ -158,6 +158,13 @@
 | 12-14 | V | SE | OG3 4장 SET5 #7 | 함정 | 빈칸은 electorate(유권자)를 꾸밈 → 의혹 때문에 불안·불만. 정당의 성격(계산적)으로 예측. skittish는 맞고 짝 restive를 놓침. **빈칸이 누구를 꾸미는지 먼저** | |
 | 12-14 | V | SE | OG3 4장 SET5 #8 | 함정 | real but ___ + disappointing → 한정된 재능 = limited, circumscribed. 하나는 맞고 짝으로 hidden을 고름(forgotten에 끌림) | |
 | 12-14 | V | SE | OG3 4장 SET5 #9 | 개념 | 눈에 안 띄게 지냄 → 볼썽사나운 퇴장 = indecorous, unseemly. mysterious를 짝으로 고름. low profile을 모름 | |
+| 12-17 | V | TC 1빈칸 | Claude 복습 #9 | 개념 | every politician has an angle(속셈) ↔ 판사 → 속셈 없음 = disinterestedness. 문장 뜻을 못 잡고 rationality를 찍음. **disinterested 계열 다섯 번째**(12-07, 12-08, 12-12, 12-14). OG3 SET5 #1과 같은 구조 | |
+| 12-17 | V | CR 반박 | OG3 4장 SET6 #1 | 개념 | 농부 증가율 < 인구 증가율 → 인구 중 농부 비율 감소 → 이를 뒤집는 '비율 증가'(E)가 답. labor force는 지문에 없어 반박이 불가능한데 C를 고름. **contradict 문제는 지문이 함축하는 결론을 먼저 쓰고 그 반대를 찾기** | |
+| 12-17 | V | CR 추론(비율) | OG3 4장 SET6 #2 | 개념 | 전체 면적당 수확량 = 경작 면적당 수확량 × 경작 비율. 소련은 앞이 낮은데 곱이 높음 → 소련 경작 비율이 큼 → 미국 휴경 비율이 큼(A). 비율 구조를 못 세우고 D를 찍음. 시간 과다 | |
+| 12-17 | V | RC select-all | OG3 4장 SET6 #3 | 함정 | C는 맞음. 지문은 hot air가 drawn down(아래로 끌려 내려감)이라고 함 → 상식(뜨거운 공기는 위로)으로 A를 고름. Oriented to the prevailing wind(B)를 놓침. **지문 밖 상식 금지** | |
+| 12-17 | V | RC select-all | OG3 4장 SET6 #4 | 함정 | 지붕 = 가시광선은 들이고(B) 열은 두 겹 사이에 가둠(A). 섞이는 일은 뒷벽에서 일어남 → 지붕의 설계 목적이 아님(C). traps solar heat를 '안으로 가둔다'로 읽어 A를 버림 | |
+| 12-17 | V | RC 추론 | OG3 4장 SET6 #6 | 개념 | Granted that A need not argue for B(James 수준의 인식) = 양보 구문 → James는 그 인식이 높았다는 전제(B). granted that을 몰라 문장 뼈대를 못 잡음 | |
+| 12-17 | V | RC 저자 동의 | OG3 4장 SET6 #7 | 함정 | 괄호 속 rigidity ... is always a danger = 저자 의견 → inflexible 금지(B). C는 둘째 문장(구조가 정교함)과 정반대. **괄호·양보절 안에 저자 의견이 숨어 있음** | |
 
 ## 어휘 진도
 
@@ -191,6 +198,7 @@
 | 12-12 | (Verbal 위주) ① 12-10 단어 문맥빈칸 5/10 (14분 45초) ② **공식 트랙 7회차(앞당김): OG3 4장 SET3 3/8** (16분 30초, 4분 30초 초과. #4·#5는 세 칸 중 두 칸 정답) ③ **구문 해석**: PT3 S3 지문 7~9, 8문장 (11분 10초) → 주어·동사는 거의 다 찾음. 뜻은 S1·S2·S7·S8 통함, S4·S5·S6 일부 누락, S3 틀림. 같은 지문 #7~9 재풀이 1/3 (7분, 12-07에는 0/3): 해석은 나아졌으나 근거 문장 찾기와 저자 입장 판단에서 막힘. **발견: SE 6문항 중 5개 오답이 모두 '하나는 맞고 짝만 틀림'** → 하나 고른 뒤 '같은 뜻이 뭐지?'로 짝 찾기 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-12 단어 문맥빈칸(SE 비중 높게, 짝 찾기) ② PT3 S3 #7·#9 근거 문장 다시 짚기(저자 입장 +/−) ③ 구문 해석 계속(those who/those + 과거분사, 부정어, If that were so) ④ 9회차 OG3 4장 SET4 RC Medium |
 | 12-13 | (Verbal 위주) ① 12-12 단어 문맥빈칸 9/10 (11분 20초, SE 5/6: 짝 찾기 개선) ② **공식 트랙 9회차(앞당김): OG3 4장 SET4 RC Medium 5/9** (21분 30초, 6분 30초 초과. #3·#9는 확신 없이 맞힘). 저자 입장 문제(#5)는 맞힘, 오답은 역할 2·EXCEPT 1·추론 1 = 선택지와 근거 문장을 안 맞춰 봄 ③ 구문 해석 4문장: 뼈대는 4개 다 잡음, 막힌 곳은 in no sense·lesser ones(앞 명사 fortunes)·free-floating | PT3 Quant S5(20문항 32분) 본인 요청으로 또 미룸 → 다음 Quant 세션 맨 앞. 다음 세션: ① 12-13 단어 문맥빈칸 ② PT3 Q S5 또는 11회차 OG3 4장 SET5 Discrete Hard ③ 대명사·ones가 가리키는 말 찾기. **메모는 문항당 기호 하나 + 근거 단어 하나까지만** (긴 메모는 비현실적이라는 본인 의견) |
 | 12-14 | (Verbal 위주) ① 12-13 단어 문맥빈칸 7/10 (10분 30초). 오답 3개 중 2개가 부정어(in no sense, far from) 뒤 빈칸에 문장 전체의 뜻을 넣은 것 ② **공식 트랙 11회차(앞당김): OG3 4장 SET5 Discrete Hard 1/9** (약 14분 30초, 30초쯤 초과. #4는 한 칸, #5는 두 칸 정답). SE 3문항 모두 하나는 맞고 짝이 틀림. **발견: 모르는 단어보다 '아는 줄 알고 잘못 읽은 단어'가 큰 원인** (angle, forbidding, wary, electorate, complementary, prosaic) ③ 구문 해석 3문장(SET5): S1 통함, S2 뼈대는 맞고 세부 누락(in six years, let alone), S3 강조 구문 it is … that을 못 잡음 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-14 단어 문맥빈칸(부정어 + SE 짝) ② 구문 해석 계속(it is A that V 강조 구문, let alone) ③ 12회차 OG3 4장 SET6 RC Hard |
+| 12-17 | ① 12-14 단어 문맥빈칸 **9/10** (9분 40초). 부정어 문항(far from, in no sense) 2/2, SE 짝 4/4 → 12-14 약점 교정 확인. 오답은 #9 disinterestedness(이 계열 다섯 번째) ② **공식 트랙 12회차: OG3 4장 SET6 RC Hard 2/8** (21분 15초, 5분 15초 초과). #1·#2는 CR식 비율 논리(labor force처럼 지문에 없는 집단은 바로 지우기, total = planted + fallow), #3·#4·#6은 지문 밖 상식이나 짐작으로 고름, #6·#7은 양보·괄호 구문(granted that, 괄호 속 저자 의견)을 놓침. 채점 뒤 본인 재해석은 대부분 정확 | WH 지문 통번역 미실시 → **다음 세션 첫 순서**. 본인 제안 방식: 지문 전체를 직접 번역 → Claude 번역과 문장별 대조 → 구멍 표시(양보 granted that, A if not B, This is not because ~ but because ~). 다음 세션: ① 12-17 단어 문맥빈칸 ② WH 통번역 ③ PT3 Quant S5(20문항 32분, 다섯 번 미룸). 2단계 Verbal 세트(SET1~6)는 이번으로 끝, Quant 4·6·8·10회차 남음 |
 
 ## 주간 약점 분석
 
@@ -217,7 +225,7 @@
 | 12-01, 12-02, 12-03 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
 | 12-01, 12-02, 12-03 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
 | 12-01, 12-02 | endorse | 지지하다, 승인하다 | rebuff의 반대 |
-| 12-01 | dismiss A as B | A를 B라고 일축하다 | "dismissed as too simple" 짝 표현 |
+| 12-01, 12-17 | dismiss A as B | A를 B라고 일축하다 | "dismissed as too simple" 짝 표현 |
 | 12-01, 12-03 | robust | (여러 조건에서도) 잘 버티는, 견고한 | 통계·모델 문맥에서 자주 나옴 |
 | 12-01, 12-02 | foresee | 예견하다 | "data he could not have foreseen" |
 | 12-01, 12-02, 12-03 | circumspect | 신중한, 말조심하는 | 짝: guarded |
@@ -368,13 +376,13 @@
 | 12-07 | beholden to / indebted to | ~에 빚진, 신세 진 | SE 짝. derivative of / based on(내용을 따옴)과 다른 묶음 |
 | 12-07 | inept | 서투른, 무능한 | few inept crimes = 범인들이 영리함 |
 | 12-07 | impute A to B | A(성질·책임)를 B에게 돌리다, 있다고 보다 | attribute A to B와 비슷 |
-| 12-07 | acumen / shrewdness | 예리함, 명민함 | SE 짝. inept의 반대 |
+| 12-07, 12-17 | acumen / shrewdness | 예리함, 명민함 | SE 짝. inept의 반대 |
 | 12-07 | duplicity / equivocation / deceit | 이중성 / 얼버무림 / 속임 | '속임' 묶음 함정 |
 | 12-07 | olfactory / ambient | 후각의 / 주변의 | ambient odors = 주변 냄새 |
 | 12-07, 12-08 | transient | 일시적인 | ↔ durable, long-lasting |
 | 12-07 | elicit | 끌어내다, 유발하다 | fail to elicit perception = 지각을 일으키지 못함 |
 | 12-07, 12-08, 12-10 | orthodox / adherent | 정통의, 정설의 / 지지자 | adherent to the orthodox position = 정설 지지자 |
-| 12-07, 12-08, 12-12, 12-14 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
+| 12-07, 12-08, 12-12, 12-14, 12-17 | disinterested | 공정한, 이해관계가 없는 | **uninterested(관심 없는)와 다름**. passive와 바꿔 쓸 수 있음 |
 | 12-07, 12-08 | submissive / supine / flaccid | 굴복하는 / 무기력한 / 축 늘어진 | passive의 다른 뜻(굴복·무기력) 함정 |
 | 12-07 | leach | (물질이) 스며 나오다, 침출되다 | |
 | 12-08 | extol (extolled) | 극찬하다 | laud와 같은 +. Although … masterpiece(역접)면 출간 당시는 − → panned·disparaged |
@@ -482,7 +490,7 @@
 | 12-14 | draft (v.) / constitution | 초안을 쓰다 / 헌법 | the constitution he drafted |
 | 12-14 | magnate / boom | 거물, 재벌 / 호황 | panic(공황) ↔ boom(호황) |
 | 12-14 | evacuate / evacuation | 대피시키다 / 대피 | the decision to evacuate |
-| 12-14 | have an angle | 속셈이 있다 | '각도'가 아님. everybody has an angle = 누구나 꿍꿍이가 있다 |
+| 12-14, 12-17 | have an angle | 속셈이 있다 | '각도'가 아님. everybody has an angle = 누구나 꿍꿍이가 있다 |
 | 12-14 | cynical / conviction | 냉소적인 / 확신, 신념 | conviction은 '유죄 판결' 뜻도 있음 |
 | 12-14 | belie | ~와 어긋나다, ~이 거짓임을 보여 주다 | 실제 belies 이미지: 둘이 서로 반대. lie(거짓말)에서 |
 | 12-14 | reckless / injudicious / wary | 무모한 / 분별없는 / 조심하는 | reckless = injudicious ↔ wary = cautious |
@@ -497,15 +505,15 @@
 | 12-14 | complementary | 서로 보완하는 | 도움이 되는 관계(+) |
 | 12-14 | rumination on | ~을 곰곰이 생각함 | ruminate = 되새김질하다 → 곱씹다 |
 | 12-14 | prosaic / commonplace / hackneyed | 평범한 / 흔한 / 진부한 | 셋 다 '평범' 묶음. ↔ novel(새로운) |
-| 12-14 | restive | 들썩이는, 불안·불만에 찬 | **rest(휴식)와 반대 느낌**. SE 짝: skittish |
-| 12-14 | skittish | 잘 놀라는, 불안해하는 | 놀란 말처럼 예민한 |
-| 12-14 | vociferous / placid / aloof | 시끄럽게 주장하는 / 차분한 / 냉담한 | placid = tranquil |
+| 12-14, 12-17 | restive | 들썩이는, 불안·불만에 찬 | **rest(휴식)와 반대 느낌**. SE 짝: skittish |
+| 12-14, 12-17 | skittish | 잘 놀라는, 불안해하는 | 놀란 말처럼 예민한 |
+| 12-14, 12-17 | vociferous / placid / aloof | 시끄럽게 주장하는 / 차분한 / 냉담한 | placid = tranquil |
 | 12-14 | electorate | 유권자 전체 | elect(뽑다)에서. 정당이 아니라 뽑는 사람들 |
 | 12-14 | besieged by charges / trade favors for | 혐의에 시달리는 / ~을 받고 특혜를 주다 | charge = 혐의, favor = 특혜 |
 | 12-14 | circumscribed | 제한된, 한정된 | circum(둘레) + scribe(긋다) = 둘레에 선을 그은. SE 짝: limited |
 | 12-14 | special pleading | 한쪽에 유리한 억지 변호 | 저자의 비판 신호(−) |
-| 12-14 | keep a low profile | 눈에 띄지 않게 지내다 | 부끄럽거나 곤란한 일이 있었다는 단서 |
-| 12-14 | indecorous / unseemly | 점잖지 못한 / 볼썽사나운 | SE 짝. decorum = 예의 |
+| 12-14, 12-17 | keep a low profile | 눈에 띄지 않게 지내다 | 부끄럽거나 곤란한 일이 있었다는 단서 |
+| 12-14, 12-17 | indecorous / unseemly | 점잖지 못한 / 볼썽사나운 | SE 짝. decorum = 예의 |
 | 12-14 | fortuitous | 우연한 | fortunate(운 좋은)와 다름 |
 | 12-14 | forbidding | 험악한, 다가가기 어려운 | forbidden(금지된)과 다름. forbidding poetry = 읽기 어려운 시 |
 | 12-14 | wary | 조심하는, 경계하는 | '우왕좌왕하는'으로 잘못 읽음. weary(지친)와도 다름. beware와 같은 뿌리 |
@@ -517,3 +525,33 @@
 | 12-14 | commitment to -ing | ~하려는 의지, 헌신 | '공약'으로 읽음. commitment to achieving improvement = 개선을 이루려는 의지 |
 | 12-14 | mere presence | 단지 있다는 것 | mere = 단지 ~에 불과한 |
 | 12-14 | Nth book in six years | 6년 동안 N번째 책 | '6년 만에'가 아님 |
+| 12-17 | impending / merger | 곧 닥칠, 임박한 / (기업) 합병 | impending merger = 곧 있을 합병 → 불안의 원인 |
+| 12-17 | productivity | 생산성 | |
+| 12-17 | eclectic | 여러 곳에서 고른, 폭넓은 | range가 넓다는 쪽(+). circumscribed의 반대 |
+| 12-17 | formidable | 만만찮은, 대단한 | '나쁜'이 아님. 두려울 만큼 강하거나 뛰어남 |
+| 12-17 | auspicious / triumphant | 길조의, 상서로운 / 의기양양한 | indecorous(−)와 방향이 다른 + 함정 |
+| 12-17 | discreet / inconspicuous | 신중한, 조용한 / 눈에 띄지 않는 | low profile 쪽 짝. 문장의 '복귀 방식'과는 반대 |
+| 12-17 | trade insults | 서로 욕설을 주고받다 | trade favors(12-14)와 같은 trade = 주고받다 |
+| 12-17 | inquiry | (공식) 조사 | lead the inquiry = 조사를 이끌다 → 공정성이 필요한 자리 |
+| 12-17 | rationality | 합리성 | 속셈(angle)과 반대가 아님. 함정 선택지 |
+| 12-17 | directly contradict | 정면으로 반박하다 | 지문이 함축하는 결론의 반대를 찾는 문제 |
+| 12-17 | proportion / labor force | 비율 / 노동 인구 | general population(전체 인구)과 labor force는 다른 집단 |
+| 12-17 | simultaneously | 동시에 | |
+| 12-17 | acreage / planted / fallow | 면적(에이커 수) / 경작된 / 휴경의, 놀리는 | total = planted + fallow |
+| 12-17 | yield (n.) | 수확량 | yield는 동사로 '양보하다, 산출하다' |
+| 12-17 | prevailing wind / oriented to | 늘 부는 바람(탁월풍) / ~쪽을 향한 | prevailing = 우세한, 널리 퍼진 |
+| 12-17 | perforated / trickle | 구멍이 뚫린 / 졸졸 흐름 | |
+| 12-17 | humidified / condense / distilled | 가습된 / 응결하다 / 증류된 | 공기가 식으면 수분을 덜 담음 → 물이 맺힘 |
+| 12-17 | infrared / irrigate | 적외선 / 물을 대다 | infrared = 열을 나르는 빛 |
+| 12-17 | drawn down | 아래로 끌려 내려온 | hot air rises라는 상식과 반대. 지문이 이김 |
+| 12-17 | counterpoint | 대조되는 것, 대위 | 앞부분과 맞서며 논평하는 역할 |
+| 12-17 | if it does not reverse | 뒤집지는 않더라도 | A, if not B = B까지는 아니어도 A |
+| 12-17 | granted that ~ | ~라는 점은 인정하지만 | 양보. 뒤에 does encourage 같은 주장이 옴 |
+| 12-17 | argue for / need not | ~을 뒷받침하다 / ~일 필요는 없다 | need not argue for = 꼭 ~을 뜻하지는 않는다 |
+| 12-17 | heterogeneous / all-encompassing | 이질적인, 잡다한 / 모든 것을 아우르는 | hetero = 다른 ↔ homogeneous |
+| 12-17 | stiffen into a thesis / rigidity / inflexible | 굳어서 하나의 주장이 되다 / 경직성 / 융통성 없는 | 같은 묶음(−) |
+| 12-17 | recalcitrant | 고분고분하지 않은, 다루기 힘든 | resist inclusion과 같은 뜻 |
+| 12-17 | amenable to | ~에 순순히 따르는, ~이 가능한 | not amenable = resist |
+| 12-17 | annul / substantiation / preclude | 무효로 하다 / 입증, 뒷받침 / 막다, 불가능하게 하다 | less substantiation = 덜 뒷받침함 |
+| 12-17 | be bound to V | 반드시 ~하게 되어 있다, ~할 수밖에 없다 | is bound to be somewhat unconvincing = 다소 설득력이 떨어질 수밖에 없다. bound = 묶인 |
+| 12-17 | awareness of novelistic construction | 소설을 어떻게 짜는지에 대한 (작가의) 의식 | construction = 구성, 짜임 |
