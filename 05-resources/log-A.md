@@ -11,6 +11,7 @@
 | 12-06 | ETS PT3 (2023) Verbal 첫 섹션 (PDF Section 2)만 | 3/15 (20%) | — | — | 32분 (제한 21분 + 11분 초과). 맞힌 3개 중 1개는 찍음. 둘째 섹션(PDF Section 3, 20문항) 미실시 → 풀고 나서 환산표로 V 점수 기록 |
 | 12-07 | ETS PT3 (2023) Verbal 전체 (S2 + S3) | **raw 10/35 → V 144** (S3 7/20) | — | — | S3 37분 30초 (제한 28분 + 9분 30초 초과). 맞힌 10개 중 4개 찍음. S3 유형별: TC 4/6, SE 1/4, RC·CR 2/10 → **병목은 RC**. V155 = raw 21 |
 | 12-08 | ETS PT3 (2023) Quant 첫 섹션 (PDF Section 4)만 | — | 12/15 | — | 38분 (제한 24분 + 14분 초과). 맞힌 12개 중 #9·#11 확신 없음. 오답 3개 = 묻는 양 혼동 1·인수 판단 1·계산 실수 1. Section 5(20문항 32분) 남음 → 풀고 나서 환산 |
+| 12-18 | ETS PT3 (2023) Quant 전체 (S4 + S5) | — | **raw 28/35 → Q 159** (S5 16/20) | — | S5 32분 14초 (제한 32분, 거의 시간 안). 단 S4는 14분 초과라 실전이면 더 낮을 수 있음. PT3 합계 V 144 + Q 159 = **303**. 환산표: raw 33 = 167, raw 34 = 170 → Q168+는 35문항 중 34개 필요 |
 
 **진단 해석 (08-21)**: Verbal 30%는 5지선다 무작위(20%) 대비 +10%p → 전략 이전에 **어휘가 병목**. Quant 70%는 개념은 서 있고 정확도·함정에서 새는 형태이며, 168은 hard 문항 정답률이 결정한다.
 → Week 1–2 배분을 트랙 A 원안(Q50/V35)에서 **Verbal 45 / Quant 35 / 어휘·AWA 20** 으로 반전, 어휘 신규 40/일.
@@ -165,6 +166,11 @@
 | 12-17 | V | RC select-all | OG3 4장 SET6 #4 | 함정 | 지붕 = 가시광선은 들이고(B) 열은 두 겹 사이에 가둠(A). 섞이는 일은 뒷벽에서 일어남 → 지붕의 설계 목적이 아님(C). traps solar heat를 '안으로 가둔다'로 읽어 A를 버림 | |
 | 12-17 | V | RC 추론 | OG3 4장 SET6 #6 | 개념 | Granted that A need not argue for B(James 수준의 인식) = 양보 구문 → James는 그 인식이 높았다는 전제(B). granted that을 몰라 문장 뼈대를 못 잡음 | |
 | 12-17 | V | RC 저자 동의 | OG3 4장 SET6 #7 | 함정 | 괄호 속 rigidity ... is always a danger = 저자 의견 → inflexible 금지(B). C는 둘째 문장(구조가 정교함)과 정반대. **괄호·양보절 안에 저자 의견이 숨어 있음** | |
+| 12-18 | V | SE | Claude 복습 #2 | 실수 | recalcitrant는 맞음. **Select exactly TWO인데 하나만 고름**(11/30, 12/08에 이어 세 번째). 짝은 intractable. 제출 전에 SE 답이 두 글자인지 확인 | |
+| 12-18 | Q | QC 비율 | PT3 S5 #1 | 개념 | 같은 정삼각형 안의 두 변을 비교 → T도 1, X도 1 → C. equilateral을 확신하지 못했고, '6배' 정보(함정)에 끌려 D. **ratio of A to B에서 A와 B가 각각 무엇인지 먼저 표시** | |
+| 12-18 | Q | QC 분수식 | PT3 S5 #2 | 실수 | −x/(1−x) = x/(x−1)로 바르게 바꿔 놓고, 대입할 때 분모만 음수로 보고 분자의 −를 빠뜨려 '항상 음수'로 판단. x=2면 A=2/3, B=2 → B. (−)/(−) = (+) | |
+| 12-18 | Q | 함수·홀짝 | PT3 S5 #18 | 개념 | 짝수는 −1, 홀수는 +1 → 합이 그대로이려면 하나는 짝수, 하나는 홀수 → a+b는 홀수(C). f 값을 나열해 규칙은 봤으나 조건식 f(a)+f(b)=a+b를 쓰지 않고 B를 찍음. **must be true는 조건을 만족하는 숫자 하나(a=2, b=1)를 넣어 선택지 지우기** | |
+| 12-18 | Q | 범위 select-all | PT3 S5 #20 | 개념 | 9.2 ≤ 2a, a ≤ 8.5 → 4.6 ≤ a ≤ 8.5 → range = 2a − 3.7은 5.5~13.3 → C, D, E. B(5.2)를 넣고 D·E를 빠뜨림. **문자가 있으면 최솟값·최댓값을 먼저 구하고, 그 구간에 드는 선택지를 전부 고르기** | |
 
 ## 어휘 진도
 
@@ -199,6 +205,7 @@
 | 12-13 | (Verbal 위주) ① 12-12 단어 문맥빈칸 9/10 (11분 20초, SE 5/6: 짝 찾기 개선) ② **공식 트랙 9회차(앞당김): OG3 4장 SET4 RC Medium 5/9** (21분 30초, 6분 30초 초과. #3·#9는 확신 없이 맞힘). 저자 입장 문제(#5)는 맞힘, 오답은 역할 2·EXCEPT 1·추론 1 = 선택지와 근거 문장을 안 맞춰 봄 ③ 구문 해석 4문장: 뼈대는 4개 다 잡음, 막힌 곳은 in no sense·lesser ones(앞 명사 fortunes)·free-floating | PT3 Quant S5(20문항 32분) 본인 요청으로 또 미룸 → 다음 Quant 세션 맨 앞. 다음 세션: ① 12-13 단어 문맥빈칸 ② PT3 Q S5 또는 11회차 OG3 4장 SET5 Discrete Hard ③ 대명사·ones가 가리키는 말 찾기. **메모는 문항당 기호 하나 + 근거 단어 하나까지만** (긴 메모는 비현실적이라는 본인 의견) |
 | 12-14 | (Verbal 위주) ① 12-13 단어 문맥빈칸 7/10 (10분 30초). 오답 3개 중 2개가 부정어(in no sense, far from) 뒤 빈칸에 문장 전체의 뜻을 넣은 것 ② **공식 트랙 11회차(앞당김): OG3 4장 SET5 Discrete Hard 1/9** (약 14분 30초, 30초쯤 초과. #4는 한 칸, #5는 두 칸 정답). SE 3문항 모두 하나는 맞고 짝이 틀림. **발견: 모르는 단어보다 '아는 줄 알고 잘못 읽은 단어'가 큰 원인** (angle, forbidding, wary, electorate, complementary, prosaic) ③ 구문 해석 3문장(SET5): S1 통함, S2 뼈대는 맞고 세부 누락(in six years, let alone), S3 강조 구문 it is … that을 못 잡음 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-14 단어 문맥빈칸(부정어 + SE 짝) ② 구문 해석 계속(it is A that V 강조 구문, let alone) ③ 12회차 OG3 4장 SET6 RC Hard |
 | 12-17 | ① 12-14 단어 문맥빈칸 **9/10** (9분 40초). 부정어 문항(far from, in no sense) 2/2, SE 짝 4/4 → 12-14 약점 교정 확인. 오답은 #9 disinterestedness(이 계열 다섯 번째) ② **공식 트랙 12회차: OG3 4장 SET6 RC Hard 2/8** (21분 15초, 5분 15초 초과). #1·#2는 CR식 비율 논리(labor force처럼 지문에 없는 집단은 바로 지우기, total = planted + fallow), #3·#4·#6은 지문 밖 상식이나 짐작으로 고름, #6·#7은 양보·괄호 구문(granted that, 괄호 속 저자 의견)을 놓침. 채점 뒤 본인 재해석은 대부분 정확 | WH 지문 통번역 미실시 → **다음 세션 첫 순서**. 본인 제안 방식: 지문 전체를 직접 번역 → Claude 번역과 문장별 대조 → 구멍 표시(양보 granted that, A if not B, This is not because ~ but because ~). 다음 세션: ① 12-17 단어 문맥빈칸 ② WH 통번역 ③ PT3 Quant S5(20문항 32분, 다섯 번 미룸). 2단계 Verbal 세트(SET1~6)는 이번으로 끝, Quant 4·6·8·10회차 남음 |
+| 12-18 | ① 12-17 단어 문맥빈칸 **9/10** (약 10분 10초). disinterested 여섯 번째에 교정 확인, 양보 구문 2/2. 오답은 SE에서 하나만 고름(세 번째) ② **WH 지문 통번역** 6문장: 결론(S4) 정확, S2·S4·S5·S6 통함. 막힌 곳은 S1(a romantic reading, comments on + 삽입구), S3(comparable to, 사물 주어 + argue for), not because A but because B ③ **공식 트랙 2회차 완료**: PT3 Quant S5 16/20 (32분 14초) → PT3 Quant raw 28/35 = **Q 159**, PT3 합계 303 | 이월 없음. Quant 오답 4개 중 3개(#1·#18·#20)가 **조건을 식으로 옮기지 않은 것**, 1개(#2)는 부호 실수. 다음 세션: ① 12-18 단어 문맥빈칸(SE는 두 글자인지 확인) ② PT3 S5 #1·#2·#18·#20을 안 보고 다시 풀기 ③ **4회차 OG3 6장 SET1 Discrete Easy 14문항**(답 전에 조건을 식 한 줄로). 남은 2단계는 Quant 4·6·8·10회차. 세미콜론은 빠진 접속사(즉/그래서/반면)를 넣어 읽기 |
 
 ## 주간 약점 분석
 
@@ -527,8 +534,8 @@
 | 12-14 | Nth book in six years | 6년 동안 N번째 책 | '6년 만에'가 아님 |
 | 12-17 | impending / merger | 곧 닥칠, 임박한 / (기업) 합병 | impending merger = 곧 있을 합병 → 불안의 원인 |
 | 12-17 | productivity | 생산성 | |
-| 12-17 | eclectic | 여러 곳에서 고른, 폭넓은 | range가 넓다는 쪽(+). circumscribed의 반대 |
-| 12-17 | formidable | 만만찮은, 대단한 | '나쁜'이 아님. 두려울 만큼 강하거나 뛰어남 |
+| 12-17, 12-18 | eclectic | 여러 곳에서 고른, 폭넓은 | range가 넓다는 쪽(+). circumscribed의 반대 |
+| 12-17, 12-18 | formidable | 만만찮은, 대단한 | '나쁜'이 아님. 두려울 만큼 강하거나 뛰어남 |
 | 12-17 | auspicious / triumphant | 길조의, 상서로운 / 의기양양한 | indecorous(−)와 방향이 다른 + 함정 |
 | 12-17 | discreet / inconspicuous | 신중한, 조용한 / 눈에 띄지 않는 | low profile 쪽 짝. 문장의 '복귀 방식'과는 반대 |
 | 12-17 | trade insults | 서로 욕설을 주고받다 | trade favors(12-14)와 같은 trade = 주고받다 |
@@ -545,13 +552,32 @@
 | 12-17 | infrared / irrigate | 적외선 / 물을 대다 | infrared = 열을 나르는 빛 |
 | 12-17 | drawn down | 아래로 끌려 내려온 | hot air rises라는 상식과 반대. 지문이 이김 |
 | 12-17 | counterpoint | 대조되는 것, 대위 | 앞부분과 맞서며 논평하는 역할 |
-| 12-17 | if it does not reverse | 뒤집지는 않더라도 | A, if not B = B까지는 아니어도 A |
-| 12-17 | granted that ~ | ~라는 점은 인정하지만 | 양보. 뒤에 does encourage 같은 주장이 옴 |
-| 12-17 | argue for / need not | ~을 뒷받침하다 / ~일 필요는 없다 | need not argue for = 꼭 ~을 뜻하지는 않는다 |
+| 12-17, 12-18 | if it does not reverse | 뒤집지는 않더라도 | A, if not B = B까지는 아니어도 A |
+| 12-17, 12-18 | granted that ~ | ~라는 점은 인정하지만 | 양보. 뒤에 does encourage 같은 주장이 옴 |
+| 12-17, 12-18 | argue for / need not | ~을 뒷받침하다 / ~일 필요는 없다 | need not argue for = 꼭 ~을 뜻하지는 않는다 |
 | 12-17 | heterogeneous / all-encompassing | 이질적인, 잡다한 / 모든 것을 아우르는 | hetero = 다른 ↔ homogeneous |
-| 12-17 | stiffen into a thesis / rigidity / inflexible | 굳어서 하나의 주장이 되다 / 경직성 / 융통성 없는 | 같은 묶음(−) |
-| 12-17 | recalcitrant | 고분고분하지 않은, 다루기 힘든 | resist inclusion과 같은 뜻 |
-| 12-17 | amenable to | ~에 순순히 따르는, ~이 가능한 | not amenable = resist |
-| 12-17 | annul / substantiation / preclude | 무효로 하다 / 입증, 뒷받침 / 막다, 불가능하게 하다 | less substantiation = 덜 뒷받침함 |
+| 12-17, 12-18 | stiffen into a thesis / rigidity / inflexible | 굳어서 하나의 주장이 되다 / 경직성 / 융통성 없는 | 같은 묶음(−) |
+| 12-17, 12-18 | recalcitrant | 고분고분하지 않은, 다루기 힘든 | resist inclusion과 같은 뜻 |
+| 12-17, 12-18 | amenable to | ~에 순순히 따르는, ~이 가능한 | not amenable = resist |
+| 12-17, 12-18 | annul / substantiation / preclude | 무효로 하다 / 입증, 뒷받침 / 막다, 불가능하게 하다 | less substantiation = 덜 뒷받침함 |
 | 12-17 | be bound to V | 반드시 ~하게 되어 있다, ~할 수밖에 없다 | is bound to be somewhat unconvincing = 다소 설득력이 떨어질 수밖에 없다. bound = 묶인 |
 | 12-17 | awareness of novelistic construction | 소설을 어떻게 짜는지에 대한 (작가의) 의식 | construction = 구성, 짜임 |
+| 12-18 | impervious (to) | (영향이) 스며들지 않는, 끄떡없는 | im(안) + pervious(통과시키는). impervious to criticism = 비판에 끄떡없는. amenable to의 반대 방향 |
+| 12-18 | intractable | 다루기 힘든, 고집 센 | SE 짝: recalcitrant. tract = 끌다 → 끌리지 않는. ↔ docile, tractable |
+| 12-18 | docile | 온순한, 말 잘 듣는 | amenable과 같은 묶음 |
+| 12-18 | dismayed | (뜻밖의 나쁜 일에) 크게 실망하고 당황한 | would have been dismayed to see ~ = ~을 봤다면 실망했을 것이다 → 뒤는 앞에서 칭찬한 것의 반대 |
+| 12-18 | in advance | 미리 | without deciding in advance = 미리 정하지 않고 |
+| 12-18 | daunting | 기를 죽이는, 만만찮은 | SE 짝: formidable |
+| 12-18 | A; B (세미콜론) | 마침표와 같지만 두 문장의 내용이 이어짐 | 접속사가 생략된 자리. 앞뒤를 보고 '즉 / 그래서 / 반면' 중 하나를 넣어 읽기 |
+| 12-18 | a romantic reading | 낭만적인 해석 | reading = 읽기가 아니라 '해석'(= interpretation). receive confirmation = 뒷받침을 받다 |
+| 12-18 | comparable to | ~에 맞먹는, ~와 비슷한 수준의 | '비교하는'이 아님 |
+| 12-18 | seek to V | ~하려고 하다 | '찾다'가 아님. seeks to unify = 통합하려 하다 |
+| 12-18 | not because A but because B | A 때문이 아니라 B 때문 | but을 '그러나'로 읽지 않기. 진짜 이유는 B |
+| 12-18 | elements of undeniable power | 부인할 수 없는 힘을 지닌 요소들 | of + 추상명사 = ~을 지닌 |
+| 12-18 | comment on | ~에 대해 논평하다 | comments on, (if it does not reverse,) the first part: 콤마 사이를 빼면 목적어가 보임 |
+| 12-18 | narrator / authorial | 화자, 서술자 / 작가의 | narrate = 이야기하다. author + ial |
+| 12-18 | undeniable | 부인할 수 없는, 명백한 | '거부할 수 없는'(irresistible)과 다름. deny = 부인하다 |
+| 12-18 | equilateral triangle | 정삼각형 | equi(같은) + lateral(변). isosceles = 이등변, right = 직각 |
+| 12-18 | the ratio of A to B | A 대 B = A/B | 순서대로 분자, 분모 |
+| 12-18 | range (통계) | 범위 = 최댓값 − 최솟값 | listed in increasing order = 작은 것부터 → 맨 끝 − 맨 앞 |
+| 12-18 | must be true / could be | 반드시 참이다 / ~일 수 있다 | must = 예외 하나면 탈락. could = 가능한 경우 하나면 통과 |
