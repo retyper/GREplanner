@@ -167,10 +167,20 @@
 | 12-17 | V | RC 추론 | OG3 4장 SET6 #6 | 개념 | Granted that A need not argue for B(James 수준의 인식) = 양보 구문 → James는 그 인식이 높았다는 전제(B). granted that을 몰라 문장 뼈대를 못 잡음 | |
 | 12-17 | V | RC 저자 동의 | OG3 4장 SET6 #7 | 함정 | 괄호 속 rigidity ... is always a danger = 저자 의견 → inflexible 금지(B). C는 둘째 문장(구조가 정교함)과 정반대. **괄호·양보절 안에 저자 의견이 숨어 있음** | |
 | 12-18 | V | SE | Claude 복습 #2 | 실수 | recalcitrant는 맞음. **Select exactly TWO인데 하나만 고름**(11/30, 12/08에 이어 세 번째). 짝은 intractable. 제출 전에 SE 답이 두 글자인지 확인 | |
-| 12-18 | Q | QC 비율 | PT3 S5 #1 | 개념 | 같은 정삼각형 안의 두 변을 비교 → T도 1, X도 1 → C. equilateral을 확신하지 못했고, '6배' 정보(함정)에 끌려 D. **ratio of A to B에서 A와 B가 각각 무엇인지 먼저 표시** | |
-| 12-18 | Q | QC 분수식 | PT3 S5 #2 | 실수 | −x/(1−x) = x/(x−1)로 바르게 바꿔 놓고, 대입할 때 분모만 음수로 보고 분자의 −를 빠뜨려 '항상 음수'로 판단. x=2면 A=2/3, B=2 → B. (−)/(−) = (+) | |
-| 12-18 | Q | 함수·홀짝 | PT3 S5 #18 | 개념 | 짝수는 −1, 홀수는 +1 → 합이 그대로이려면 하나는 짝수, 하나는 홀수 → a+b는 홀수(C). f 값을 나열해 규칙은 봤으나 조건식 f(a)+f(b)=a+b를 쓰지 않고 B를 찍음. **must be true는 조건을 만족하는 숫자 하나(a=2, b=1)를 넣어 선택지 지우기** | |
-| 12-18 | Q | 범위 select-all | PT3 S5 #20 | 개념 | 9.2 ≤ 2a, a ≤ 8.5 → 4.6 ≤ a ≤ 8.5 → range = 2a − 3.7은 5.5~13.3 → C, D, E. B(5.2)를 넣고 D·E를 빠뜨림. **문자가 있으면 최솟값·최댓값을 먼저 구하고, 그 구간에 드는 선택지를 전부 고르기** | |
+| 12-18 | Q | QC 비율 | PT3 S5 #1 | 개념 | 같은 정삼각형 안의 두 변을 비교 → T도 1, X도 1 → C. equilateral을 확신하지 못했고, '6배' 정보(함정)에 끌려 D. **ratio of A to B에서 A와 B가 각각 무엇인지 먼저 표시** | ✓ 12-20 |
+| 12-18 | Q | QC 분수식 | PT3 S5 #2 | 실수 | −x/(1−x) = x/(x−1)로 바르게 바꿔 놓고, 대입할 때 분모만 음수로 보고 분자의 −를 빠뜨려 '항상 음수'로 판단. x=2면 A=2/3, B=2 → B. (−)/(−) = (+) | ✓ 12-20 |
+| 12-18 | Q | 함수·홀짝 | PT3 S5 #18 | 개념 | 짝수는 −1, 홀수는 +1 → 합이 그대로이려면 하나는 짝수, 하나는 홀수 → a+b는 홀수(C). f 값을 나열해 규칙은 봤으나 조건식 f(a)+f(b)=a+b를 쓰지 않고 B를 찍음. **must be true는 조건을 만족하는 숫자 하나(a=2, b=1)를 넣어 선택지 지우기** | ✓ 12-20 |
+| 12-18 | Q | 범위 select-all | PT3 S5 #20 | 개념 | 9.2 ≤ 2a, a ≤ 8.5 → 4.6 ≤ a ≤ 8.5 → range = 2a − 3.7은 5.5~13.3 → C, D, E. B(5.2)를 넣고 D·E를 빠뜨림. **문자가 있으면 최솟값·최댓값을 먼저 구하고, 그 구간에 드는 선택지를 전부 고르기** | ✓ 12-20 |
+| 12-20 | V | TC 2빈칸 | Claude 복습 #6 | 개념 | (ii) substantiation은 맞음(확신 없음). (i) 낭만적 해석 = 화자와 작가를 같은 사람으로 봄 → indistinguishable from(구별되지 않는). irrelevant to를 고름. **yet 뒤(편지 속 작가는 쾌활)가 반박하는 내용이 곧 (i)** | |
+| 12-20 | V | TC 1빈칸 | Claude 복습 #7 | 함정 | not because A but because B → A는 '고를 만한 이유인데 사실이 아닌 것' = superior. 괄호(새 설계가 성능이 더 좋음)를 빈칸에 그대로 넣어 outdated를 고름. **12-14 #1·#10과 같은 부정어 함정** | |
+| 12-20 | V | RC select-all | OG3 모의1 S3 #1 | 개념 | A는 맞음. B를 놓침: 표현 일부가 톨텍어에서 나왔다고 지문이 말함 = 연구자가 유래를 추적할 수 있음. coinages를 몰라 근거를 못 씀 | |
+| 12-20 | V | RC 문장 고르기 | OG3 모의1 S3 #2 | 함정 | 유럽어와 공유하는 것 = 합성어. 공유하지 않는 **구체적** 방식 = 두 단어 나란히 놓기 → 그 방식이 처음 나오는 문장. 바로 앞의 예고 문장(다른 표현 방식도 썼다)을 고름. **specific이 있으면 이름이 나오는 문장** | |
+| 12-20 | V | 논증 boldface | OG3 모의1 S3 #4 | 개념 | 첫째 = 가설에 대한 저자 입장(부적절), 둘째 = 연구 결과 = 근거 → D. 둘째를 입장으로 읽고 C. 결론은 Therefore 문장. **굵은 부분마다 주장/근거부터 표시**. 3분 10초 | |
+| 12-20 | V | TC 2빈칸 | OG3 모의1 S3 #5 | 개념 | (ii)는 맞음. 점점 시대와 안 맞음 → (i) anachronistic. exotic을 고름. apostle·out of step을 모름 | |
+| 12-20 | V | TC 2빈칸 | OG3 모의1 S3 #7 | 개념 | (ii)는 맞음. 문학 거장 + 주목 → (i)은 + 방향 = lionization. stigmatization(−)을 고름. lionize를 모름 | |
+| 12-20 | V | TC 1빈칸 | OG3 모의1 S3 #8 | 함정 | 앞의 beauty를 다시 말하는 자리 → aesthetics. as well as logic = 논리와 다른 것이 하나 더. methodologies는 논리 쪽(확신 없음) | |
+| 12-20 | V | RC select-all | OG3 모의1 S3 #10 | 개념 | 노래를 많이 한 밤 = 해 질 녘에 이미 체중이 더 나감 → 낮에 더 저장함(B). 체온 유지는 밤에, 그것도 더 쓰는 쪽이라 A는 시간과 방향이 모두 다름. 확신 없음. **시간 표현(day before / dusk / overnight)부터 표시** | |
+| 12-20 | V | RC select-all | OG3 모의1 S3 #12 | 함정 | 논의가 주로 에너지 비용에 집중됨 = 관심을 더 받음(B). 가장 큰 비용(A)은 지문에 없는 최상급. Although 문장의 콤마 뒤가 근거. 확신 없음. **많이 연구됨 ≠ 가장 큼** | |
 
 ## 어휘 진도
 
@@ -206,6 +216,7 @@
 | 12-14 | (Verbal 위주) ① 12-13 단어 문맥빈칸 7/10 (10분 30초). 오답 3개 중 2개가 부정어(in no sense, far from) 뒤 빈칸에 문장 전체의 뜻을 넣은 것 ② **공식 트랙 11회차(앞당김): OG3 4장 SET5 Discrete Hard 1/9** (약 14분 30초, 30초쯤 초과. #4는 한 칸, #5는 두 칸 정답). SE 3문항 모두 하나는 맞고 짝이 틀림. **발견: 모르는 단어보다 '아는 줄 알고 잘못 읽은 단어'가 큰 원인** (angle, forbidding, wary, electorate, complementary, prosaic) ③ 구문 해석 3문장(SET5): S1 통함, S2 뼈대는 맞고 세부 누락(in six years, let alone), S3 강조 구문 it is … that을 못 잡음 | PT3 Quant S5(20문항 32분) 여전히 미실시 → 다음 Quant 세션 맨 앞. 다음 Verbal: ① 12-14 단어 문맥빈칸(부정어 + SE 짝) ② 구문 해석 계속(it is A that V 강조 구문, let alone) ③ 12회차 OG3 4장 SET6 RC Hard |
 | 12-17 | ① 12-14 단어 문맥빈칸 **9/10** (9분 40초). 부정어 문항(far from, in no sense) 2/2, SE 짝 4/4 → 12-14 약점 교정 확인. 오답은 #9 disinterestedness(이 계열 다섯 번째) ② **공식 트랙 12회차: OG3 4장 SET6 RC Hard 2/8** (21분 15초, 5분 15초 초과). #1·#2는 CR식 비율 논리(labor force처럼 지문에 없는 집단은 바로 지우기, total = planted + fallow), #3·#4·#6은 지문 밖 상식이나 짐작으로 고름, #6·#7은 양보·괄호 구문(granted that, 괄호 속 저자 의견)을 놓침. 채점 뒤 본인 재해석은 대부분 정확 | WH 지문 통번역 미실시 → **다음 세션 첫 순서**. 본인 제안 방식: 지문 전체를 직접 번역 → Claude 번역과 문장별 대조 → 구멍 표시(양보 granted that, A if not B, This is not because ~ but because ~). 다음 세션: ① 12-17 단어 문맥빈칸 ② WH 통번역 ③ PT3 Quant S5(20문항 32분, 다섯 번 미룸). 2단계 Verbal 세트(SET1~6)는 이번으로 끝, Quant 4·6·8·10회차 남음 |
 | 12-18 | ① 12-17 단어 문맥빈칸 **9/10** (약 10분 10초). disinterested 여섯 번째에 교정 확인, 양보 구문 2/2. 오답은 SE에서 하나만 고름(세 번째) ② **WH 지문 통번역** 6문장: 결론(S4) 정확, S2·S4·S5·S6 통함. 막힌 곳은 S1(a romantic reading, comments on + 삽입구), S3(comparable to, 사물 주어 + argue for), not because A but because B ③ **공식 트랙 2회차 완료**: PT3 Quant S5 16/20 (32분 14초) → PT3 Quant raw 28/35 = **Q 159**, PT3 합계 303 | 이월 없음. Quant 오답 4개 중 3개(#1·#18·#20)가 **조건을 식으로 옮기지 않은 것**, 1개(#2)는 부호 실수. 다음 세션: ① 12-18 단어 문맥빈칸(SE는 두 글자인지 확인) ② PT3 S5 #1·#2·#18·#20을 안 보고 다시 풀기 ③ **4회차 OG3 6장 SET1 Discrete Easy 14문항**(답 전에 조건을 식 한 줄로). 남은 2단계는 Quant 4·6·8·10회차. 세미콜론은 빠진 접속사(즉/그래서/반면)를 넣어 읽기 |
+| 12-20 | ① 12-18 단어 문맥빈칸 **8/10** (약 13분, 3분 초과. SE 5/5, 모두 두 글자) ② PT3 S5 오답 4문항 재풀이 **4/4** (12초 남김, 조건을 식으로 옮김) ③ **공식 트랙 13회차 앞 절반(앞당김): OG3 모의고사 1 S3 #1~12 4/12** (#1~8 2/8, #9~12 2/4. 17분 제한에서 9분 50초 초과). 나후아틀 지문(#1~3)에만 7분. TC 2빈칸은 둘 다 (ii)만 맞고 (i)의 단어를 모름 | **S3 #13~25 미실시**(반으로 나눠 풀어 모의고사 환산 점수로 쓰지 않음). OG3 6장 SET1은 문제만 보고 본인 요청으로 Verbal로 바꿈 → 4회차 그대로 남음. 다음 세션: ① 12-20 단어 문맥빈칸 ② S3 #13~25 (18분) ③ Quant SET1. 약점: 고유명사에서 멈추지 않기(첫 글자만 표시), select-all은 선택지마다 근거 단어. 공식 지문은 채팅에 옮기지 않고 PDF 해당 쪽을 열어 풂 |
 
 ## 주간 약점 분석
 
@@ -581,3 +592,40 @@
 | 12-18 | the ratio of A to B | A 대 B = A/B | 순서대로 분자, 분모 |
 | 12-18 | range (통계) | 범위 = 최댓값 − 최솟값 | listed in increasing order = 작은 것부터 → 맨 끝 − 맨 앞 |
 | 12-18 | must be true / could be | 반드시 참이다 / ~일 수 있다 | must = 예외 하나면 탈락. could = 가능한 경우 하나면 통과 |
+| 12-20 | pun | 말장난 (소리가 같은 말로 하는 농담) | 본인이 모른다고 표시. 번역하기 어려운 이유로 자주 나옴 |
+| 12-20 | argue from | ~을 근거로 삼아 주장하다 | '뒷받침되다'가 아님. 사람이 주어. argue for = ~을 지지하다, ~을 뒷받침하다 |
+| 12-20 | detractor | 깎아내리는 사람, 비판자 | critic과 가까움(뜻 맞힘). 단 critic은 '평론가'라는 중립 뜻도 있음. ↔ proponent, admirer |
+| 12-20 | indistinguishable from | ~와 구별되지 않는, 사실상 같은 | in + distinguish + able. treat A as indistinguishable from B = A를 B와 같은 것으로 취급 |
+| 12-20 | concede | (마지못해) 인정하다 | 양보 신호. granted that과 같은 묶음 |
+| 12-20 | outdated / superior | 구식의 / 더 뛰어난 | not because it was superior = 더 뛰어나서가 아니라 |
+| 12-20 | scarcity / oblige A to V | 부족, 드묾 / A가 ~할 수밖에 없게 하다 | scarcity does not preclude ~ = 부족해도 불가능하지는 않다 |
+| 12-20 | substantiation for / a substitute for | ~에 대한 입증, 뒷받침 / ~을 대신하는 것 | 본인이 헷갈린다고 표시. substance(실체) → 실체를 채워 줌 = 증거. substitute = 대신(sub) 세움(stitute) |
+| 12-20 | preclude / annul / rule out | (사정이) 애초에 불가능하게 하다 / (권한으로) 이미 있는 법·계약·결혼을 무효로 하다 / 가능성을 배제하다 | SE 짝은 preclude = rule out. annul은 목적어가 법·계약이어야 함. 12-20 #8에서 annul을 고르려다 바꿈 |
+| 12-20 | apostle | (생각·운동의) 열렬한 옹호자, 전도자 | 본인이 모른다고 표시. 원래 뜻은 예수의 사도. advocate 쪽(+) |
+| 12-20 | anachronistic | 시대에 뒤떨어진, 시대착오적인 | ana(거꾸로) + chron(시간). out of step과 짝 |
+| 12-20 | out of step (with) | (~와) 보조가 안 맞는, 동떨어진 | increasingly out of step = 점점 시대와 안 맞음 |
+| 12-20 | alienated from | ~에게서 멀어진, 소외된 | alien(남) → 남이 됨 |
+| 12-20 | lionize / lionization | 명사로 떠받들다 / 떠받듦 | lion = 사자처럼 우러러봄(+). ↔ marginalize |
+| 12-20 | stigmatization | 낙인찍기 | stigma = 낙인(−) |
+| 12-20 | foreground (v.) / peripheral activities | 앞에 내세우다, 부각하다 / 부차적인 활동 | ↔ obscure(가리다). peripheral은 12-14 단어 |
+| 12-20 | coin / coinage | (말을) 새로 만들어 내다 / 새로 만든 말 | 본인이 모른다고 표시. 동전·화폐 뜻은 함정. to coin a term = 용어를 만들다 |
+| 12-20 | juxtaposition / juxtapose | 나란히 놓기 / 나란히 놓다 | 본인은 병행으로 읽음(비슷함). 비교·대조가 드러나게 옆에 놓는 것 |
+| 12-20 | habitual | 습관적인, 늘 하는 | almost habitual = 거의 늘 쓰는 |
+| 12-20 | compound / radical / semantic | 합성어 / 어근 / 의미의 | 언어 지문 용어. radical은 급진적 말고 어근(뿌리) 뜻도 있음 |
+| 12-20 | aesthetics | 미학, 아름다움의 기준 | beauty를 바꿔 말한 것 |
+| 12-20 | sufficient / inadequate | 충분한 / 불충분한, 부적절한 | not sufficient = inadequate |
+| 12-20 | equivocal | (증거가) 엇갈리는, 애매한 | 본인이 충돌함으로 맞게 읽음. ↔ unequivocal, conclusive |
+| 12-20 | take up | 흡수하다 (= absorb) | taken up by iron = 철에 흡수된 |
+| 12-20 | body reserves | 몸에 저장해 둔 에너지(지방) | 본인이 물어봄, 추측 맞음. reserve(v.)는 따로 남겨 두다 |
+| 12-20 | at dusk / overnight | 해 질 녘에 / 밤사이 | 12-20 #10의 근거. dusk ↔ dawn |
+| 12-20 | subcutaneous / thermoregulation | 피부 밑의 / 체온 조절 | sub + cutaneous(피부), thermo(열) + regulation |
+| 12-20 | forage / forfeit | 먹이를 찾다 / (대가로) 잃다, 포기하다 | spend more time foraging = 먹이를 더 오래 찾음 |
+| 12-20 | per se | 그 자체로 | singing per se = 노래하는 행위 자체 |
+| 12-20 | song post / roost site | 새가 노래할 때 앉는 (트인) 자리 / 쉬거나 자는 자리 | 본인이 몰랐다고 함. post = 자리, 초소. exposed(노출된) ↔ sheltered(가려진)로 짐작 가능 |
+| 12-20 | the day before a night | 그 밤이 오기 전의 낮 | 전날이 아니라 같은 날 낮. 본인이 놓친 시간 표현 |
+| 12-20 | the argument (논증 문제) | 이 글 자체의 논증 = 글쓴이의 주장 | 글 속 과학자들의 가설과 구별. the argument’s position = 글쓴이의 입장 |
+| 12-20 | metabolic cost | 대사 비용 = 몸이 쓰는 에너지 | energy cost를 바꿔 말한 것 |
+| 12-20 | expend / expand | (에너지·돈을) 쓰다, 소모하다 / 늘리다, 넓히다 | **본인이 expend를 expand로 읽어 문장 뜻이 반대가 됨**. expend = spend, expense와 같은 뿌리. expand = 공간이 넓어짐 |
+| 12-20 | contribute to | ~의 한 원인이 되다, ~에 보탬이 되다 | 본인이 익혀야겠다고 함. 좋은 일에만 쓰지 않음. A contributes to B = A → B(원인 → 결과) |
+| 12-20 | a certain X … that X (boldface 선택지) | 어떤 X … 바로 그 X | that X는 같은 선택지 앞부분의 a certain X를 받음. X 자리에 지문의 실제 내용을 넣어 확인. that explanation = 그 설명 자체이지 그것에 관한 내용이 아님 |
+| 12-20 | empirical | 경험적인, 실험·관찰에 근거한 | empirical results = 실제로 측정한 결과 |
