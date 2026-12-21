@@ -181,6 +181,14 @@
 | 12-20 | V | TC 1빈칸 | OG3 모의1 S3 #8 | 함정 | 앞의 beauty를 다시 말하는 자리 → aesthetics. as well as logic = 논리와 다른 것이 하나 더. methodologies는 논리 쪽(확신 없음) | |
 | 12-20 | V | RC select-all | OG3 모의1 S3 #10 | 개념 | 노래를 많이 한 밤 = 해 질 녘에 이미 체중이 더 나감 → 낮에 더 저장함(B). 체온 유지는 밤에, 그것도 더 쓰는 쪽이라 A는 시간과 방향이 모두 다름. 확신 없음. **시간 표현(day before / dusk / overnight)부터 표시** | |
 | 12-20 | V | RC select-all | OG3 모의1 S3 #12 | 함정 | 논의가 주로 에너지 비용에 집중됨 = 관심을 더 받음(B). 가장 큰 비용(A)은 지문에 없는 최상급. Although 문장의 콤마 뒤가 근거. 확신 없음. **많이 연구됨 ≠ 가장 큼** | |
+| 12-21 | V | CR 역설 해소 | OG3 모의1 S3 #13 | 함정 | 안전한 장비인데 부상**률**은 2배 → 둘을 잇는 이유 = 장비를 믿고 무리한 등반(A). 사망률(E)은 부상이 왜 늘었는지 설명하지 못함. 단순 인구 증가도 rate는 설명 못 함. **역설 문제는 선택지마다 "그래서 부상률이 늘었다"를 붙여 보기** | |
+| 12-21 | V | TC 1빈칸 | OG3 모의1 S3 #15 | 개념 | such = 앞의 옷 묘사 → sartorial(옷의). irrelevant는 바로 뒤 양보(주목할 만하지만)와 모순. supersede를 모름(확신 없음). **such ___는 앞 내용을 그대로 받음** | |
+| 12-21 | V | TC 2빈칸 | OG3 모의1 S3 #16 | 개념 | finesse·understatement → 절제된 멋(undemonstrative panache), 시선을 피하는 듯해서(deflect) 오히려 끎. 뜻을 못 잡고 두 칸 모두 찍음. 세미콜론 뒤 역설(존재감 + 초연함)이 근거 | |
+| 12-21 | V | TC 3빈칸 | OG3 모의1 S3 #17 | 개념 | (iii)은 맞음. (i) rather than ideological ↔ → 현실에 맞춰 바꿈 = strategic. self-righteous는 이념 쪽. (ii) 겉으로 내세우고 배신 = brandish. 현실에 맞춘다는 문장을 해석 못 함 | |
+| 12-21 | V | RC 인용 목적 | OG3 모의1 S3 #18 | 개념 | 첫 문장(연구 상태가 답답함)이 주장, 뒤는 모두 사례 → 책도 불만족스러운 사례(C). B는 이유 설명인데 책은 이유가 아니라 예. confounding을 복잡하다로 읽음. **cites ~ in order to = 바로 위 주장으로 돌아가기** | |
+| 12-21 | V | RC select-all | OG3 모의1 S3 #19 | 함정 | 사진이 보호 입법의 증거로 쓰임 = 이후 사건에 영향(C). A·B는 덜 알려진 **이유**인데 지문에 이유가 없음. 확신 없음. **선택지의 because류 이유가 지문에 있는지 확인** | |
+| 12-21 | V | SE | OG3 모의1 S3 #21 | 함정 | 지하수층을 살림 → 해가 없는 수준 = innocuous, benign. feasible·practicable도 짝이지만 살린다는 근거와 무관. **짝이 맞아도 단서와 맞는지 확인**. aquifer에서 멈춰 시간 초과 | |
+| 12-21 | V | SE | OG3 모의1 S3 #23 | 실수 | divergent는 맞음. 합의가 어려움 → 서로 다른 = disparate, divergent. commonplace(흔한)는 짝이 아니고 trite와 같은 묶음. 하나는 맞고 짝이 틀리는 유형 | |
 
 ## 어휘 진도
 
@@ -217,6 +225,7 @@
 | 12-17 | ① 12-14 단어 문맥빈칸 **9/10** (9분 40초). 부정어 문항(far from, in no sense) 2/2, SE 짝 4/4 → 12-14 약점 교정 확인. 오답은 #9 disinterestedness(이 계열 다섯 번째) ② **공식 트랙 12회차: OG3 4장 SET6 RC Hard 2/8** (21분 15초, 5분 15초 초과). #1·#2는 CR식 비율 논리(labor force처럼 지문에 없는 집단은 바로 지우기, total = planted + fallow), #3·#4·#6은 지문 밖 상식이나 짐작으로 고름, #6·#7은 양보·괄호 구문(granted that, 괄호 속 저자 의견)을 놓침. 채점 뒤 본인 재해석은 대부분 정확 | WH 지문 통번역 미실시 → **다음 세션 첫 순서**. 본인 제안 방식: 지문 전체를 직접 번역 → Claude 번역과 문장별 대조 → 구멍 표시(양보 granted that, A if not B, This is not because ~ but because ~). 다음 세션: ① 12-17 단어 문맥빈칸 ② WH 통번역 ③ PT3 Quant S5(20문항 32분, 다섯 번 미룸). 2단계 Verbal 세트(SET1~6)는 이번으로 끝, Quant 4·6·8·10회차 남음 |
 | 12-18 | ① 12-17 단어 문맥빈칸 **9/10** (약 10분 10초). disinterested 여섯 번째에 교정 확인, 양보 구문 2/2. 오답은 SE에서 하나만 고름(세 번째) ② **WH 지문 통번역** 6문장: 결론(S4) 정확, S2·S4·S5·S6 통함. 막힌 곳은 S1(a romantic reading, comments on + 삽입구), S3(comparable to, 사물 주어 + argue for), not because A but because B ③ **공식 트랙 2회차 완료**: PT3 Quant S5 16/20 (32분 14초) → PT3 Quant raw 28/35 = **Q 159**, PT3 합계 303 | 이월 없음. Quant 오답 4개 중 3개(#1·#18·#20)가 **조건을 식으로 옮기지 않은 것**, 1개(#2)는 부호 실수. 다음 세션: ① 12-18 단어 문맥빈칸(SE는 두 글자인지 확인) ② PT3 S5 #1·#2·#18·#20을 안 보고 다시 풀기 ③ **4회차 OG3 6장 SET1 Discrete Easy 14문항**(답 전에 조건을 식 한 줄로). 남은 2단계는 Quant 4·6·8·10회차. 세미콜론은 빠진 접속사(즉/그래서/반면)를 넣어 읽기 |
 | 12-20 | ① 12-18 단어 문맥빈칸 **8/10** (약 13분, 3분 초과. SE 5/5, 모두 두 글자) ② PT3 S5 오답 4문항 재풀이 **4/4** (12초 남김, 조건을 식으로 옮김) ③ **공식 트랙 13회차 앞 절반(앞당김): OG3 모의고사 1 S3 #1~12 4/12** (#1~8 2/8, #9~12 2/4. 17분 제한에서 9분 50초 초과). 나후아틀 지문(#1~3)에만 7분. TC 2빈칸은 둘 다 (ii)만 맞고 (i)의 단어를 모름 | **S3 #13~25 미실시**(반으로 나눠 풀어 모의고사 환산 점수로 쓰지 않음). OG3 6장 SET1은 문제만 보고 본인 요청으로 Verbal로 바꿈 → 4회차 그대로 남음. 다음 세션: ① 12-20 단어 문맥빈칸 ② S3 #13~25 (18분) ③ Quant SET1. 약점: 고유명사에서 멈추지 않기(첫 글자만 표시), select-all은 선택지마다 근거 단어. 공식 지문은 채팅에 옮기지 않고 PDF 해당 쪽을 열어 풂 |
+| 12-21 | ① 12-20 단어 문맥빈칸 **10/10** (약 12분, 2분 초과). expend, not because A but because B 교정 확인 ② **공식 트랙 13회차 완료: OG3 모의고사 1 S3 #13~25 5/13** (약 23분, 5분 초과) → S3 합계 **9/25**(12-20 앞 절반 4/12, 두 번에 나눠 풀어 환산하지 않음). SE 3/5, TC 1/4, RC·CR 1/4 | 약점: ① 선택지가 질문에 답하는지 안 맞춰 봄(#13·#18·#19) ② SE 짝은 맞는데 단서와 무관(#21) ③ 모르는 단어 하나에서 멈춤(aquifer). ④ #14·#22는 문장·단어를 모른 채 맞힘(본인 확인) → 확실히 읽고 맞힌 것은 더 적음. 다음 세션: ① 12-21 단어 문맥빈칸 ② S3 #15·#17·#19·#22 문장을 끊어 읽고 한국어로 옮기기(도치, so ~ that, rather than) ③ OG3 모의1 S4 앞 절반(#1~12) 또는 Quant 4회차 OG3 6장 SET1 |
 
 ## 주간 약점 분석
 
@@ -296,7 +305,7 @@
 | 12-04 | underscore | 강조하다 | |
 | 12-04 | reticent | 말수가 적은 | garrulous의 반대 |
 | 12-04 | garrulous | 수다스러운 | |
-| 12-04 | gregarious / terse | 사교적인 / (말이) 짧고 무뚝뚝한 | |
+| 12-04, 12-21 | gregarious / terse | 사교적인 / (말이) 짧고 무뚝뚝한 | |
 | 12-04 | contingent on | ~에 달려 있는 | |
 | 12-04 | by-product | 부산물 | 간접 원인을 묻는 RC 단서 |
 | 12-06 | dozen | 12, (a dozen) 여러 개 | "a dozen labs" = 열두 곳, 여러 곳 |
@@ -373,7 +382,7 @@
 | 12-07 | catalyst | 촉매, 계기 | 견제(check)와 반대 방향: 촉진 |
 | 12-07 | authentic | 진짜의, 진품인 | forgery의 반대 |
 | 12-07, 12-08 | tortuous | 꼬불꼬불한, 난해하게 꼬인 | ↔ clear. torture(고문)가 아니라 twist(비틀다) 뿌리 |
-| 12-07, 12-08 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
+| 12-07, 12-08, 12-21 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
 | 12-07, 12-08 | laudatory | 칭찬하는, 찬양 일색의 | laud의 형용사 |
 | 12-07, 12-08 | disparage | 깎아내리다, 폄하하다 | laudatory의 반대 |
 | 12-07 | coalesce | 합쳐지다, 하나로 뭉치다 | disappear의 반대 방향 |
@@ -451,7 +460,7 @@
 | 12-12 | aside from | ~ 말고도, ~을 제외하고 | aside from supporting research = 연구 지원 말고도 |
 | 12-12 | exaggerate / disseminate | 과장하다 / 퍼뜨리다 | far from exaggerating = 과장하기는커녕 |
 | 12-12 | debunk / bogus | 틀렸음을 밝히다 / 가짜의 | bogus = phony. debunk ↔ corroborate(뒷받침하다) |
-| 12-12 | obsolete / erroneous / capricious | 구식의 / 잘못된 / 변덕스러운 | erroneous patent = 엉터리 특허 (error의 형용사) |
+| 12-12, 12-21 | obsolete / erroneous / capricious | 구식의 / 잘못된 / 변덕스러운 | erroneous patent = 엉터리 특허 (error의 형용사) |
 | 12-12 | deem / yield / incentive | ~로 여기다 / 낳다, 산출하다 / 동기, 유인 | no incentive exists for anyone to ~ = 아무도 ~할 이유가 없다 |
 | 12-12 | scholarship | 학문, 학술 연구 | '장학금' 뜻만 알면 함정. historical scholarship = 역사 연구 |
 | 12-12 | observe (that) | (~라고) 말하다, 지적하다 | 사람 + observed that = 관찰이 아니라 발언 |
@@ -522,7 +531,7 @@
 | 12-14 | peripheral / extraneous | 주변적인, 덜 중요한 / 관련 없는, 불필요한 | 같은 묶음. ↔ intrinsic(본질적인) |
 | 12-14 | complementary | 서로 보완하는 | 도움이 되는 관계(+) |
 | 12-14 | rumination on | ~을 곰곰이 생각함 | ruminate = 되새김질하다 → 곱씹다 |
-| 12-14 | prosaic / commonplace / hackneyed | 평범한 / 흔한 / 진부한 | 셋 다 '평범' 묶음. ↔ novel(새로운) |
+| 12-14, 12-21 | prosaic / commonplace / hackneyed | 평범한 / 흔한 / 진부한 | 셋 다 '평범' 묶음. ↔ novel(새로운) |
 | 12-14, 12-17 | restive | 들썩이는, 불안·불만에 찬 | **rest(휴식)와 반대 느낌**. SE 짝: skittish |
 | 12-14, 12-17 | skittish | 잘 놀라는, 불안해하는 | 놀란 말처럼 예민한 |
 | 12-14, 12-17 | vociferous / placid / aloof | 시끄럽게 주장하는 / 차분한 / 냉담한 | placid = tranquil |
@@ -629,3 +638,49 @@
 | 12-20 | contribute to | ~의 한 원인이 되다, ~에 보탬이 되다 | 본인이 익혀야겠다고 함. 좋은 일에만 쓰지 않음. A contributes to B = A → B(원인 → 결과) |
 | 12-20 | a certain X … that X (boldface 선택지) | 어떤 X … 바로 그 X | that X는 같은 선택지 앞부분의 a certain X를 받음. X 자리에 지문의 실제 내용을 넣어 확인. that explanation = 그 설명 자체이지 그것에 관한 내용이 아님 |
 | 12-20 | empirical | 경험적인, 실험·관찰에 근거한 | empirical results = 실제로 측정한 결과 |
+| 12-21 | in its favor | 그것을 뒷받침하는 쪽으로 | 본인이 물어봄. evidence cited in its favor = 그 주장을 지지하는 증거. 호의·부탁의 favor가 아님 |
+| 12-21 | had long seemed ~ | 오랫동안 ~처럼 보였었다 | 본인이 길이로 읽음. long = 시간(오랫동안). 뒤의 in fact(실제로는)와 짝: 겉보기 ↔ 사실 |
+| 12-21 | supersede | 대신해서 밀어내다, 대체하다 | 본인이 모른다고 함. super(위) + sede(앉다) = 위에 앉음 |
+| 12-21 | sartorial | 옷차림의, 의복의 | 앞의 옷 이야기를 받은 단어. didactic(가르치려 드는), syntactical(문장 구조의)과 함께 나옴 |
+| 12-21 | frivolous | 하찮은, 경박한 | irrelevant와 함께 함정. worthy of attention과 모순 |
+| 12-21 | schism / demur | 분열 / 이의를 제기하다, 이의 | schism은 맞혔으나 확신 없음. demur는 dissent와 같은 쪽 |
+| 12-21 | dissent / a modicum of | 반대 의견 / 약간의 | tolerance for dissent = 반대 의견을 받아 줌. ↔ consensus |
+| 12-21 | unenlightened / authoritarian | 깨이지 못한 / 권위주의적인 | authority(권위)에서. ↔ democratic |
+| 12-21 | finesse / understatement | 섬세한 솜씨 / 절제된 표현 | 본인이 막힌 단어. under + statement = 덜 말함 |
+| 12-21 | panache / undemonstrative | 당당한 멋 / 감정을 드러내지 않는 | demonstrate(드러내다)의 부정 |
+| 12-21 | deflect | 비껴가게 하다, (관심을) 돌리다 | de + flect(굽히다). ↔ attract |
+| 12-21 | detached | 초연한, 거리를 둔 | ↔ present(그 자리에 몰입한) |
+| 12-21 | adapt A to B / constrain | A를 B에 맞추다 / 제약하다 | 본인이 못 읽은 문장. 현실에 맞춰 입장을 바꿈. adopt(채택하다)와 구별 |
+| 12-21 | brandish / flout | (보란 듯이) 휘두르다, 내세우다 / (규칙을) 대놓고 어기다 | flout ↔ follow |
+| 12-21 | piously | 경건하게, 경건한 척 | 비꼬는 문맥이면 위선 |
+| 12-21 | quixotic / self-righteous | 비현실적으로 이상만 좇는 / 독선적인 | 돈키호테에서. ↔ strategic, pragmatic |
+| 12-21 | cynicism / pragmatism | 냉소 / 실용주의 | pragmatism = 현실 결과 우선 |
+| 12-21 | confounding | 당혹스러운, 이해하기 힘든 | 본인은 복잡하다로 읽음. 불만의 신호(−) |
+| 12-21 | scholarship | 학문적 연구 | 장학금이 아님. scholarship devoted to X = X에 대한 연구 |
+| 12-21 | posthumous | 사후의, 죽은 뒤의 | post(뒤) + humous(흙) |
+| 12-21 | scant / synoptic | 거의 없는 / 개괄적인 | scant attention = 거의 주목 안 함(−) |
+| 12-21 | exponentially | 기하급수적으로 | expanded exponentially = 폭발적으로 늘어남 |
+| 12-21 | aquifer | 지하수층 | 본인이 모른다고 함. aqua(물). 답에는 save만 있으면 됨 |
+| 12-21 | innocuous | 해가 없는 | in + noc(해치다). SE 짝: benign |
+| 12-21 | feasible / practicable | 실행 가능한 | 서로 짝이지만 12-21 #21에서는 함정 |
+| 12-21 | remedial | 바로잡는, 보충하는 | remedy(치료)에서. save에 끌리기 쉬움 |
+| 12-21 | antedate | ~보다 앞서다 | ante(앞) + date. SE 짝: precede. 맞혔으나 확신 없음 |
+| 12-21 | disparate / divergent | 서로 전혀 다른 / 갈라지는 | consensus가 어려운 이유. desperate(절박한)와 구별 |
+| 12-21 | lulled into a false sense of security | 안심해도 된다고 착각해 방심한 | lull = 달래다. 12-21 #13의 답 근거 |
+| 12-21 | rate / number | 비율 / 수 | 부상률이 2배인 것은 인원 증가로 설명되지 않음 |
+| 12-21 | had her work been done ~ | 만약 그 작업이 이루어졌더라면 | if 생략 도치 = if her work had been done. 주절은 would have received. 본인이 동사를 못 찾은 문장 |
+| 12-21 | notoriety / contemporaries | 유명세(주로 나쁜 쪽) / 동시대 사람들 | con(함께) + tempor(시간) |
+| 12-21 | supported by the passage | 지문에 근거가 있는 | 본인이 질문 뜻을 못 잡음. 선택지 중 지문이 뒷받침하는 문장을 고르라는 말 |
+| 12-21 | serve as evidence of the need for ~ | ~이 필요하다는 증거로 쓰이다 | 12-21 #19의 근거 |
+| 12-21 | rest on | ~에 바탕을 두다 | 쉬다가 아님. rest on assumptions = 전제에 근거하다 |
+| 12-21 | implications / involvement | 함의, 담긴 뜻 / 참여, 관여 | 12-21 #22 문장을 해석하지 못하고 맞힘 |
+| 12-21 | self-interest / in practice | 자기 이익 / 실제 행동에서는 | in practice ↔ in principle, in theory |
+| 12-21 | gawkiness / unrestrained | 어색하고 어설픔 / 거침없는 | ↔ finesse / ↔ understatement |
+| 12-21 | curiously | 묘하게, 이상하게도 | 호기심 있게가 아님 |
+| 12-21 | devote A to B | A(시간·노력)를 B에 쏟다 | so much ~ that = 너무 많이 쏟아서. 본인이 반대로(묘사를 안 하려 함) 읽음 |
+| 12-21 | authoritarian / authoritative | 권위주의적인, 억누르는(−) / 권위 있는, 믿을 만한(+) | 본인이 둘을 바꿔 읽음 |
+| 12-21 | low levels of serious conflict | 심각한 갈등이 적음 | 본인은 별것 아닌 갈등으로 읽음. low는 level에, serious는 conflict에 붙음. low level(s) of X = X가 적다 |
+| 12-21 | any more directly literary aims | 더 직접적으로 문학적인 목표라면 무엇이든 | any / more directly literary / aims로 끊기. anymore(더 이상)가 아님 |
+| 12-21 | hobbyist / pioneering | 취미로 하는 사람 / 선구적인 | 12-21 #20: 취미가를 선구자로 부풀림 |
+| 12-21 | passage / statement | 지문(본문) / 진술(선택지에 적힌 문장) | 문제 지시문 용어. 본인이 물어봄 |
+| 12-21 | Had I known / Were I / Should you | If I had known / If I were / If you should | if 생략 도치 세 가지. 물음표가 없는데 had·were·should가 앞에 오면 만약 |
