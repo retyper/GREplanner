@@ -189,6 +189,9 @@
 | 12-21 | V | RC select-all | OG3 모의1 S3 #19 | 함정 | 사진이 보호 입법의 증거로 쓰임 = 이후 사건에 영향(C). A·B는 덜 알려진 **이유**인데 지문에 이유가 없음. 확신 없음. **선택지의 because류 이유가 지문에 있는지 확인** | |
 | 12-21 | V | SE | OG3 모의1 S3 #21 | 함정 | 지하수층을 살림 → 해가 없는 수준 = innocuous, benign. feasible·practicable도 짝이지만 살린다는 근거와 무관. **짝이 맞아도 단서와 맞는지 확인**. aquifer에서 멈춰 시간 초과 | |
 | 12-21 | V | SE | OG3 모의1 S3 #23 | 실수 | divergent는 맞음. 합의가 어려움 → 서로 다른 = disparate, divergent. commonplace(흔한)는 짝이 아니고 trite와 같은 묶음. 하나는 맞고 짝이 틀리는 유형 | |
+| 12-23 | V | TC 1빈칸 | Claude 복습 #3 | 개념 | instead(반대를 들으려 했더라면 ↔ 실제) → 반대 의견을 안 받아 줌 = intolerance of. dissent의 뜻이 안 떠올라 reliance on을 찍음(확신 없음). **instead 앞의 hear objections가 곧 dissent의 뜻풀이** | |
+| 12-23 | V | TC 2빈칸 | Claude 복습 #4 | 개념 | (ii) pragmatism은 맞음. (i) 콤마 뒤 동격(가망 없는 고귀한 싸움) = quixotic. dismiss A as B를 몰라 authoritarian을 찍음(확신 없음) | |
+| 12-23 | V | TC 2빈칸 | Claude 복습 #5 | 개념 | (i) brandish는 맞음(확신 없음). (ii) even as(~하는 와중에도) + 밤마다 국경을 넘음 → 조약을 어김 = flouted. 반대말 upheld를 고름 | |
 
 ## 어휘 진도
 
@@ -226,6 +229,7 @@
 | 12-18 | ① 12-17 단어 문맥빈칸 **9/10** (약 10분 10초). disinterested 여섯 번째에 교정 확인, 양보 구문 2/2. 오답은 SE에서 하나만 고름(세 번째) ② **WH 지문 통번역** 6문장: 결론(S4) 정확, S2·S4·S5·S6 통함. 막힌 곳은 S1(a romantic reading, comments on + 삽입구), S3(comparable to, 사물 주어 + argue for), not because A but because B ③ **공식 트랙 2회차 완료**: PT3 Quant S5 16/20 (32분 14초) → PT3 Quant raw 28/35 = **Q 159**, PT3 합계 303 | 이월 없음. Quant 오답 4개 중 3개(#1·#18·#20)가 **조건을 식으로 옮기지 않은 것**, 1개(#2)는 부호 실수. 다음 세션: ① 12-18 단어 문맥빈칸(SE는 두 글자인지 확인) ② PT3 S5 #1·#2·#18·#20을 안 보고 다시 풀기 ③ **4회차 OG3 6장 SET1 Discrete Easy 14문항**(답 전에 조건을 식 한 줄로). 남은 2단계는 Quant 4·6·8·10회차. 세미콜론은 빠진 접속사(즉/그래서/반면)를 넣어 읽기 |
 | 12-20 | ① 12-18 단어 문맥빈칸 **8/10** (약 13분, 3분 초과. SE 5/5, 모두 두 글자) ② PT3 S5 오답 4문항 재풀이 **4/4** (12초 남김, 조건을 식으로 옮김) ③ **공식 트랙 13회차 앞 절반(앞당김): OG3 모의고사 1 S3 #1~12 4/12** (#1~8 2/8, #9~12 2/4. 17분 제한에서 9분 50초 초과). 나후아틀 지문(#1~3)에만 7분. TC 2빈칸은 둘 다 (ii)만 맞고 (i)의 단어를 모름 | **S3 #13~25 미실시**(반으로 나눠 풀어 모의고사 환산 점수로 쓰지 않음). OG3 6장 SET1은 문제만 보고 본인 요청으로 Verbal로 바꿈 → 4회차 그대로 남음. 다음 세션: ① 12-20 단어 문맥빈칸 ② S3 #13~25 (18분) ③ Quant SET1. 약점: 고유명사에서 멈추지 않기(첫 글자만 표시), select-all은 선택지마다 근거 단어. 공식 지문은 채팅에 옮기지 않고 PDF 해당 쪽을 열어 풂 |
 | 12-21 | ① 12-20 단어 문맥빈칸 **10/10** (약 12분, 2분 초과). expend, not because A but because B 교정 확인 ② **공식 트랙 13회차 완료: OG3 모의고사 1 S3 #13~25 5/13** (약 23분, 5분 초과) → S3 합계 **9/25**(12-20 앞 절반 4/12, 두 번에 나눠 풀어 환산하지 않음). SE 3/5, TC 1/4, RC·CR 1/4 | 약점: ① 선택지가 질문에 답하는지 안 맞춰 봄(#13·#18·#19) ② SE 짝은 맞는데 단서와 무관(#21) ③ 모르는 단어 하나에서 멈춤(aquifer). ④ #14·#22는 문장·단어를 모른 채 맞힘(본인 확인) → 확실히 읽고 맞힌 것은 더 적음. 다음 세션: ① 12-21 단어 문맥빈칸 ② S3 #15·#17·#19·#22 문장을 끊어 읽고 한국어로 옮기기(도치, so ~ that, rather than) ③ OG3 모의1 S4 앞 절반(#1~12) 또는 Quant 4회차 OG3 6장 SET1 |
+| 12-23 | ① 12-21 단어 문맥빈칸 **7/10** (10분 40초, 40초 초과. SE 3/3, 모두 짝까지 맞음). 오답은 dissent·quixotic·flout의 뜻을 잊은 것 ② **끊어 읽기** OG3 모의1 S3 #15·#17·#19A·#22 (약 10분, #15는 시간 안 잼): 주어·동사와 if 생략 도치는 모두 찾음. 틀린 곳은 비슷한 철자를 바꿔 읽은 것(avid→avoid, static→strategic)과 superseded의 방향 ③ **공식 트랙 4회차 완료: OG3 6장 SET1 Discrete Easy 14/14** (13분 12초, 제한 25분에서 11분 48초 남김) | 다음 세션: ① 12-23 단어 문맥빈칸. **최우선(본인 지정): avid, supersede, only to V, static** + dissent, quixotic, flout, dismiss A as B ② **6회차 OG3 6장 SET2 Discrete Medium 14문항** 또는 14회차 OG3 모의1 S4 앞 절반(#1~12). 습관: 번역이 앞뒤와 안 맞으면 철자부터 다시 보기 |
 
 ## 주간 약점 분석
 
@@ -640,20 +644,20 @@
 | 12-20 | empirical | 경험적인, 실험·관찰에 근거한 | empirical results = 실제로 측정한 결과 |
 | 12-21 | in its favor | 그것을 뒷받침하는 쪽으로 | 본인이 물어봄. evidence cited in its favor = 그 주장을 지지하는 증거. 호의·부탁의 favor가 아님 |
 | 12-21 | had long seemed ~ | 오랫동안 ~처럼 보였었다 | 본인이 길이로 읽음. long = 시간(오랫동안). 뒤의 in fact(실제로는)와 짝: 겉보기 ↔ 사실 |
-| 12-21 | supersede | 대신해서 밀어내다, 대체하다 | 본인이 모른다고 함. super(위) + sede(앉다) = 위에 앉음 |
-| 12-21 | sartorial | 옷차림의, 의복의 | 앞의 옷 이야기를 받은 단어. didactic(가르치려 드는), syntactical(문장 구조의)과 함께 나옴 |
+| 12-21, 12-23 | supersede | 대신해서 밀어내다, 대체하다 | 본인이 모른다고 함. super(위) + sede(앉다) = 위에 앉음 |
+| 12-21, 12-23 | sartorial | 옷차림의, 의복의 | 앞의 옷 이야기를 받은 단어. didactic(가르치려 드는), syntactical(문장 구조의)과 함께 나옴 |
 | 12-21 | frivolous | 하찮은, 경박한 | irrelevant와 함께 함정. worthy of attention과 모순 |
-| 12-21 | schism / demur | 분열 / 이의를 제기하다, 이의 | schism은 맞혔으나 확신 없음. demur는 dissent와 같은 쪽 |
-| 12-21 | dissent / a modicum of | 반대 의견 / 약간의 | tolerance for dissent = 반대 의견을 받아 줌. ↔ consensus |
+| 12-21, 12-23 | schism / demur | 분열 / 이의를 제기하다, 이의 | schism은 맞혔으나 확신 없음. demur는 dissent와 같은 쪽 |
+| 12-21, 12-23 | dissent / a modicum of | 반대 의견 / 약간의 | tolerance for dissent = 반대 의견을 받아 줌. ↔ consensus |
 | 12-21 | unenlightened / authoritarian | 깨이지 못한 / 권위주의적인 | authority(권위)에서. ↔ democratic |
 | 12-21 | finesse / understatement | 섬세한 솜씨 / 절제된 표현 | 본인이 막힌 단어. under + statement = 덜 말함 |
 | 12-21 | panache / undemonstrative | 당당한 멋 / 감정을 드러내지 않는 | demonstrate(드러내다)의 부정 |
-| 12-21 | deflect | 비껴가게 하다, (관심을) 돌리다 | de + flect(굽히다). ↔ attract |
+| 12-21, 12-23 | deflect | 비껴가게 하다, (관심을) 돌리다 | de + flect(굽히다). ↔ attract |
 | 12-21 | detached | 초연한, 거리를 둔 | ↔ present(그 자리에 몰입한) |
 | 12-21 | adapt A to B / constrain | A를 B에 맞추다 / 제약하다 | 본인이 못 읽은 문장. 현실에 맞춰 입장을 바꿈. adopt(채택하다)와 구별 |
-| 12-21 | brandish / flout | (보란 듯이) 휘두르다, 내세우다 / (규칙을) 대놓고 어기다 | flout ↔ follow |
+| 12-21, 12-23 | brandish / flout | (보란 듯이) 휘두르다, 내세우다 / (규칙을) 대놓고 어기다 | flout ↔ follow |
 | 12-21 | piously | 경건하게, 경건한 척 | 비꼬는 문맥이면 위선 |
-| 12-21 | quixotic / self-righteous | 비현실적으로 이상만 좇는 / 독선적인 | 돈키호테에서. ↔ strategic, pragmatic |
+| 12-21, 12-23 | quixotic / self-righteous | 비현실적으로 이상만 좇는 / 독선적인 | 돈키호테에서. ↔ strategic, pragmatic |
 | 12-21 | cynicism / pragmatism | 냉소 / 실용주의 | pragmatism = 현실 결과 우선 |
 | 12-21 | confounding | 당혹스러운, 이해하기 힘든 | 본인은 복잡하다로 읽음. 불만의 신호(−) |
 | 12-21 | scholarship | 학문적 연구 | 장학금이 아님. scholarship devoted to X = X에 대한 연구 |
@@ -668,19 +672,32 @@
 | 12-21 | disparate / divergent | 서로 전혀 다른 / 갈라지는 | consensus가 어려운 이유. desperate(절박한)와 구별 |
 | 12-21 | lulled into a false sense of security | 안심해도 된다고 착각해 방심한 | lull = 달래다. 12-21 #13의 답 근거 |
 | 12-21 | rate / number | 비율 / 수 | 부상률이 2배인 것은 인원 증가로 설명되지 않음 |
-| 12-21 | had her work been done ~ | 만약 그 작업이 이루어졌더라면 | if 생략 도치 = if her work had been done. 주절은 would have received. 본인이 동사를 못 찾은 문장 |
+| 12-21, 12-23 | had her work been done ~ | 만약 그 작업이 이루어졌더라면 | if 생략 도치 = if her work had been done. 주절은 would have received. 본인이 동사를 못 찾은 문장 |
 | 12-21 | notoriety / contemporaries | 유명세(주로 나쁜 쪽) / 동시대 사람들 | con(함께) + tempor(시간) |
 | 12-21 | supported by the passage | 지문에 근거가 있는 | 본인이 질문 뜻을 못 잡음. 선택지 중 지문이 뒷받침하는 문장을 고르라는 말 |
 | 12-21 | serve as evidence of the need for ~ | ~이 필요하다는 증거로 쓰이다 | 12-21 #19의 근거 |
 | 12-21 | rest on | ~에 바탕을 두다 | 쉬다가 아님. rest on assumptions = 전제에 근거하다 |
-| 12-21 | implications / involvement | 함의, 담긴 뜻 / 참여, 관여 | 12-21 #22 문장을 해석하지 못하고 맞힘 |
-| 12-21 | self-interest / in practice | 자기 이익 / 실제 행동에서는 | in practice ↔ in principle, in theory |
+| 12-21, 12-23 | implications / involvement | 함의, 담긴 뜻 / 참여, 관여 | 12-21 #22 문장을 해석하지 못하고 맞힘 |
+| 12-21, 12-23 | self-interest / in practice | 자기 이익 / 실제 행동에서는 | in practice ↔ in principle, in theory |
 | 12-21 | gawkiness / unrestrained | 어색하고 어설픔 / 거침없는 | ↔ finesse / ↔ understatement |
 | 12-21 | curiously | 묘하게, 이상하게도 | 호기심 있게가 아님 |
-| 12-21 | devote A to B | A(시간·노력)를 B에 쏟다 | so much ~ that = 너무 많이 쏟아서. 본인이 반대로(묘사를 안 하려 함) 읽음 |
+| 12-21, 12-23 | devote A to B | A(시간·노력)를 B에 쏟다 | so much ~ that = 너무 많이 쏟아서. 본인이 반대로(묘사를 안 하려 함) 읽음 |
 | 12-21 | authoritarian / authoritative | 권위주의적인, 억누르는(−) / 권위 있는, 믿을 만한(+) | 본인이 둘을 바꿔 읽음 |
 | 12-21 | low levels of serious conflict | 심각한 갈등이 적음 | 본인은 별것 아닌 갈등으로 읽음. low는 level에, serious는 conflict에 붙음. low level(s) of X = X가 적다 |
 | 12-21 | any more directly literary aims | 더 직접적으로 문학적인 목표라면 무엇이든 | any / more directly literary / aims로 끊기. anymore(더 이상)가 아님 |
 | 12-21 | hobbyist / pioneering | 취미로 하는 사람 / 선구적인 | 12-21 #20: 취미가를 선구자로 부풀림 |
 | 12-21 | passage / statement | 지문(본문) / 진술(선택지에 적힌 문장) | 문제 지시문 용어. 본인이 물어봄 |
 | 12-21 | Had I known / Were I / Should you | If I had known / If I were / If you should | if 생략 도치 세 가지. 물음표가 없는데 had·were·should가 앞에 오면 만약 |
+| 12-23 | dismiss A as B | A를 B라고 무시하다, 일축하다 | 본인이 모른다고 함. as 뒤는 깎아내리는 말(−). 해고하다가 아님 |
+| 12-23 | crusade | (이상을 위한) 운동, 싸움 | noble crusade with no chance = quixotic의 뜻풀이 |
+| 12-23 | even as | ~하는 바로 그 순간에도 | 앞뒤가 모순되는 두 행동을 잇는 신호(↔). even if(설령 ~라도)와 다름 |
+| 12-23 | uphold / provision | (법·원칙을) 지키다, 유지하다 / (법·조약의) 조항 | uphold ↔ flout. provision은 공급 뜻도 있음 |
+| 12-23 | reserve (장소) | 보호구역 | 본인이 물어봄. visitors to the reserve = 보호구역 방문객. body reserves(비축분, 12-20)와 같은 단어 |
+| 12-23 | intolerance of / deference to / reliance on | ~을 용납하지 않음 / ~을 존중해 따름 / ~에 의존함 | 전치사까지 한 덩어리로 |
+| 12-23 | avid / avoid | 열렬한, 열심인 / 피하다 | **본인이 avid를 avoid로 읽어 문장이 반대가 됨**(12-21에 묘사를 안 하려 함으로 읽은 원인). avid descriptions = 열을 올린 묘사 |
+| 12-23 | static / strategic | 정적인, 변화 없는 / 전략적인 | **본인이 static을 strategic으로 읽음**. static ↔ in a state of transition(변화하는 중) |
+| 12-23 | A have superseded B | A가 B를 밀어냈다 | 능동. 본인은 A가 B로 대체되었다로 읽음. 대체되다 = have been superseded by |
+| 12-23 | ideological | 이념적인 | 관념적인으로 읽음. 신념·이념에 따른. ↔ strategic, pragmatic |
+| 12-23 | only to V | (결국) ~하고 말다 | 배신하기 위해가 아님. 앞 행동의 허무한 결과. brandish principles only to betray them = 원칙을 내세우고는 결국 저버리다 |
+| 12-23 | subtle / instrument | 은근한, 미묘한 / 도구, 수단 | subtle ways = 티 나지 않는 방식 |
+| 12-23 | up to $25 | 최대 25달러까지 (≤ 25) | OG3 6장 SET1 #8. 답은 맞혔으나 2a + 3b = 25(등호)로 세움. 다 쓸 필요가 없으므로 ≤. at most와 같고, at least는 ≥ |
