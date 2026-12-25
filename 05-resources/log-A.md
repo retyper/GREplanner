@@ -12,6 +12,7 @@
 | 12-07 | ETS PT3 (2023) Verbal 전체 (S2 + S3) | **raw 10/35 → V 144** (S3 7/20) | — | — | S3 37분 30초 (제한 28분 + 9분 30초 초과). 맞힌 10개 중 4개 찍음. S3 유형별: TC 4/6, SE 1/4, RC·CR 2/10 → **병목은 RC**. V155 = raw 21 |
 | 12-08 | ETS PT3 (2023) Quant 첫 섹션 (PDF Section 4)만 | — | 12/15 | — | 38분 (제한 24분 + 14분 초과). 맞힌 12개 중 #9·#11 확신 없음. 오답 3개 = 묻는 양 혼동 1·인수 판단 1·계산 실수 1. Section 5(20문항 32분) 남음 → 풀고 나서 환산 |
 | 12-18 | ETS PT3 (2023) Quant 전체 (S4 + S5) | — | **raw 28/35 → Q 159** (S5 16/20) | — | S5 32분 14초 (제한 32분, 거의 시간 안). 단 S4는 14분 초과라 실전이면 더 낮을 수 있음. PT3 합계 V 144 + Q 159 = **303**. 환산표: raw 33 = 167, raw 34 = 170 → Q168+는 35문항 중 34개 필요 |
+| 12-25 | OG3 모의고사 1 Verbal 전체 (S3 + S4) | **raw 20/50 → V 149 (참고용)** (S3 9/25, S4 11/25) | — | — | 섹션을 반씩 나흘에 나눠 풀었고 매번 시간 초과(S4는 제한 35분에 약 52분) → 실전 점수로 보지 않음. V155 = raw 29~ |
 
 **진단 해석 (08-21)**: Verbal 30%는 5지선다 무작위(20%) 대비 +10%p → 전략 이전에 **어휘가 병목**. Quant 70%는 개념은 서 있고 정확도·함정에서 새는 형태이며, 168은 hard 문항 정답률이 결정한다.
 → Week 1–2 배분을 트랙 A 원안(Q50/V35)에서 **Verbal 45 / Quant 35 / 어휘·AWA 20** 으로 반전, 어휘 신규 40/일.
@@ -201,6 +202,13 @@
 | 12-24 | V | RC select-all | OG3 모의1 S4 #8 | 개념 | 셋 다 정답. B를 빠뜨림. 과학 비전문가라는 점(amateurism)이 인기의 원천이라고 지문이 직접 말함. aloof, commanded, frontispiece를 몰라 인용문을 못 읽음 | |
 | 12-24 | V | TC 2빈칸 | OG3 모의1 S4 #10 | 개념 | (ii) profligate는 맞음(확신 없음). (i) wary of 뒤는 **경계하는 대상** → 낭비 = extravagance. Ironically = 낭비를 경계하던 사람이 낭비함. probity(청렴)의 뜻을 모르고 검소 쪽이라 짐작. wary는 12-14에도 잘못 읽음 | |
 | 12-24 | V | TC 3빈칸 | OG3 모의1 S4 #11 | 함정 | (i)·(ii)는 맞음. (iii) 반대 의견이 완전히 ___인 일은 드묾 → 그래서 보완에 쓸모 있음 → 완전히 틀린 = erroneous. antithetical(정반대)은 opposed의 반복이라 보완할 이유가 되지 못함 | |
+| 12-25 | V | TC 1빈칸 | OG3 모의1 S4 #13 | 개념 | 타고난 증가 능력(+)과 환경의 제약(−)을 함께 놓는 구조. 빈칸 뒤 **with**와 짝이 되는 동사 = reconcile. enhance는 with constraints와 이어지지 않음 | |
+| 12-25 | V | RC 문장 의도 | OG3 모의1 S4 #15 | 함정 | Perhaps + 차례를 기다림 = 언젠가 지금보다 주목받을 수도 있음(D). C의 overshadow는 "넘어선다"로 너무 강함. **선택지의 세기가 지문과 같은지 확인** | |
+| 12-25 | V | TC 1빈칸 | OG3 모의1 S4 #17 | 개념 | 얼버무리는 말들 속의 솔직한 말 → 혼자 다름 = anomaly. evasive·forthright의 대비를 못 읽음. whatever its merit이 가치 평가(profundity)를 차단 | |
+| 12-25 | V | TC 2빈칸 | OG3 모의1 S4 #18 | 개념 | (ii) inimical은 맞음(확신 없음). 두 운동을 **함께** 한 사람들이 있음 → "서로 적대적"이라는 주장은 약해짐 = undermines. suffrage·temperance·inimical을 몰라 방향을 못 정함 | |
+| 12-25 | V | TC 3빈칸 | OG3 모의1 S4 #20 | 함정 | 세 칸 모두 틀림. 최근 들어옴 → 시간이 **부족** → 무해해지지 못함 → 해로움(malignant / insufficient / benignity). Yet 문장은 앞 주장의 반박이므로 Yet 뒤의 most harmful, shorter time이 앞 내용을 그대로 알려 줌 | |
+| 12-25 | V | RC 세부 | OG3 모의1 S4 #21 | 시간 | 시간 초과 상태에서 고름. 마지막 문장: 목성 위성은 태양에 더 가까워 온도가 높았음 → proximity to the Sun. Jupiter's moons를 놓쳐 토성 위성끼리의 비교로 읽음(본인 확인). **비교 문제는 비교 대상 둘에 먼저 표시.** **질문의 difference → 비교급(higher, closer) 문장부터 찾기** | |
+| 12-25 | V | RC select-all | OG3 모의1 S4 #23 | 함정 | A만 정답인데 셋 다 고름. B: only in retrospect는 종교적 이유의 비중 이야기이지 이유를 안 밝혔다는 말이 아님. C: 물질적 이유는 주도자가 아닌 일반 이주민 쪽(**주어 바꿔치기**, 12-24 #6에 이어 두 번째. 본인도 "매번 걸릴 것 같다"고 함). 12-24는 덜 고르고 이번에는 더 고름. **개수를 짐작하지 말고 선택지마다 근거 줄** | |
 
 ## 어휘 진도
 
@@ -240,6 +248,7 @@
 | 12-21 | ① 12-20 단어 문맥빈칸 **10/10** (약 12분, 2분 초과). expend, not because A but because B 교정 확인 ② **공식 트랙 13회차 완료: OG3 모의고사 1 S3 #13~25 5/13** (약 23분, 5분 초과) → S3 합계 **9/25**(12-20 앞 절반 4/12, 두 번에 나눠 풀어 환산하지 않음). SE 3/5, TC 1/4, RC·CR 1/4 | 약점: ① 선택지가 질문에 답하는지 안 맞춰 봄(#13·#18·#19) ② SE 짝은 맞는데 단서와 무관(#21) ③ 모르는 단어 하나에서 멈춤(aquifer). ④ #14·#22는 문장·단어를 모른 채 맞힘(본인 확인) → 확실히 읽고 맞힌 것은 더 적음. 다음 세션: ① 12-21 단어 문맥빈칸 ② S3 #15·#17·#19·#22 문장을 끊어 읽고 한국어로 옮기기(도치, so ~ that, rather than) ③ OG3 모의1 S4 앞 절반(#1~12) 또는 Quant 4회차 OG3 6장 SET1 |
 | 12-23 | ① 12-21 단어 문맥빈칸 **7/10** (10분 40초, 40초 초과. SE 3/3, 모두 짝까지 맞음). 오답은 dissent·quixotic·flout의 뜻을 잊은 것 ② **끊어 읽기** OG3 모의1 S3 #15·#17·#19A·#22 (약 10분, #15는 시간 안 잼): 주어·동사와 if 생략 도치는 모두 찾음. 틀린 곳은 비슷한 철자를 바꿔 읽은 것(avid→avoid, static→strategic)과 superseded의 방향 ③ **공식 트랙 4회차 완료: OG3 6장 SET1 Discrete Easy 14/14** (13분 12초, 제한 25분에서 11분 48초 남김) | 다음 세션: ① 12-23 단어 문맥빈칸. **최우선(본인 지정): avid, supersede, only to V, static** + dissent, quixotic, flout, dismiss A as B ② **6회차 OG3 6장 SET2 Discrete Medium 14문항** 또는 14회차 OG3 모의1 S4 앞 절반(#1~12). 습관: 번역이 앞뒤와 안 맞으면 철자부터 다시 보기 |
 | 12-24 | ① 12-23 단어 문맥빈칸 **8/10** (8분 36초, 1분 24초 남김). avid·static·only to V·flout·dissent 교정 확인. 오답은 quixotic(동격을 안 씀, 두 번째)과 supersede의 짝으로 preceded를 고른 것 ② **공식 트랙 14회차 앞 절반: OG3 모의고사 1 S4 #1~12 5/12** (약 26분, 17분 제한에서 9분 초과. #7·#12는 찍어서 맞음). SE 2/4, RC·CR 2/5, TC 1/3. #4·#10은 예측은 맞고 단어 뜻에서 틀림. PDF 479~485쪽을 직접 열어 풂 | **S4 #13~25 미실시**(PDF 485쪽부터, 18분). 약점: ① select-all에서 덜 고름(#5·#8 모두 셋 다 정답) → 선택지마다 근거 줄 찾아 O/X ② 부정·경계 표현의 방향(anything other than, wary of) ③ 지문 밖 지식으로 지문의 인과를 의심함(#5) ④ 선택지의 주어 바꿔치기(#6) ⑤ CR strengthen은 다른 설명부터 떠올리기. 다음 세션: ① 12-24 단어 문맥빈칸. **최우선: obsequious·deferential·intransigent·resolute, probity·extravagance·profligate, keep abreast of, inform, quixotic, supplant/precede** ② S4 #13~25 ③ 남으면 6회차 OG3 6장 SET2 Discrete Medium |
+| 12-25 | ① 12-24 단어 문맥빈칸 **10/10** (8분 42초, 1분 18초 남김). quixotic·supplant/supersede·anything other than·wary of 교정 확인. keep abreast of·inform·woes는 뜻이 흐릿한 채 맞힘 ② **공식 트랙 14회차 완료: OG3 모의고사 1 S4 #13~25 6/13** (26분 25초, 제한 18분에서 8분 25초 초과. #21에서 시간 종료) → S4 합계 **11/25**. TC 1/5, RC·CR 5/8 | 약점: ① TC에서 모르는 단어 때문에 방향을 못 정함(#17·#18) ② Yet 뒤 문장으로 앞 빈칸을 되짚지 못함(#20) ③ select-all 과다 선택(#23) ④ 선택지의 세기(#15). 다음 세션: ① 12-25 단어 문맥빈칸. **최우선: reconcile, anomaly·forthright·evasive, inimical·undermine, malignant·benignity·virulence, only in retrospect, assume primacy** ② **뼈대 읽기 10분**: S4 #13·#17·#18·#20을 빈칸 앞뒤 뼈대만 뽑아 한국어로 옮기기(본인: "해설을 봐야 알고 풀 때는 안 읽힌다") + 선택지 주어에 동그라미 ③ **6회차 OG3 6장 SET2 Discrete Medium 14문항** ④ 남으면 15회차 OG3 모의1 S5 Quant |
 
 ## 주간 약점 분석
 
@@ -263,7 +272,7 @@
 | 12-01, 12-02, 12-03 | dwell on | 오래 붙들고 곱씹다, 계속 들먹이다 | gloss over의 반대 방향 |
 | 12-01, 12-02, 12-03 | catalog (v.) | 하나하나 열거하다 | 명사 '목록'보다 동사로 자주 나옴 |
 | 12-01, 12-02, 12-03, 12-14 | unsparing | 가차 없는 (자기 자신에게도) | candor와 함께 자주 쓰임 |
-| 12-01, 12-02, 12-03 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
+| 12-01, 12-02, 12-03, 12-25 | evasive | 얼버무리는, 회피하는 | candor의 반대 |
 | 12-01, 12-02, 12-03 | rebuff | 퇴짜 놓다 | "Far from rebuffing…, adopted" = 거절은커녕 채택함 |
 | 12-01, 12-02 | endorse | 지지하다, 승인하다 | rebuff의 반대 |
 | 12-01, 12-17 | dismiss A as B | A를 B라고 일축하다 | "dismissed as too simple" 짝 표현 |
@@ -316,7 +325,7 @@
 | 12-04 | anecdote | 일화 | systematic evidence의 반대로 자주 나옴 |
 | 12-04 | curtail | 줄이다, 단축하다 | |
 | 12-04, 12-06 | obviate (the need) | (필요를) 없애다 | need와 함께 자주 쓰임 |
-| 12-04 | underscore | 강조하다 | |
+| 12-04, 12-25 | underscore | 강조하다 | |
 | 12-04 | reticent | 말수가 적은 | garrulous의 반대 |
 | 12-04 | garrulous | 수다스러운 | |
 | 12-04, 12-21 | gregarious / terse | 사교적인 / (말이) 짧고 무뚝뚝한 | |
@@ -396,7 +405,7 @@
 | 12-07 | catalyst | 촉매, 계기 | 견제(check)와 반대 방향: 촉진 |
 | 12-07 | authentic | 진짜의, 진품인 | forgery의 반대 |
 | 12-07, 12-08 | tortuous | 꼬불꼬불한, 난해하게 꼬인 | ↔ clear. torture(고문)가 아니라 twist(비틀다) 뿌리 |
-| 12-07, 12-08, 12-21 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
+| 12-07, 12-08, 12-21, 12-25 | benign | 온화한, 무해한 | less benign = 더 위험해짐 |
 | 12-07, 12-08 | laudatory | 칭찬하는, 찬양 일색의 | laud의 형용사 |
 | 12-07, 12-08 | disparage | 깎아내리다, 폄하하다 | laudatory의 반대 |
 | 12-07 | coalesce | 합쳐지다, 하나로 뭉치다 | disappear의 반대 방향 |
@@ -533,7 +542,7 @@
 | 12-14 | evacuate / evacuation | 대피시키다 / 대피 | the decision to evacuate |
 | 12-14, 12-17 | have an angle | 속셈이 있다 | '각도'가 아님. everybody has an angle = 누구나 꿍꿍이가 있다 |
 | 12-14, 12-24 | cynical / conviction | 냉소적인 / 확신, 신념 | conviction은 '유죄 판결' 뜻도 있음 |
-| 12-14 | belie | ~와 어긋나다, ~이 거짓임을 보여 주다 | 실제 belies 이미지: 둘이 서로 반대. lie(거짓말)에서 |
+| 12-14, 12-25 | belie | ~와 어긋나다, ~이 거짓임을 보여 주다 | 실제 belies 이미지: 둘이 서로 반대. lie(거짓말)에서 |
 | 12-14, 12-24 | reckless / injudicious / wary | 무모한 / 분별없는 / 조심하는 | reckless = injudicious ↔ wary = cautious |
 | 12-14 | impenetrable / impenetrability | 뚫을 수 없는, 이해할 수 없는 / 난해함 | 시·글에 쓰면 '난해한'. thorny, forbidding과 같은 쪽 |
 | 12-14 | imperious(ly) / belligerent | 고압적인 / 호전적인 | |
@@ -672,7 +681,7 @@
 | 12-21 | confounding | 당혹스러운, 이해하기 힘든 | 본인은 복잡하다로 읽음. 불만의 신호(−) |
 | 12-21 | scholarship | 학문적 연구 | 장학금이 아님. scholarship devoted to X = X에 대한 연구 |
 | 12-21 | posthumous | 사후의, 죽은 뒤의 | post(뒤) + humous(흙) |
-| 12-21, 12-24 | scant / synoptic | 거의 없는 / 개괄적인 | scant attention = 거의 주목 안 함(−) |
+| 12-21, 12-24, 12-25 | scant / synoptic | 거의 없는 / 개괄적인 | scant attention = 거의 주목 안 함(−) |
 | 12-21 | exponentially | 기하급수적으로 | expanded exponentially = 폭발적으로 늘어남 |
 | 12-21 | aquifer | 지하수층 | 본인이 모른다고 함. aqua(물). 답에는 save만 있으면 됨 |
 | 12-21 | innocuous | 해가 없는 | in + noc(해치다). SE 짝: benign |
@@ -714,7 +723,7 @@
 | 12-24 | supplant / precede | 밀어내고 대신하다 / ~보다 앞서다(시간·순서) | supplant = supersede = replace. be preceded by A = A가 먼저 옴. 12-24 SE에서 preceded를 superseded의 짝으로 고름 |
 | 12-24 | laudable / attainable | 칭찬할 만한 / 이룰 수 있는 | laud(칭찬하다) + able. attain(이루다) + able = feasible, achievable. no realistic chance의 반대는 attainable |
 | 12-24 | within sight of A | A가 보이는 거리에서, A를 눈앞에 두고 | within + 범위. turn back within sight of the summit = 정상을 눈앞에 두고 돌아서다. 본인 질문 |
-| 12-24 | keep abreast of | ~의 최신 소식을 따라가다, 뒤처지지 않다 | abreast = 나란히. 정보가 넘칠 때 따라가려면 요약본. 본인 질문 |
+| 12-24, 12-25 | keep abreast of | ~의 최신 소식을 따라가다, 뒤처지지 않다 | abreast = 나란히. 정보가 넘칠 때 따라가려면 요약본. 본인 질문 |
 | 12-24 | abridged | 축약된 | unabridged = 무삭제판. 뜻을 짐작해 맞힘 |
 | 12-24 | intransigent | 비타협적인, 고집 센 | in(not) + transigent(타협). resolute보다 부정적이지만 SE에서 짝 |
 | 12-24 | resolute | 단호한, 결심이 굳은 | resolve(결심)의 형용사. ↔ irresolute |
@@ -733,9 +742,37 @@
 | 12-24 | tendentiousness / fractiousness | 편향됨 / 걸핏하면 다툼 | tendency(경향)에서. fraction(쪼개짐)에서 |
 | 12-24 | immutable | 변하지 않는 | im + mutable. mutation과 같은 뿌리 |
 | 12-24 | fleeting | 잠깐의, 덧없는 | = momentary, transient, ephemeral |
-| 12-24 | anything other than A | A가 아닌 어떤 것 | Only by ignoring ~ could ... anything other than A = (무시하지 않으면) A일 뿐. 이중 부정 |
-| 12-24 | infusion / woes | 투입, 주입 / 고난, 어려움 | an infusion of cash = 자금 투입. financial woes = 재정난 |
+| 12-24, 12-25 | anything other than A | A가 아닌 어떤 것 | Only by ignoring ~ could ... anything other than A = (무시하지 않으면) A일 뿐. 이중 부정 |
+| 12-24, 12-25 | infusion / woes | 투입, 주입 / 고난, 어려움 | an infusion of cash = 자금 투입. financial woes = 재정난 |
 | 12-24 | insurer | 보험사 | 보험 가입자는 the insured, policyholder. 본인은 투자자·가입자로 읽음 |
-| 12-24 | inform | (생각·작업의) 바탕이 되다, 영향을 주다 | 알리다가 아님. ideas inform teaching = 생각이 교육의 바탕이 됨. 확신 없이 맞힘 |
+| 12-24, 12-25 | inform | (생각·작업의) 바탕이 되다, 영향을 주다 | 알리다가 아님. ideas inform teaching = 생각이 교육의 바탕이 됨. 확신 없이 맞힘 |
 | 12-24 | a fortune in A / stationery | A에 든 큰돈 / 문구류(종이·잉크) | a fortune = 큰 재산. stationery(문구) ≠ stationary(정지한). 본인 질문 |
 | 12-24 | seek treatment / treatment sought by A | 치료를 받으려 하다 / A가 받으려 한 치료 | seek = 찾다보다 **얻으려 하다, 요청하다**. sought는 과거분사. 본인 질문 |
+| 12-25 | reconcile A with B | A를 B와 조화시키다, 양립시키다 | 화해하다에서 나온 뜻. 바로 뒤의 with가 단서. S4 #13 오답 |
+| 12-25 | innate / constraint | 타고난 / 제약 | 타고난 증가 능력(+) ↔ 환경의 제약(−) |
+| 12-25 | whereby | 그것에 의해 ~하는 | = by which. 앞 명사(방법·장치)를 설명 |
+| 12-25 | wait one's turn behind A | A 뒤에서 차례를 기다리다 | 차례가 오면 주목받을 수 있다는 뜻. S4 #15의 근거 |
+| 12-25 | overshadow | (중요성에서) 압도하다, 가리다 | 비슷해지는 것이 아니라 **넘어서는** 것 |
+| 12-25 | perfunctory / perfunctoriness | 건성으로 하는 / 건성임 | 연구가 적은 것(scant)과 대충 한 것(perfunctory)은 다름 |
+| 12-25 | forthright | 솔직한, 직설적인 | = candid, frank ↔ evasive |
+| 12-25 | anomaly | 예외, 이례적인 것 | stand out as an anomaly. 혼자 다름. S4 #17 정답 |
+| 12-25 | profundity / misnomer / paradigm | 심오함 / 잘못 붙은 이름 / 전형, 모범 | (본인 질문) profound의 명사 / mis + nom(이름) / 전형은 anomaly의 반대쪽. S4 #17에서 profundity를 고름 |
+| 12-25 | whatever its intrinsic merit | 그 자체의 가치가 어떻든 | 가치는 따지지 않겠다는 삽입구 → 심오함·정확함 선택지는 지움 |
+| 12-25 | activist | 사회 운동가 | 행동가보다 운동가. 본인 질문 |
+| 12-25 | suffrage | 투표권, 참정권 | suffer(고통)와 무관. woman suffrage = 여성 참정권. 본인 질문 |
+| 12-25 | temperance | 절제, 금주 | the temperance movement = 금주 운동. 본인 질문 |
+| 12-25 | inimical | 적대적인, 해로운 | enemy와 같은 뿌리. Anki에서 배웠으나 **intimate(친밀한)와 혼동**해 반대로 읽음 |
+| 12-25 | undermine | (주장·기반을) 약화시키다 | ↔ support, underscore. S4 #18 (i) 정답 |
+| 12-25 | diffuse / predominant | 널리 퍼진, 산만한 / 우세한, 지배적인 |  |
+| 12-25 | gratifying | 만족스러운, 흐뭇한 | gratify(만족시키다)에서. (+). 본인 질문 |
+| 12-25 | peculiarity / assertive | 독특함 / 자기주장이 강한 | peculiarity = nothing quite like this. assertive ↔ subtle |
+| 12-25 | malignant | 악성의, 해로운 | mal(나쁜) ↔ benign. S4 #20 (i) 정답 |
+| 12-25 | benignity / virulence | 무해함, 온화함 / 독성, 맹독성 | benign, virulent의 명사. S4 #20 (iii) |
+| 12-25 | populous / ample | 인구가 많은 / 충분한 | popular가 아님 / ample = adequate ↔ insufficient |
+| 12-25 | proximity to A | A에 가까움 | approximate와 같은 뿌리. S4 #21 정답 |
+| 12-25 | volatile | 휘발성의, 변덕스러운 | 과학 지문에서는 휘발성 |
+| 12-25 | organizer | (이주·행사를) 조직한 사람, 주도자 | 뒤의 principal actors(주요 인물)와 같은 사람들. 본인 질문 |
+| 12-25 | clergy | 성직자들 | 승려가 아니라 여기서는 기독교 목사·신부. 본인은 승려로 읽음 |
+| 12-25 | assume primacy | 가장 중요한 자리를 차지하다 | primary의 명사. assume = 가정하다가 아니라 **띠다, 맡다**. 본인 질문 |
+| 12-25 | only in retrospect | 나중에 돌이켜 볼 때에야 | 이유를 나중에 말했다가 아니라, 종교적 이유가 **나중에야 가장 중요해졌다**. S4 #23 B의 함정 |
+| 12-25 | advance an explanation | 설명을 내놓다 | 전진시키다가 아님. = offer |
